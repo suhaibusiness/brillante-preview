@@ -432,7 +432,7 @@ FEED or detailed engineering: the two stages answer different questions. FEED (f
 - Most FEED gaps are unconfirmed vendor data, unwalked tie-ins and late safety studies.
 - Agree the deliverables list and status for each gate before any drawing starts.
 
-| | FEED | Detailed engineering |
+| Stage | FEED | Detailed engineering |
 |---|---|---|
 | Question it answers | What the plant is, and what it costs | How to build it |
 | Status of deliverables | Issued for design | Issued for construction |
