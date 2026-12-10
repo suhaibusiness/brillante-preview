@@ -15,7 +15,7 @@ Brillante Engineers designs and optimises processes for oil and gas production f
 - Hydraulics and networks: Hydraulic calculations, flare network analysis and pipeline and piping network analysis.
 
 Process design services:
-- Concept Selection / Feasibility Study
+- Concept Selection and Feasibility Study
 - FEED Preparation and Verification
 - Process Simulation
 - Heat and Material Balance
@@ -184,9 +184,9 @@ Instrumentation services:
 - Control Valves
 - Analyzers and Field Devices
 - Instrumentation Construction Design
-- Cable / Cable Tray Design
+- Cable and Cable Tray Design
 - Control Room and Rack Room Design
-- Inspections, FAT / SAT
+- Inspections, FAT and SAT
 - Field Engineering
 - Control Philosophy and Control Narratives
 - Logic and Loop Diagrams
@@ -195,10 +195,10 @@ Instrumentation services:
 - Material Requisition, Vendor Documents Review
 - Hook-up Drawings
 - Instrument Location Plans
-- Main Cable / Cable Tray Routing Layouts
+- Main Cable and Cable Tray Routing Layouts
 - Control Room Design Layouts
 - Wiring Termination Drawings
-- Material Take Off / Bill of Quantities
+- Material Take Off and Bill of Quantities
 
 Q: What instrumentation engineering services does Brillante Engineers provide?
 A: We deliver complete instrumentation solutions including process control systems, PLC and SCADA, ESD, FGS, field instrumentation and control room design, from concept to commissioning.
@@ -289,20 +289,20 @@ Brillante Engineers helps EPC contractors prepare competitive proposals on time.
 - Vendors and bids: Requests for quotation, vendor clarifications and technical and commercial evaluation of quotes.
 - Cost and compilation: Material take off, bills of quantities, cost estimates and proposal compilation.
 
-Proposal support services:
-- Review of ITB, Verification of FEED
-- Project Synopsis, Extraction of Scope of Work
-- Prepare Queries for Client
-- Simulations, PFDs, P&IDs
-- Plot Plans, Layouts, Data Sheets
-- Request for Quotations
-- Vendor Clarifications
-- Technical Evaluation of Bids / Quotes
-- Commercial Evaluation of Bids / Quotes
-- Material Take Off and Bill of Quantities
-- Procedures and Specifications
-- Cost Estimates
-- Proposal Compilation
+From tender documents to a compiled bid:
+- Review of the ITB and verification of the FEED
+- Project synopsis and extraction of the scope of work
+- Queries prepared for the client
+- Simulations, PFDs and P&IDs
+- Plot plans, layouts and data sheets
+- Requests for quotation
+- Vendor clarifications
+- Technical evaluation of bids and quotes
+- Commercial evaluation of bids and quotes
+- Material take off and bill of quantities
+- Procedures and specifications
+- Cost estimates
+- Proposal compilation
 
 Q: What proposal support services does Brillante Engineers provide?
 A: We offer end to end proposal support including ITB review, scope definition, engineering inputs, vendor coordination, cost estimation and final proposal compilation.
