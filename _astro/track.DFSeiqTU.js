@@ -1,1 +1,0 @@
-function e(e,t){let n=window.gtag;localStorage.getItem(`be-consent`)===`yes`&&typeof n==`function`&&n(`event`,e,t)}function t(e){let t=e.getAttribute(`href`)??``;return t.startsWith(`tel:`)?`phone`:t.startsWith(`mailto:`)?`email`:/^https:\/\/wa\.me\/\d/.test(t)?`whatsapp`:null}export{e as n,t};

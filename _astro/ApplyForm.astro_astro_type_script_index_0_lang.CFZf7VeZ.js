@@ -1,0 +1,1 @@
+import"./forms.Bb2OPZ0X.js";document.querySelectorAll(`select[data-preselect]`).forEach(e=>{let t=e.dataset.preselect;t&&[...e.options].some(e=>e.value===t)&&(e.value=t)});

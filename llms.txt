@@ -10,6 +10,7 @@ Contact: info@brillante-engineers.com, Lahore Office +92 42 35313338, Karachi Of
 - [About](https://www.brillante-engineers.com/about/): Who Brillante Engineers are, how they work, quality, industries and offices.
 - [Contact](https://www.brillante-engineers.com/contact/): Enquiry form, phone numbers and the Lahore and Karachi offices.
 - [Privacy policy](https://www.brillante-engineers.com/privacy/): What the website collects and how it is kept.
+- [Accessibility statement](https://www.brillante-engineers.com/accessibility/): How the website is built and checked for accessibility, and how to report a problem.
 
 ## Services
 
