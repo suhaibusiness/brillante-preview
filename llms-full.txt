@@ -323,847 +323,79 @@ URL: https://www.brillante-engineers.com/projects/
 - Wellheads and Flowlines: Engineering for wellheads and the flowlines that carry production to the processing facilities.
 - Oil Trunk Lines: Engineering for oil trunk lines connecting production areas.
 
-## Designing an amine sweetening unit: the choices that decide performance
-URL: https://www.brillante-engineers.com/news/amine-sweetening-unit-design/
-Date: 2026-12-10
-
-An amine sweetening unit meets its treated gas specification only if the lean amine reaching the top of the contactor is lean enough and cool enough. Almost every other design choice, from solvent to reboiler duty to metallurgy, follows from protecting those two conditions while keeping the plant free of foam and corrosion. This note sets out those choices as general design guidance.
-
-Brillante's list of major projects includes a <span data-src="S2">70 MMSCFD Amine Sweetening Unit</span>. The project details are not published here; what follows draws on the public design literature, not on that project.
-
-**Key points**
-
-- Treated gas quality is set at the top of the contactor, by how lean and how cool the lean amine is.
-- MDEA suits specs that limit <span data-nofact>H2S</span> but tolerate some <span data-nofact>CO2</span>; MEA and DEA remove both.
-- Keep lean amine about <span data-nofact>5°C (10°F)</span> warmer than the gas, and size the cooler for the hottest day.
-- Rich loading drives circulation, and circulation drives cost; corrosion sets the upper limit.
-- Most foaming starts with what the feed brings in.
-
-## Which amine should an amine sweetening unit use?
-
-The choice depends on what has to come out of the gas. If the spec limits <span data-nofact>H2S</span> tightly but tolerates some <span data-nofact>CO2</span>, a selective tertiary amine such as MDEA usually costs least to run. If <span data-nofact>CO2</span> must also come down hard, a primary or secondary amine, or MDEA with an activator, does the job better.
-
-| Amine | Type | Reacts with | Typical strength (GPA Canada) | Usual role |
-|---|---|---|---|---|
-| MEA | Primary | <span data-nofact>H2S</span> and <span data-nofact>CO2</span> | Up to about <span data-nofact>20 wt%</span> | Deep removal of both acid gases |
-| DEA | Secondary | <span data-nofact>H2S</span> and <span data-nofact>CO2</span> | <span data-nofact>About 35 to 37 wt%</span> | Deep removal of both acid gases |
-| MDEA | Tertiary | <span data-nofact>H2S</span> fast, <span data-nofact>CO2</span> slowly | <span data-nofact>About 40 to 50 wt%</span> | Selective <span data-nofact>H2S</span> removal, lower energy |
-
-Primary and secondary amines (MEA, DEA) react with both <span data-nofact>H2S</span> and <span data-nofact>CO2</span> and remove both to low levels. MDEA, a tertiary amine, reacts directly with <span data-nofact>H2S</span> but only slowly with <span data-nofact>CO2</span>, so it lets a share of the <span data-nofact>CO2</span> slip through. The Campbell comparison of MEA, DEA and MDEA found that, for the same <span data-nofact>H2S</span> content in the sweet gas, MDEA needed the lowest stripping steam, the lowest circulation and the lowest reboiler duty, while MEA and DEA did better on <span data-nofact>CO2</span> removal.
-
-
-## Why does lean amine temperature matter so much?
-
-GPSA describes a "lean end pinch": if the lean amine arrives with too much acid gas still in it, or too warm, the vapour pressure of <span data-nofact>H2S</span> above it is too high to meet spec, and no extra circulation will fix it. The treated gas quality is set at the top tray.
-
-The other limit is hydrocarbon condensation. If the lean amine is colder than the gas, heavy hydrocarbons condense in the contactor, and a second liquid phase is a classic cause of foaming. GPSA's guidance is to keep the lean amine a few degrees warmer than the inlet gas. The usual rule of thumb is an approach of about <span data-nofact>5°C (10°F)</span>.
-
-Hot climates squeeze that window. In selective treating, BASF notes that <span data-nofact>H2S</span> selectivity of generic solvents falls off quickly once the amine is above about <span data-nofact>45°C</span>, and that lean amine at <span data-nofact>50°C</span> or more is typical in the Middle East, which is why chillers or specialised solvents appear in many Gulf designs. Pakistan's summer air temperatures raise the same question for air coolers. Size the lean cooler on the hottest design day, not the average one.
-
-## How far can the solvent be loaded?
-
-Rich loading (moles of acid gas per mole of amine) sets the circulation rate, and circulation sets almost everything downstream: pump power, exchanger size, reboiler duty. Pushing loading up saves money until corrosion begins, so the design loading is a balance between running cost and the life of the carbon steel.
-
-GPA Canada gives a maximum total rich loading of roughly <span data-nofact>0.45 to 0.55 mol/mol</span> depending on amine and <span data-nofact>CO2</span> content. Inside those limits, a unit that runs well below its design loading at start-up has room to take more sour gas later.
-
-## What velocities and materials keep corrosion down?
-
-Rich amine flashing in pipes and exchangers is where carbon steel suffers, so low velocities, stress-relieved carbon steel and stainless steel at the hottest rich amine points keep corrosion down. Each of these is cheap at design and expensive to add after the first leak.
-
-GPA Canada recommends a maximum amine pipe velocity of about <span data-nofact>2 m/s</span>, and about <span data-nofact>1 m/s</span> in exchanger tubes, plus post-weld heat treatment of carbon steel amine piping, all of which belong in the [piping engineering](/services/piping-engineering/) specification. Stainless steel is common for the hot rich amine line downstream of the lean/rich exchanger, the regenerator feed nozzle area and the reboiler tubes, where temperature and released acid gas combine.
-
-Heat stable amine salts deserve a line in the operating philosophy. They build up from acids stronger than <span data-nofact>H2S</span> or <span data-nofact>CO2</span>, do not regenerate, and make the solution more corrosive. GPA guidance puts a ceiling of about <span data-nofact>2 to 3 wt%</span> on them. Design in a way to remove them (reclaimer, ion exchange or bleed and feed) from day one.
-
-## What causes foaming, and what does the design do about it?
-
-Foaming is the most common operating complaint in amine units, and most of its causes arrive with the feed: condensed hydrocarbons, well treatment chemicals, corrosion inhibitors, fine solids and degradation products. The design cannot stop the field sending them, but it can separate them early, clean the solvent and show operators foam before the gas goes off spec.
-
-The design answers are plain:
-
-- A proper inlet separator and coalescing filter ahead of the contactor, sized for the liquids the field will actually send.
-- A rich amine flash drum that lets light hydrocarbons flash and heavier ones be skimmed.
-- Solvent filtration: a particulate filter on a slipstream or full flow, plus an activated carbon bed.
-- Differential pressure instruments across the contactor trays or packing, so operators see foam before the treated gas goes off spec.
-- An antifoam injection point, used as a fix and not as a habit.
-
-## How should the regenerator be sized?
-
-The regenerator is sized on reboiler duty, and reboiler duty splits roughly into three parts: breaking the amine-acid gas bond, heating the rich solution up to regenerator temperature, and making the stripping steam that leaves as reflux.
-
-The lean/rich exchanger controls the second part, so a tight approach there pays back directly in fuel. The steam ratio controls the third. Process simulation with a rate-based amine model is now the normal way to settle these figures, and to check the case where the field's <span data-nofact>H2S</span> or <span data-nofact>CO2</span> rises over its life.
-
-## What should an operator ask for in the design package?
-
-The package should show the unit meets spec at its hardest operating case: the highest gas rate, the most acid gas and the hottest ambient. A few pages of simulation results and line checks prove it, and they are worth asking for by name.
-
-Ask for the simulation cases at minimum, normal and maximum gas rates and acid gas contents, the lean amine temperature at the hottest ambient, the rich loading at each case, and the velocity check on the rich amine lines. Those few pages show whether the unit will meet spec on its worst day, which is the only day that counts.
-
-Brillante's [process engineering](/services/process-engineering/) team prepares these simulation cases. Gas that leaves the sweetening unit usually goes on to dehydration, covered in [TEG gas dehydration for large trains](/news/teg-gas-dehydration-design/).
-
-## Frequently asked questions
-
-### Which amine is best for hydrogen sulphide removal?
-
-Where the spec limits <span data-nofact>H2S</span> tightly but tolerates some <span data-nofact>CO2</span>, MDEA or an MDEA-based formulated solvent is usually the starting point, because it removes <span data-nofact>H2S</span> with lower circulation and reboiler duty. Where <span data-nofact>CO2</span> must also come down hard, MEA, DEA or activated MDEA is used.
-
-### How much warmer than the gas should lean amine be?
-
-A few degrees warmer, usually about <span data-nofact>5°C (10°F)</span>, so heavy hydrocarbons do not condense in the contactor and cause foaming.
-
-### What is a safe rich amine loading?
-
-GPA Canada gives a maximum total rich loading of roughly <span data-nofact>0.45 to 0.55 mol/mol</span>, depending on the amine and the <span data-nofact>CO2</span> content. Above that, corrosion rises.
-
-### What causes amine unit foaming?
-
-Most causes arrive with the feed: condensed hydrocarbons, well treatment chemicals, corrosion inhibitors, fine solids and degradation products. Inlet separation, a rich amine flash drum and solvent filtration are the design answers.
-
-## FEED or detailed engineering: what an operator should get at each stage
-URL: https://www.brillante-engineers.com/news/feed-or-detailed-engineering/
-Date: 2026-12-10
-
-FEED or detailed engineering: the two stages answer different questions. FEED (front-end engineering design) fixes what the plant is: the process, the main equipment, the layout and a cost estimate good enough to approve the money. Detailed engineering fixes how to build it: every line, support, cable and foundation, issued for construction. An operator who knows what belongs in each stage can spot a thin FEED before it turns into change orders on site.
-
-**Key points**
-
-- FEED takes deliverables to issued for design; detailed engineering takes them to issued for construction.
-- A FEED estimate is normally AACE Class <span data-nofact>3</span>, and its range leans towards overruns.
-- HAZID, the first HAZOP and the relief study belong in FEED, on the FEED P&IDs.
-- Most FEED gaps are unconfirmed vendor data, unwalked tie-ins and late safety studies.
-- Agree the deliverables list and status for each gate before any drawing starts.
-
-| Stage | FEED | Detailed engineering |
-|---|---|---|
-| Question it answers | What the plant is, and what it costs | How to build it |
-| Status of deliverables | Issued for design | Issued for construction |
-| Piping | Plot plan, general arrangement, line list | 3D model, isometrics for every line, stress analysis, supports |
-| Quantities | Factors and typical layouts | Taken off the model, line by line |
-| Safety studies | HAZID, first HAZOP, relief study, first SIL pass | Studies closed out against the final design |
-| Ends with | Final investment decision and EPC tender | Fabrication and construction |
-
-## Where does FEED sit in a project?
-
-Most operators run a stage-gate process. A concept or pre-FEED study compares options and gives a rough cost. FEED takes one selected option and develops it until the owner can make a final investment decision and tender the EPC contract. Detailed engineering follows award.
-
-IPA, the project benchmarking firm, describes FEED as taking deliverables to "issued for design" status, and detailed engineering as the work that takes them from issued for design to "issued for construction". That one line is the cleanest test of scope. If a FEED contractor promises IFC isometrics, the stages have been blurred, and somebody is paying for it.
-
-## What should a FEED package contain?
-
-A FEED package should contain everything the owner needs to approve the money and tender the EPC contract: the process design developed to issued for design, equipment datasheets good enough for enquiries, the layout, the key safety studies, a Class <span data-nofact>3</span> estimate and an execution plan. Lists vary by operator, but the core is consistent.
-
-Process documents come first: the design basis, process flow diagrams with heat and material balances, the simulation model, and P&IDs developed to issued for design. Then come the equipment list with datasheets good enough for a purchase enquiry, the line list, the plot plan and general arrangement, the hazardous area classification, electrical single-line diagrams, the instrument index and control narratives, and the tie-in list on a brownfield site.
-
-Studies belong here too: a HAZID, a first HAZOP once the P&IDs are complete, the flare and relief load study, and the first pass at safety integrity levels. These studies are cheap on paper and expensive once steel is ordered.
-
-Finally, the cost estimate and the execution plan, with the long-lead items named so they can be ordered early.
-
-A useful check is to ask for the master document register at the start of FEED. It shows every planned deliverable, its discipline and its target status. Gaps in the register are gaps in the package.
-
-## How accurate is a FEED cost estimate?
-
-The common reference is AACE International Recommended Practice <span data-nofact>18R-97</span> for the process industries. It sorts estimates into five classes by how mature the project definition is. A FEED estimate is normally Class <span data-nofact>3</span>: project definition of <span data-nofact>10% to 40%</span>, used for budget authorisation, with a typical range of <span data-nofact>-10% to -20%</span> on the low side and <span data-nofact>+10% to +30%</span> on the high side.
-
-Two things in that range matter more than the numbers. The range is lopsided: overruns are more likely than savings. And AACE notes that for complex or risky projects the high side can be two to three times wider than the table shows. A Class <span data-nofact>3</span> estimate for a revamp of a plant nobody has surveyed in years deserves more contingency than one for a repeat of a known design.
-
-Class <span data-nofact>2</span>, with a definition of <span data-nofact>30% to 75%</span>, is the level a contractor typically prices a bid from. That is why EPC bidders often spend real hours on their own [proposal engineering](/news/epc-proposal-engineering-win-bids/) during the tender.
-
-## What does detailed engineering add?
-
-Detailed engineering turns every FEED document into something a fabricator or a construction crew can use without asking a question. It adds the full model, the drawings and calculations for every line, vessel, cable and foundation, and vendor data checked against the design, which is why quantities and cost firm up at this stage.
-
-For piping, that means the 3D model taken through model reviews, clash checks, isometrics for every line, the stress analysis of critical lines and the support design. For mechanical, it means final datasheets, vendor document review and the code calculations for every vessel. For electrical and instrumentation, cable schedules, loop diagrams, cause and effect charts and the control system configuration data. For civil, foundation and steel drawings checked against final vendor loads.
-
-The material take-off also firms up. In FEED, bulk quantities come from factors and typical layouts. In detailed engineering they come from the model, line by line, which is why the cost picture narrows.
-
-## Where do FEED packages usually fall short?
-
-Three gaps show up again and again: vendor data that was assumed rather than confirmed, brownfield tie-ins that nobody walked, and safety studies left until the P&IDs were frozen. Each one is cheap to close during FEED and expensive to discover during detailed engineering or on site.
-
-**Vendor data assumed, not confirmed.** A FEED that sizes foundations or nozzle loads on guessed vendor data will be redone once real data arrives. Long-lead items such as compressors and fired heaters should have at least budget quotes with dimensions and weights.
-
-**Brownfield tie-ins not walked.** Tie-in lists drawn from old drawings are a known risk. Where the existing plant has changed since its last as-built, a site survey or [laser scan](/news/point-cloud-to-3d-model-brownfield-revamps/) during FEED costs far less than a mismatch found during the shutdown.
-
-**Safety studies left late.** If the HAZOP happens after the P&IDs are frozen, its actions land in detailed engineering as changes. Running it on the FEED P&IDs is the point of doing it at all.
-
-## Who should own FEED or detailed engineering?
-
-Either model works: the same firm for both stages, or FEED by one firm and an EPC tender on it. What matters is that every FEED deliverable has a clear status and the owner reviews it before the gate.
-
-What does not work is a FEED that says "to be confirmed in detailed engineering" on every sheet.
-
-Brillante Engineers provides multidisciplinary engineering for <span data-src="S2">complete production and processing facilities as well as individual equipment such as pressure vessels, heat exchangers, fired heaters, and skid-mounted units</span>. For a FEED or detailed engineering scope, the first useful step is to share the deliverables list you expect at each gate, so both sides agree on status before any drawing starts. Brillante's [process engineering](/services/process-engineering/) team usually starts there.
-
-## Frequently asked questions
-
-### What is the difference between FEED and detailed engineering?
-
-FEED fixes what the plant is: process, main equipment, layout and a cost estimate good enough to approve the money, with deliverables at issued for design status. Detailed engineering fixes how to build it, taking every deliverable to issued for construction.
-
-### How accurate is a FEED cost estimate?
-
-Under AACE International Recommended Practice <span data-nofact>18R-97</span> a FEED estimate is normally Class <span data-nofact>3</span>, with a typical range of <span data-nofact>-10% to -20%</span> on the low side and <span data-nofact>+10% to +30%</span> on the high side. For complex or risky projects the high side can be wider.
-
-### Should the HAZOP be done in FEED?
-
-Yes. A first HAZOP on the FEED P&IDs, once they are complete, lets its actions change the design before detailed engineering. If it runs after the P&IDs are frozen, its actions arrive as changes.
-
-### Can the same firm do FEED and detailed engineering?
-
-Yes. Some operators award both for continuity; others tender the EPC contract on the FEED. Either works if the FEED deliverables have a clear status and the owner reviews them before the gate.
-
-## Fired heater engineering basics for operators
-URL: https://www.brillante-engineers.com/news/fired-heater-engineering-basics/
-Date: 2026-12-10
-
-A fired heater burns fuel in a refractory-lined box to heat a process fluid flowing through tubes. Most of its problems come from three places: draft that is wrong, flames that touch tubes, and tubes that run hotter than they were designed for. Understanding those three, and the API standards behind them, covers most of what an operator needs to judge a heater design or a heater in trouble.
-
-**Key points**
-
-- API <span data-nofact>560</span> covers the fired heater, API <span data-nofact>530</span> its tube thickness and API RP <span data-nofact>535</span> its burners.
-- Draft must stay slightly negative at the arch at maximum firing; both too little and too much are dangerous.
-- Flames must not touch tubes, refractory or each other.
-- Tube life is set by metal temperature, so skin thermocouples and trends per pass matter.
-- Most heater trouble in later years traces back to a line on the first data sheet.
-
-## What are the main parts of a fired heater?
-
-API Standard <span data-nofact>560</span> defines a fired heater as a heat exchanger that transfers heat from burning fuel to fluids in tubular coils inside an internally insulated enclosure. Every heater, from a small reboiler to a large crude heater, has the same basic sections:
-
-- **Radiant section (firebox).** Burners fire into it and tubes line its walls. Heat reaches the tubes mainly by radiation from the flame and hot gas.
-- **Shield or shock tubes.** The first rows above the radiant section, which take both radiant and convective heat and so see the highest flux in the convection bank.
-- **Convection section.** A bank of tubes, often finned or studded, that recovers heat from flue gas leaving the firebox.
-- **Stack, breeching and damper.** These carry flue gas away and, in natural draft heaters, create the draft.
-
-A common preliminary design figure is that roughly <span data-nofact>70%</span> of the absorbed duty goes to the radiant section, refined once the thermal rating is done. Because radiant heat transfer depends on gas temperature to the fourth power, firebox temperature dominates. That is also why a coked tube runs hotter while absorbing less heat.
-
-## Which standards apply to fired heater design?
-
-For refinery and similar service, three API documents do most of the work: API Standard <span data-nofact>560</span> for the heater itself, API Standard <span data-nofact>530</span> for tube wall thickness and remaining life, and API RP <span data-nofact>535</span> for burners. Smaller heaters in gas plants and pipelines need their design basis named in the project specification.
-
-- **API Standard <span data-nofact>560</span>** covers design, materials, fabrication, inspection, testing and erection of fired heaters, air preheaters, fans and burners for general refinery service. It does not cover steam reformers or pyrolysis furnaces.
-- **API Standard <span data-nofact>530</span>** gives the method for calculating the required wall thickness of heater tubes and fittings, for corrosive and non-corrosive service, including creep at high temperature. Its Annex A describes a way to estimate remaining tube life.
-- **API RP <span data-nofact>535</span>** guides burner selection and evaluation, where the heater design interacts with the burner.
-
-Gas plants, pipelines and production facilities often use smaller heaters, such as glycol reboilers, hot oil heaters and line heaters. Indirect fired line heaters were long built to API Specification <span data-nofact>12K</span>, which API's catalog now lists as a historical publication, so the project specification has to name the design basis. The principles below still apply.
-
-## Why does draft matter so much?
-
-Draft is the negative pressure inside the heater relative to outside. It pulls combustion air in through the burners and keeps hot gas from leaking out. Getting it right is a stack and fan sizing question at design, and a damper and air register question in operation. API <span data-nofact>560</span> describes four arrangements:
-
-| Draft type | How air and flue gas move | Typical note |
-|---|---|---|
-| Natural draft | Stack alone pulls air in and flue gas out | No fans; draft depends on stack height and flue gas temperature |
-| Forced draft | Fan pushes combustion air to the burners | Better air control; the firebox must still stay below atmospheric |
-| Induced draft | Fan pulls flue gas out of the heater | Used where the stack alone cannot give enough draft |
-| Balanced draft | Both fans, usually with an air preheater | Highest efficiency, most equipment to maintain |
-
-
-The IEPTC summary of design practice notes that the stack is sized to hold a slightly negative pressure, about <span data-nofact>0.10 inches of water</span>, at the arch (top of the radiant section) at <span data-nofact>120%</span> of burner release, design excess air and maximum ambient temperature. Both failure directions are dangerous:
-
-- **Too little draft or positive pressure:** hot gas escapes through peepholes and casing joints, overheating steel and risking burns to people nearby.
-- **Too much draft:** excess air is pulled in, wasting fuel and lowering efficiency.
-
-Operators should see draft at the floor and the arch, and excess oxygen in the flue gas, on their control screen. Most efficiency and flame problems show up there first. Draft and oxygen trips are part of the [instrumentation and control](/services/instrumentation-control-engineering/) design.
-
-## What goes wrong with burners and flames?
-
-A typical process burner has an air register, a windbox, a refractory tile that shapes the flame, fuel tips and a pilot. Flames should not touch tubes, refractory or each other. The Singapore NEA guide notes that intersecting flames cause incomplete combustion and that flames touching refractory deposit combustion products that attack it.
-
-Flame impingement on a tube creates a local hot spot, speeds coking inside the tube and can lead to rupture. It usually comes from fouled or damaged burner tips, wrong air settings, burners firing above design, or poor burner-to-tube spacing in the original design. The design-stage defence is adequate burner-to-tube clearance and flame length checked against vendor data at maximum firing. The operating defence is regular inspection through the peepholes.
-
-## How is tube metal temperature monitored?
-
-Tube life depends on metal temperature. Creep damage grows quickly once tubes run above their design metal temperature, and API <span data-nofact>530</span>'s design for long life assumes the temperature stays at or below that figure.
-
-On heaters with coking or fouling service, tube skin thermocouples are welded to the radiant tubes on the fire side, near the hottest point of each pass, with alarms at the design limit. Infrared thermography during operation complements them. Watch for a rising trend in one pass, which points to internal coking or flow maldistribution, before it becomes a failure.
-
-## What should a fired heater design package include?
-
-A fired heater design package should let the owner check duty, heat flux, tube temperature, draft and safeguarding before anything is fabricated. For a new or revamped heater, ask for the data sheet, the thermal rating, the tube calculations, the draft profile, burner data and the trip philosophy:
-
-- The API <span data-nofact>560</span> data sheet with duty, process conditions per pass, and design efficiency.
-- The thermal rating showing radiant and convection duties, average and peak heat flux, and maximum tube metal temperature per section.
-- Tube thickness calculations to API <span data-nofact>530</span> with the design life and corrosion allowance used.
-- The draft profile at design and maximum firing.
-- Burner data sheets with flame dimensions and turndown.
-- The safeguarding philosophy: low flow trips per pass, flame failure, high stack temperature, and fuel gas pressure limits.
-
-Brillante Engineers lists <span data-src="S2">fired heaters</span> among the individual equipment it provides engineering services for. Related [mechanical engineering](/services/mechanical-engineering/) work on vessels is described in [what a pressure vessel calculation package should contain](/news/pressure-vessel-calculation-package-pv-elite/).
-
-## Frequently asked questions
-
-### Which API standard covers fired heater design?
-
-API Standard <span data-nofact>560</span> covers design, materials, fabrication, inspection, testing and erection of fired heaters for general refinery service. API Standard <span data-nofact>530</span> covers heater tube thickness, and API RP <span data-nofact>535</span> covers burners.
-
-### What draft should a fired heater have at the arch?
-
-Design practice summarised by IEPTC sizes the stack to hold a slightly negative pressure of about <span data-nofact>0.10 inches of water</span> at the arch, at <span data-nofact>120%</span> of burner release, design excess air and maximum ambient temperature.
-
-### What causes flame impingement on heater tubes?
-
-Usually fouled or damaged burner tips, wrong air settings, burners firing above design, or too little burner-to-tube clearance in the original design. It creates hot spots, speeds coking and can lead to tube rupture.
-
-### How is heater tube metal temperature monitored?
-
-With tube skin thermocouples welded to the fire side of radiant tubes near the hottest point of each pass, alarmed at the design limit, plus infrared thermography during operation.
-
-## From point cloud to 3D model: laser scanning for brownfield revamps
-URL: https://www.brillante-engineers.com/news/point-cloud-to-3d-model-brownfield-revamps/
-Date: 2026-12-10
-
-Turning a point cloud into a 3D model is how a brownfield revamp gets designed against the plant as it really is, because the drawings almost never match the plant. Lines were rerouted, supports added and equipment swapped over years of operation, and nobody updated the isometrics. Laser scanning closes that gap: it captures the plant as it stands, as millions of measured points, so new piping can be designed against reality instead of against old paper.
-
-**Key points**
-
-- Scanner specifications are single-setup figures; specify the registered accuracy the deliverable must meet.
-- E3D and Smart 3D read point clouds for tie-ins and clash checks.
-- Model only what the new work touches; keep the rest as a cloud.
-- Blind spots in the scan look like free space, so plan scan positions carefully.
-- Tie-ins are still confirmed on site and spools keep a field fit allowance.
-
-The usual sequence on a revamp:
-
-1. Plan scan positions with someone who knows the tie-ins and new routes.
-2. Scan, register the scans and tie them to the plant survey control.
-3. Load the point cloud into the design tool.
-4. Model only what the new work touches as intelligent objects.
-5. Design the new piping and clash check it against the model and the cloud.
-6. Confirm tie-in points on site and fabricate with a field fit allowance.
-
-## What does a laser scan actually give you?
-
-A laser scan gives a point cloud: millions of measured points on every surface the scanner could see, registered into plant coordinates, with an accuracy that should be specified, not assumed. It records geometry only, so it shows where a pipe is but not its size, material or line number. Those come from modelling.
-
-A terrestrial laser scanner sweeps a beam across everything in its line of sight and records the distance to each surface. Dozens or hundreds of scan positions are then registered together into a single point cloud, usually tied to a survey control network so it sits in plant coordinates.
-
-Instrument accuracy is good. Atlantis NDT quotes a Leica <span data-nofact>RTC360</span> at about <span data-nofact>1.9 mm</span> at <span data-nofact>10 m</span>, <span data-nofact>2.9 mm</span> at <span data-nofact>20 m</span> and <span data-nofact>5.3 mm</span> at <span data-nofact>40 m</span>. SolidComp puts static scanning at around <span data-nofact>2 mm</span> and mobile scanning at about <span data-nofact>5 mm</span>. For comparison, Atlantis NDT notes that PFI ES-<span data-nofact>3</span> allows fabrication tolerances of plus or minus one eighth of an inch on pipe up to <span data-nofact>10 inches</span>. Those are single-setup instrument figures, and Atlantis NDT calls them the least important part. What matters is the accuracy of the registered cloud and of the model drawn from it. The USIBD Level of Accuracy Specification separates the two as measured and represented accuracy; published summaries place its LOA<span data-nofact>30</span> band at <span data-nofact>5 mm to 15 mm</span> and LOA<span data-nofact>20</span> at <span data-nofact>15 mm to 5 cm</span>, the bands industrial as-built scopes are most often written against. Specify both, and ask for the registration residuals.
-
-What a scan does not give you is intelligence. A point cloud knows where surfaces are, not that a surface is a <span data-nofact>6 inch</span> carbon steel line with a gate valve. That is the job of modelling.
-
-## How does a point cloud get into E3D or Smart 3D?
-
-Modern plant design tools read point clouds directly. The cloud is imported, tie-in points are taken from it, and new design is clash checked against both the cloud and any objects modelled from it. Parts being demolished can be marked so they do not raise false clashes.
-
-AVEVA's E3D Design datasheet says it can import data from any laser scanner, including FARO, Leica, Riegl, Trimble and Z+F, and use it to:
-
-- Position tie-in points on existing lines.
-- Check new design for clashes against the as-built point cloud.
-- Mark parts of the cloud as demolished, so equipment being removed does not trigger false clashes.
-
-Hexagon's case study with Technip Energies describes a similar workflow on the Smart 3D side: scans in <span data-nofact>E57</span> format are processed in Hexagon's point cloud tools, then used inside Smart 3D to model tie-ins and check new work against existing plant.
-
-Teams then choose how much of the existing plant to model as intelligent objects. A common approach is to model only what the new work touches: the lines being tied into, the steel being modified and the equipment being replaced, and keep the rest as a point cloud background for clash checking. Modelling the whole plant is rarely worth the hours unless the operator wants a full digital twin.
-
-## Where do scan-based clash checks mislead?
-
-Scan-based clash checks mislead in three ways: areas the scanner never saw look like empty space, modelled objects are less precise than the points behind them, and clearance breaches are easy to miss when only hard clashes are checked. Good scan planning and checks against the cloud itself are the defence.
-
-SolidComp highlights the three traps:
-
-- **Blind spots look like free space.** Areas the scanner could not see, behind equipment, under insulation, above cable trays, have no points. The software reads that as empty, so a new line routed there may hit something that was never scanned.
-- **Model tolerance is coarser than scan tolerance.** Points may be accurate to a few millimetres, but modelled objects are often placed to centimetre accuracy, so tight routing should be checked against the cloud itself.
-- **Hard and soft clashes differ.** A hard clash is two objects occupying the same space. A soft clash is a breach of required clearance for access, insulation or maintenance. Both need checking, and soft clashes are the ones operators complain about after start-up.
-
-The defence is scan planning. Agree scan positions with someone who knows where the tie-ins and new routes will go, and scan the congested areas from more positions. A short return visit to rescan a missed corner costs far less than a field rework.
-
-## What should a point cloud to 3D model package include?
-
-A brownfield scan and model package should prove the scan is accurate, hand over the data in formats the design tools can use, and close out every tie-in and clash. For a revamp, ask for:
-
-- The specified level of accuracy, measured and represented.
-- A registration report showing the control network, scan positions and registration accuracy.
-- The point cloud in an open format such as <span data-nofact>E57</span>, plus the native format for the design tool in use.
-- A list of tie-in points with coordinates taken from the scan and confirmed on site.
-- The as-built model of affected lines, with line numbers and specifications checked against site tags.
-- Clash reports for new design against both the model and the cloud, with each clash closed out.
-- A demolition list, cross-checked against the cloud.
-
-Field verification still matters. Scans show geometry, not wall thickness, internal condition or what is behind lagging. Tie-in spools are often fabricated with a field fit allowance on one end, so the welder can trim to the measured gap on site.
-
-Scanning normally happens while the plant is running. Most survey-grade scanners are not certified for hazardous areas, so work in classified zones usually runs under the site's permit to work with gas monitoring, and the scan schedule has to fit around those permits and around operations.
-
-## Is scanning worth it on small revamps?
-
-For a single tie-in on an open pipe rack, a tape measure and good photographs may do. Once a revamp involves several tie-ins in a congested area, new equipment in an existing module, or work during a short shutdown window, scanning usually pays back through fewer site queries and fewer spools that do not fit.
-
-Brillante Engineers lists <span data-src="S2">E3D, SP3D, CADWorx and AutoCAD Plant 3D</span> among the software it uses for [3D modelling](/services/3d-modelling/). Scanning also closes one of the common gaps in [FEED or detailed engineering](/news/feed-or-detailed-engineering/): tie-ins nobody walked. The best results on brownfield work come when the scan plan, modelling scope and tie-in list are agreed before the scanner goes to site. Hot lines routed around existing plant then go through [pipe stress analysis](/news/pipe-stress-analysis-caesar-ii-which-lines/) like any new line.
-
-## Frequently asked questions
-
-### How accurate is laser scanning for plant revamps?
-
-Atlantis NDT quotes a Leica <span data-nofact>RTC360</span> at about <span data-nofact>1.9 mm</span> at <span data-nofact>10 m</span>, and SolidComp puts static scanning at around <span data-nofact>2 mm</span> and mobile scanning at about <span data-nofact>5 mm</span>. Those are single-setup figures; the registered cloud and model should be specified to a USIBD Level of Accuracy.
-
-### Can E3D and Smart 3D use point clouds?
-
-Yes. AVEVA E3D Design imports scans from the main scanner makers for tie-ins and clash checks, and Hexagon describes Smart 3D workflows that use scans in <span data-nofact>E57</span> format to model tie-ins against existing plant.
-
-### Does the whole plant need to be modelled from the scan?
-
-Rarely. A common approach models only what the new work touches, such as tie-in lines, modified steel and replaced equipment, and keeps the rest as a point cloud background for clash checking.
-
-### Is laser scanning worth it on a small revamp?
-
-For a single tie-in on an open rack, tape and photographs may do. With several tie-ins in a congested area or a short shutdown window, scanning usually pays back through fewer site queries and fewer spools that do not fit.
-
-## Hazardous area classification: how zones are set and what they decide
-URL: https://www.brillante-engineers.com/news/hazardous-area-classification-zones-explained/
-Date: 2026-12-10
-
-Hazardous area classification answers one question for every point in a plant: how likely is a flammable gas atmosphere to be present there? The answer, a zone, then decides what electrical and instrument equipment may be installed at that point. Get the zones wrong and the plant either carries ignition sources where gas collects, or pays for explosion-protected equipment where none is needed.
-
-**Key points**
-
-- Zones come from sources of release and ventilation, not from habit or hours per year.
-- A continuous, primary or secondary grade of release usually gives Zone <span data-nofact>0</span>, <span data-nofact>1</span> or <span data-nofact>2</span> in a ventilated area.
-- The zone sets the equipment protection level; gas group and temperature class complete the selection.
-- Drains, vents, sample points and enclosed shelters are the sources most often missed.
-- Classification is one of the earliest electrical deliverables, because every Ex purchase depends on it.
-
-## What do the three zones mean?
-
-The three zones rank how likely a flammable gas atmosphere is at a point: Zone <span data-nofact>0</span> means present continuously or for long periods, Zone <span data-nofact>1</span> means likely now and then in normal operation, and Zone <span data-nofact>2</span> means unlikely, and brief if it happens. Everywhere else is non-hazardous.
-
-IEC <span data-nofact>60079-10-1</span>, the international standard for gas atmospheres, defines them as follows:
-
-- **Zone <span data-nofact>0</span>:** an explosive gas atmosphere is present continuously, for long periods or frequently. The inside of a storage tank above the liquid is the classic example.
-- **Zone <span data-nofact>1</span>:** an explosive gas atmosphere is likely to occur occasionally in normal operation.
-- **Zone <span data-nofact>2</span>:** an explosive gas atmosphere is not likely to occur in normal operation and, if it does, will persist for a short period only.
-
-Areas outside these are non-hazardous. API RP <span data-nofact>505</span> applies the same three-zone system in American practice for petroleum facilities. On UK-practice and many Gulf projects, the Energy Institute's Model Code of Safe Practice Part <span data-nofact>15</span> (EI <span data-nofact>15</span>) is widely used to set zone extents.
-
-Some guidance documents attach hours per year to each zone. As Ex Knowledge points out, the standard itself sets no hour limits; the zone follows from the release and the ventilation, not from a time budget.
-
-## How is a zone actually set?
-
-The method in IEC <span data-nofact>60079-10-1</span> starts with sources of release, not with areas. Every flange, seal, vent, drain, sample point and relief outlet that can release flammable material is listed and given a grade:
-
-- **Continuous grade:** releases continuously or for long periods.
-- **Primary grade:** expected to release periodically or occasionally in normal operation.
-- **Secondary grade:** not expected to release in normal operation and, if it does, only infrequently and for short periods.
-
-The grade of release combines with ventilation to give the zone. API RP <span data-nofact>505</span> summarises the usual outcome: a continuous grade source leads to Zone <span data-nofact>0</span>, a primary grade to Zone <span data-nofact>1</span>, and a secondary grade to Zone <span data-nofact>2</span>, all in adequately ventilated areas. Poor ventilation can make the zone more severe. Strong dilution can reduce the extent, and in some cases lets an area be treated as non-hazardous, which the standard marks with an NE suffix, such as Zone <span data-nofact>2</span> NE, when the release is too small to matter.
-
-The extent of each zone is the distance at which the released gas dilutes below its lower flammable limit, with a safety margin. It depends on release rate, gas density, ventilation velocity and whether the area is open, sheltered or enclosed. The <span data-nofact>2020</span> edition gives calculation methods for release rates and dilution. Many operators also use the typical zone extents illustrated in API RP <span data-nofact>505</span> for common equipment, which are quicker to apply but usually more conservative.
-
-## What does a hazardous area classification study need as input?
-
-A credible study starts from the process design, not from the plot plan. It needs every point that can release flammable material, the properties and conditions of each stream, the layout and ventilation of each area, and the way the plant is really operated and maintained, because routine sampling and draining create releases too.
-
-Inputs include:
-
-- The P&IDs, with every potential release point identified.
-- Process data for each stream: composition, operating pressure and temperature, and whether the fluid is gas, liquid above its flash point, or flashing.
-- Material properties: lower flammable limit, relative density, autoignition temperature and gas group.
-- Equipment layout, building drawings and the ventilation design for enclosed areas such as analyser houses and compressor shelters.
-- Operating and maintenance practice, such as routine sampling, draining and pig launching, which creates releases the P&IDs do not show.
-- The site's local wind data, where open-area ventilation is credited.
-
-The output is a set of hazardous area schedules (one row per source, with grade, zone and extent) and plan and elevation drawings showing zone boundaries. Those drawings are what the electrical and instrument teams design to.
-
-## How do zones drive equipment selection?
-
-Each zone sets the minimum equipment protection level (EPL) for anything electrical installed there, under IEC <span data-nofact>60079-14</span>. The gas group, the temperature class and the certified ambient range then narrow the choice, so a zone drawing turns directly into the specification for every motor, light, junction box and instrument.
-
-| Zone | Gas atmosphere | Usual grade of release (ventilated area) | Equipment protection level |
-|---|---|---|---|
-| Zone <span data-nofact>0</span> | Present continuously or for long periods | Continuous | Ga |
-| Zone <span data-nofact>1</span> | Likely occasionally in normal operation | Primary | Gb or Ga |
-| Zone <span data-nofact>2</span> | Not likely in normal operation, short if it occurs | Secondary | Gc, Gb or Ga |
-
-Selection also needs the gas group (IIA, IIB or IIC, with IIC covering the most easily ignited gases), the temperature class so that hot surfaces stay below the gas's autoignition temperature, and the ambient temperature range the equipment is certified for. IECEx's overview of the <span data-nofact>2024</span> edition lists all four as inputs to equipment selection.
-
-Every Ex device bought, its certificate, and its installation method then trace back to the zone drawing. A late change to a zone boundary after equipment is ordered can mean replacing motors, junction boxes, lighting and instruments, so classification is one of the earliest electrical deliverables on a project.
-
-## Where do projects commonly go wrong?
-
-Most classification errors come from shortcuts: zone extents copied from another plant, enclosed shelters treated like open areas, small sources such as drains and vents left off the list, and drawings not updated after the design changes. Each one either leaves ignition sources where gas collects or buys protection nobody needed. The patterns:
-
-- **Classifying by habit.** Copying zone extents from a previous plant without checking release rates and ventilation either wastes money or misses hazards.
-- **Ignoring enclosed areas.** Analyser houses and compressor shelters often need forced ventilation with gas detection and alarms, and those systems must be designed together with the classification.
-- **Forgetting drains and vents.** Open drain hubs, tank vents and sample points are easy to leave off the source list.
-- **No update after changes.** A new flange, a relocated vent or a ventilation change alters the zones, and the drawings must be revised before construction.
-
-Gulf operators such as ADNOC and Saudi Aramco also add their own company standards on top of IEC or API practice, so the project specification should name which document governs before the study starts.
-
-Brillante Engineers provides [electrical engineering](/services/electrical-engineering/) and [instrumentation and control engineering](/services/instrumentation-control-engineering/) for oil and gas facilities, with the classification usually issued during [FEED](/news/feed-or-detailed-engineering/). The method, the governing code and the ventilation assumptions belong in the kickoff minutes, because every Ex certificate bought later depends on them.
-
-## Frequently asked questions
-
-### What is the difference between Zone <span data-nofact>0</span>, Zone <span data-nofact>1</span> and Zone <span data-nofact>2</span>?
-
-Under IEC <span data-nofact>60079-10-1</span>, Zone <span data-nofact>0</span> has an explosive gas atmosphere continuously or for long periods, Zone <span data-nofact>1</span> is likely to have one occasionally in normal operation, and Zone <span data-nofact>2</span> is not likely to have one in normal operation and only briefly if it does.
-
-### Which standard covers hazardous area classification?
-
-IEC <span data-nofact>60079-10-1</span> is the international standard for gas atmospheres. API RP <span data-nofact>505</span> applies the same three-zone system to petroleum facilities in American practice. Gulf operators such as ADNOC and Saudi Aramco add their own company standards.
-
-### What equipment can be used in Zone <span data-nofact>1</span>?
-
-Under IEC <span data-nofact>60079-14</span>, Zone <span data-nofact>1</span> needs equipment with protection level Gb or Ga, suited to the gas group and with a temperature class below the gas's autoignition temperature.
-
-### What does NE mean in a zone classification?
-
-NE marks a zone of negligible extent, such as Zone <span data-nofact>2</span> NE, where strong dilution makes the release too small to matter, so the area can be treated as non-hazardous.
-
-## How EPC contractors use proposal engineering to win bids
-URL: https://www.brillante-engineers.com/news/epc-proposal-engineering-win-bids/
-Date: 2026-12-10
-
-An EPC bid is a fixed promise built on a few weeks of engineering. EPC proposal engineering is the work that turns the client's invitation to bid (ITB) into quantities, vendor prices and a list of risks, so the price is low enough to win and safe enough to deliver. Many lump-sum losses trace back to something the tender team did not read, count or ask.
-
-**Key points**
-
-- The ITB review produces two things: technical queries for the client and the assumptions the estimate rests on.
-- A tender estimate usually sits at AACE Class <span data-nofact>2</span>, tighter than the FEED estimate the client approved.
-- Quantities come from the model, from factors or from stated allowances, and the bid should say which.
-- Vendor quotes are judged technically first and normalised before prices are compared.
-- Tender engineering is worth doing only where it changes the price or the risk.
-
-## What does EPC proposal engineering do first, when the ITB arrives?
-
-It starts with the ITB review, before any pricing. The tender team reads the whole package, logs what conflicts or is missing, and sends those questions to the client before the clarification deadline, while recording the assumptions the estimate will rest on.
-
-Engineers from each discipline read the scope of work, the FEED package, the specifications and the commercial terms, and sort every point into clear, conflicting or missing. Conflicts and gaps become numbered technical queries; anything the client will not answer in time becomes a stated assumption.
-
-Common findings at this stage:
-
-- Specifications that contradict the data sheets, or two specifications that contradict each other.
-- FEED P&IDs that do not match the heat and material balance.
-- Tie-ins on a brownfield site with no survey data.
-- Scope split gaps: who supplies the control system, who does commissioning spares, who designs foundations for client-supplied equipment.
-- Local codes or client standards the FEED did not apply.
-
-Every one of these is either a query, an exclusion or a priced allowance. Leaving it silent is how a contractor ends up paying for it.
-
-## How good does the estimate need to be?
-
-AACE International Recommended Practice <span data-nofact>18R-97</span> classes estimates by project definition. A bid or tender estimate is typically Class <span data-nofact>2</span>: definition of <span data-nofact>30% to 75%</span>, prepared with "detailed unit cost with forced detailed take-off", and an expected range of about <span data-nofact>-5% to -15%</span> low and <span data-nofact>+5% to +20%</span> high. The FEED estimate the client approved was probably Class <span data-nofact>3</span>, with a wider range.
-
-That gap is the contractor's problem. The client's FEED gives definition; the contractor has to add enough engineering in a few weeks to price at bid accuracy. AACE <span data-nofact>36R-08</span> also points out that in a lump-sum bid the client loses insight into how the estimate was built, which adds uncertainty about whether the contractor can perform, particularly on low bids. A transparent basis of estimate helps the bid as well as the contractor.
-
-## Where does the material take-off come from?
-
-In a tender, the material take-off comes from the FEED model or layouts where they are good enough, from factors on similar past projects where they are not, and from stated allowances for what cannot yet be counted. Bulk materials such as pipe, fittings, valves, steel, cable and concrete make up much of it.
-
-The three methods:
-
-- **Model or layout based.** Where the FEED includes a 3D model or reliable layouts, pipe lengths and fittings are taken off line by line.
-- **Factored.** Where layouts are immature, quantities come from ratios on similar past projects, for example tonnes of steel per tonne of equipment.
-- **Allowances.** Items too uncertain to count carry a stated allowance and a reason.
-
-The bid is stronger when the tender team knows which items came from which method, and when growth allowances on factored quantities are explicit rather than hidden in unit rates.
-
-Valve Magazine describes the next step for valves, which applies to most tagged and bulk items: the MTO, specifications and data sheets go to potential suppliers for technical and commercial quotations, followed by rounds of clarification.
-
-## How are vendor quotes evaluated?
-
-Vendor quotes are evaluated in two separate passes: technical first, then commercial. Engineers check each quote against the requisition, and only the technically acceptable ones are normalised and compared on price, so a cheap offer that leaves out testing, spares or supervision never wins by accident.
-
-Discipline engineers do the technical bid evaluation (TBE): each quote is checked against the requisition for code, material, performance, deviations, documentation, inspection and spares, and rated acceptable, acceptable after clarification, or not acceptable.
-
-Before prices are compared, they are normalised. If one vendor excluded commissioning spares or site supervision, the cost of those items is added back.
-
-## What engineering is worth doing during the tender?
-
-Only the engineering that changes the price or the risk is worth doing in a tender, because every bid hour is spent at the contractor's own cost and may never be recovered. In practice that means checking the FEED where an error would change major equipment, and quantifying what drives cost. The usual sequence:
-
-1. Check the process design at key points, such as equipment sizes and relief loads, where a FEED error would change major equipment.
-2. Firm up layouts enough to quantify piping and steel with confidence.
-3. Get budget quotes with weights and dimensions for long-lead items, so foundations and lifting are realistic.
-4. Build the deliverables list and estimate engineering hours by discipline.
-5. Write the technical part of the proposal: execution plan, compliance statements, deviations and exclusions.
-
-## What makes a technical proposal convincing?
-
-Specifics convince evaluators, because most proposals they read say the same general things. A proposal stands out when it answers every clause, keeps deviations short and justified, and shows the codes, software and review steps each discipline will use. That proves the team has read the package closely.
-
-Clarification questions are part of the proposal too. Raising them early, in writing and through the client's stated channel, turns gaps in the ITB into shared assumptions instead of priced risk. Keeping a log of every question and answer also gives the estimate a clear audit trail.
-
-## How can an outside office help a tender team?
-
-An outside engineering office adds hands for the short peak of a tender, when deadlines do not move and the contractor's own engineers are already committed. It typically takes on the countable, checkable work: material take-offs, data sheets and technical bid evaluations, leaving the bid manager and estimators to price and decide.
-
-Brillante Engineers offers [EPC proposal support](/services/epc-proposal-support/) alongside process, piping, mechanical, pipeline, electrical, instrumentation, civil and 3D modelling disciplines. Piping quantities in particular depend on layout maturity; see [piping engineering](/services/piping-engineering/). Where the FEED itself is thin, [FEED or detailed engineering](/news/feed-or-detailed-engineering/) explains what each stage should deliver.
-
-## Frequently asked questions
-
-### What is proposal engineering in an EPC bid?
-
-It is the engineering a contractor does during a tender to turn the client's invitation to bid into quantities, vendor prices and a list of risks, so the lump-sum price is low enough to win and safe enough to deliver.
-
-### How accurate is an EPC bid estimate?
-
-AACE International Recommended Practice <span data-nofact>18R-97</span> typically classes a bid or tender estimate as Class <span data-nofact>2</span>, with <span data-nofact>30% to 75%</span> project definition and an expected range of about <span data-nofact>-5% to -15%</span> low and <span data-nofact>+5% to +20%</span> high.
-
-### What is a technical bid evaluation?
-
-A technical bid evaluation (TBE) checks each vendor quote against the requisition for code, material, performance, deviations, documentation, inspection and spares. Only technically acceptable bids go on to the commercial comparison.
-
-### Why send clarification questions during a tender?
-
-Raising questions early, in writing, turns gaps in the ITB into shared assumptions instead of priced risk, and the question log gives the estimate a clear audit trail.
-
-## Oil trunk line engineering: pressure, surge, pigging and leak detection
-URL: https://www.brillante-engineers.com/news/oil-trunk-line-engineering-asme-b31-4/
-Date: 2026-12-10
-
-An oil trunk line carries crude from a gathering point or processing facility to a terminal, refinery or export point, often across long distances and difficult ground. Its design is mostly about four things: setting the right design pressure along its length, controlling surge, keeping it clean by pigging, and finding leaks quickly. A widely used governing code is ASME <span data-nofact>B31.4</span>, though some countries and operators specify others.
-
-**Key points**
-
-- Design pressure follows the hydraulic profile, so wall thickness can vary along the route.
-- ASME <span data-nofact>B31.4</span> lets surge exceed the internal design pressure by no more than <span data-nofact>10%</span>.
-- A crude line should be piggable for inspection tools from day one.
-- Block valve locations come from a release hazard analysis.
-- Leak detection is only as good as the metering and instruments designed into the line.
-
-Typical order of work on a new trunk line:
-
-1. Fix the design basis: crude properties, flows, delivery pressure and code.
-2. Select the route and survey it.
-3. Run the steady-state hydraulics and set pump stations, diameter and wall thickness along the profile.
-4. Run the surge study with vendor valve and pump data, and add protection where needed.
-5. Place block valves from the release hazard analysis.
-6. Lay out pig launchers and receivers and check every fitting for tool passage.
-7. Specify metering, instruments and SCADA to suit the leak detection method.
-
-## How is design pressure set along an oil trunk line?
-
-Design pressure is set point by point from the hydraulic profile: static head from elevation, friction loss from the flow, and back pressure at the delivery end. The line just downstream of a pump station sees the most, so wall thickness or pressure rating can change along the route instead of being the same everywhere.
-
-ASME <span data-nofact>B31.4</span> requires the internal design pressure at any point to be at least the maximum steady-state operating pressure at that point, and at least the static head pressure there with the line shut in. On hilly routes the shut-in case often governs the low points. The operating pressure is the sum of three parts:
-
-- **Static head** from elevation differences along the route.
-- **Friction head** still to be overcome downstream, which falls steadily from pump station to delivery point.
-- **Back pressure** at the delivery end, from the receiving tank, terminal or downstream facility.
-
-On a long line with changing terrain, the pressure profile is anything but flat. High points see lower pressure, low points see higher pressure, and the line just downstream of a pump station sees the most. Designers use the hydraulic profile to vary wall thickness or pressure rating along the route, so that thick pipe goes only where it is needed.
-
-The hydraulic study also decides pump station spacing, pipe diameter and whether drag-reducing agents or heating are worth considering for viscous crude. These choices interact with capital and operating cost and are best settled in [FEED](/news/feed-or-detailed-engineering/).
-
-## Why does surge get so much attention?
-
-Surge is the pressure wave that follows a fast valve closure or a pump trip, and on a long crude line it can push pressure above the design value. A transient study checks every credible event against the code limit and sizes the protection, such as slower valve closure or surge relief, before equipment is bought.
-
-When a valve closes quickly or a pump trips, the moving liquid column stops suddenly and a pressure wave travels up and down the line. Because crude is almost incompressible, these surge pressures can be large.
-
-<span data-nofact>B31.4</span> sets a limit on surge: pressure rise from surges and other variations from normal operation must not exceed the internal design pressure at any point by more than <span data-nofact>10%</span>. Argonne National Laboratory's technical memorandum on liquid pipelines states a similar <span data-nofact>110%</span> limit, but relative to the maximum operating pressure, so check which basis the project applies.
-
-A surge study, usually with a transient simulation, checks every credible event: emergency shutdown valve closure at the terminal, pump trips, power failure at a station and check valve slam. Where surge exceeds the limit, the usual remedies are slower valve closure, surge relief valves discharging to a tank, or changes to pump trip logic. The study needs real valve closure times and pump inertia, so vendor data must be in hand.
-
-## What does pigging do for a crude line?
-
-Pigging keeps a crude line clean and lets it be inspected. Pigs pushed by the flow remove wax and deposits, sweep water and solids out of low points where corrosion starts, and carry intelligent tools that measure wall loss and dents. A line has to be designed for this from the start.
-
-SPE's overview of pipeline pigging notes that crude lines are pigged to keep water and solids from collecting at low points, especially when flow velocities are below about <span data-nofact>3 feet per second</span>. Water standing at low points is a classic location for internal corrosion. The same overview notes that pig runs of <span data-nofact>50</span> to <span data-nofact>100 miles</span> are normal and runs over <span data-nofact>200 miles</span> are best avoided, which affects where launchers and receivers go.
-
-Designing for pigging means:
-
-- Launchers and receivers sized for intelligent inspection tools, not just cleaning pigs.
-- Bends with a large enough radius for those tools to pass.
-- Full-bore valves and barred tees at branches.
-- No changes in internal diameter that a tool cannot handle.
-
-Making a line piggable after it is built is expensive. Making it piggable at design is mostly a matter of specifying the right fittings.
-
-## How are block valves and leak detection handled?
-
-Block valves limit how much oil can escape after a rupture, and leak detection limits how long it takes to notice. Valve locations come from an analysis of release hazards along the route, and the leak detection method, from patrols to computer monitoring, depends on the metering and instruments built into the line.
-
-<span data-nofact>B31.4</span> requires block valves to limit hazard and damage from an accidental discharge. Mainline block valves go on the upstream side of major river crossings and public water supply reservoirs, with a block or check valve on the downstream side, and every mainline valve location must be confirmed by an analysis of the hazards and impacts of a release. The Argonne memorandum notes that valve spacing is one of the main ways to limit the consequence of a spill.
-
-For leak detection, paragraph <span data-nofact>451.11</span> of <span data-nofact>B31.4</span> lets the operator choose the method, from right of way patrols to continuous computer monitoring, and says API RP <span data-nofact>1130</span> should be followed where computer-based monitoring is used. The common computer-based approaches are:
-
-- **Mass or volume balance** comparing metered flow in and out.
-- **Real-time transient models** that predict pressure and flow and flag differences from the measured values.
-- **Pressure point analysis** that looks for the pressure drop a leak causes.
-
-Each method's sensitivity depends on the quality of the metering, the instruments along the line and the SCADA system that brings the data back. A leak detection system bolted onto a line designed without enough instruments rarely performs well.
-
-## What should an oil trunk line design basis cover?
-
-The design basis should fix the crude, the flows, the delivery conditions, the code, corrosion control, the route constraints and the pigging, surge and leak detection philosophies before route selection and hydraulics start. Settling these early avoids redesign once the route survey comes back.
-
-It should fix:
-
-- Crude properties over the life of the field: density, viscosity, pour point, wax content and water cut.
-- Design flow rates, including turndown and future expansion.
-- Delivery pressure and terminal conditions.
-- Code, design factors and any operator or country requirements.
-- Corrosion allowance and the internal and external corrosion control strategy.
-- Route constraints: river, road and pipeline crossings, terrain, and access for construction and later maintenance.
-- Pigging, surge and leak detection philosophies.
-
-Brillante Engineers lists <span data-src="S2">Oil Trunk Lines</span> among its project experience. A design basis that settles these points early is what keeps a trunk line from being redesigned after the route is surveyed. Hydraulics, surge and route work sit with Brillante's [pipeline engineering](/services/pipeline-engineering/) team, and the stations' piping follows the approach in [which lines need pipe stress analysis](/news/pipe-stress-analysis-caesar-ii-which-lines/).
-
-## Frequently asked questions
-
-### Which code governs oil trunk line design?
-
-ASME <span data-nofact>B31.4</span> is a widely used code for liquid hydrocarbon pipelines, including crude oil trunk lines. Some countries and operators specify other codes, so the project specification should name the governing one.
-
-### How much surge pressure does ASME <span data-nofact>B31.4</span> allow?
-
-<span data-nofact>B31.4</span> limits the pressure rise from surges and other variations from normal operation to no more than <span data-nofact>10%</span> above the internal design pressure at any point.
-
-### Why are crude oil lines pigged?
-
-To remove wax and deposits, to sweep out water and solids that collect at low points where internal corrosion starts, and to carry inspection tools that measure wall loss and dents.
-
-### How are leaks detected on a crude oil trunk line?
-
-<span data-nofact>B31.4</span> lets the operator choose the method. Where computer-based monitoring is used, API RP <span data-nofact>1130</span> should be followed; common methods are mass or volume balance, real-time transient models and pressure point analysis.
-
-## Pipe stress analysis with CAESAR II: which lines need it and why
-URL: https://www.brillante-engineers.com/news/pipe-stress-analysis-caesar-ii-which-lines/
-Date: 2026-12-10
-
-Not every pipe needs pipe stress analysis in a computer model, but every pipe needs a decision about whether it does. ASME <span data-nofact>B31.3</span> lets a designer skip formal flexibility analysis only in narrow cases. Everything else, and in practice every hot, large, or equipment-connected line, goes into a tool such as CAESAR II. The real skill is drawing up the critical line list early and getting it right.
-
-**Key points**
-
-- ASME <span data-nofact>B31.3</span> exempts only a few lines from formal pipe stress analysis.
-- Each project screens lines into a critical line list; issue it before routing starts.
-- CAESAR II checks sustained, expansion, occasional and operating load cases.
-- Equipment nozzle loads cause most redesign, because their allowables are low.
-- A stress package should end with a list of open items that could change the results.
-
-## When does pipe stress analysis become mandatory?
-
-Under ASME <span data-nofact>B31.3</span>, pipe stress analysis is needed for every line except a few: a copy of a system with a good service record, a system judged by comparison with analysed ones, or a simple uniform line with two anchors that passes an empirical check. Hot, large and equipment-connected lines rarely qualify.
-
-Paragraph <span data-nofact>319.4.1</span> of ASME <span data-nofact>B31.3</span> says formal flexibility analysis is not required when a piping system meets one of three conditions:
-
-- It duplicates, or replaces without significant change, a system with a successful service record.
-- It can be judged adequate by comparison with previously analyzed systems.
-- It is of uniform size, has no more than two points of fixation and no intermediate restraints, and falls within an empirical equation.
-
-That empirical check compares the pipe's outside diameter and resultant thermal displacement with the developed length and the straight-line distance between anchors. The code warns that it gives no assurance that terminal reactions will be acceptably low, and that it should be used with caution in severe cyclic service or with unusual configurations.
-
-A worked example from Formación Industrial shows how quickly the shortcut runs out. An L-shaped NPS <span data-nofact>6</span> line with legs of <span data-nofact>20 m</span> and <span data-nofact>8 m</span>, heated from <span data-nofact>20°C</span> to <span data-nofact>220°C</span>, scores <span data-nofact>208.5</span> and fails against the older fixed constant of <span data-nofact>208.3</span>. The same source notes that recent editions write the limit as <span data-nofact>K1</span> = <span data-nofact>208,000</span>·SA/Ea, about <span data-nofact>212</span> for <span data-nofact>A106</span> Grade B at <span data-nofact>200°C</span>, so under a current edition the line would just pass. Lengthen the short leg to <span data-nofact>12 m</span> and the score falls to <span data-nofact>125</span>, so the line passes. Even a simple L sits right at the edge at a modest temperature.
-
-## Which lines go on the critical line list?
-
-The critical line list names every line that gets a formal stress model. It is built from the line list and P&IDs using thresholds on size, temperature, pressure and connected equipment, and it must be issued before routing starts so that loops and supports get the space they need.
-
-Because the code exemptions are narrow, every project writes its own screening criteria into a critical line list. The thresholds differ by company, but a sample list reproduced by Xceed Engineering includes:
-
-- Lines of <span data-nofact>6 inches</span> and larger at <span data-nofact>250°F</span> or above.
-- All lines at <span data-nofact>600°F</span> or above.
-- All lines of <span data-nofact>16 inches</span> and larger.
-- Lines of <span data-nofact>3 inches</span> and larger connected to rotating equipment.
-- Lines of <span data-nofact>4 inches</span> and larger connected to air coolers or fired heaters.
-- Lines connected to reciprocating compressors or pumps.
-- Pressure relief systems, alloy and lined lines, and lines above <span data-nofact>2,000 psi</span>.
-
-Many companies also screen cold service, vacuum lines, jacketed lines and long lines on pipe racks where thermal growth adds up. The list is a process and piping deliverable, built from the line list and P&IDs. It should be issued before routing starts, because a stress engineer who first sees a line after the model is frozen can only add loops and supports into whatever space is left.
-
-## What does a CAESAR II model check?
-
-A CAESAR II model treats the pipe as a beam with its supports, restraints, flanges, valves and equipment connections, then checks it under four groups of loads: sustained, thermal expansion, occasional events and operating conditions. The results show whether code stresses pass and what loads reach supports and equipment.
-
-| Load case | What it checks | Typical failure |
-|---|---|---|
-| Sustained | Weight plus pressure against the hot allowable | Sagging spans, unsupported valves |
-| Expansion | Thermal stress range against the allowable range | Lines too stiff between anchors |
-| Occasional | Wind, seismic, relief thrust, slugs | Missing guides or restraints |
-| Operating | Real support loads and movements | Loads too high for steel or equipment |
-
-Sustained longitudinal stress must stay within the allowable at temperature, <span data-nofact>Sh</span>. The expansion stress range is compared with <span data-nofact>SA = f(1.25Sc + 0.25Sh)</span>, where f reduces the allowable for many cycles. Occasional loads are checked with the allowable raised to <span data-nofact>1.33</span> times Sh, and the operating case gives the support loads and displacements that go to the civil and structural engineers.
-
-Passing code stress is only half the job. The other half is the loads the pipe puts on equipment.
-
-## Why do equipment nozzles cause most of the redesign?
-
-Equipment nozzles cause most redesign because the allowable loads on pumps, compressors, turbines and air coolers are set by their own standards and are often far lower than what the pipe can carry. A line that passes code stress can still overload a pump nozzle several times over.
-
-Pumps, compressors, turbines and air coolers, usually specified by the [mechanical engineering](/services/mechanical-engineering/) team, have allowable nozzle loads set by their own standards, and these are often far lower than what the pipe itself can take. CAESAR II's equipment checks cover API <span data-nofact>610</span> for centrifugal pumps, API <span data-nofact>617</span> for compressors, NEMA SM <span data-nofact>23</span> for steam turbines, API <span data-nofact>661</span> for air coolers, API <span data-nofact>560</span> for fired heaters and HEI for feedwater heaters.
-
-A pump suction that passes code stress easily can still overload the pump nozzle by several times its allowable. Typical fixes are an extra bend for flexibility, a guide that carries the load without stopping the growth, or a spring support that holds the weight through the thermal movement. Each fix needs space, and space is cheapest to reserve at the start of layout. That is the strongest argument for agreeing the critical line list and nozzle loads with vendors before routing.
-
-## What should the stress deliverables include?
-
-A good stress package lets someone else check the analysis and use its results: the stress isometric, the input data, the load case results, nozzle loads against allowables, support loads for the structural team and flange checks, closed by a list of open items. For each critical system it contains:
-
-- A stress isometric showing node numbers, supports and their types, and spring data.
-- The input echo with design conditions, material, corrosion allowance, insulation and fluid density.
-- Load case results with code stress ratios and the governing node.
-- Equipment nozzle loads compared with vendor or standard allowables.
-- Support loads and displacements for the structural team.
-- Flange leakage checks where the system calls for them.
-
-A list of open items should close the package: vendor allowables still to be confirmed, assumed spring data and any assumed equipment flexibility. Each one is a reason the results may change, so the list tells the reader how final the analysis really is.
-
-Brillante Engineers lists <span data-src="S2">CAESAR II</span> among the software it uses for [piping engineering](/services/piping-engineering/). Fired heater design itself is covered in [fired heater engineering basics](/news/fired-heater-engineering-basics/). A short meeting between process, piping and stress engineers at the start of layout to agree the critical line list costs a few hours. Missing a hot line until after the model is frozen usually costs a great deal more.
-
-## Frequently asked questions
-
-### When is pipe stress analysis not required under ASME <span data-nofact>B31.3</span>?
-
-Paragraph <span data-nofact>319.4.1</span> exempts a system that duplicates one with a successful service record, one judged adequate by comparison with analysed systems, or a uniform line with no more than two fixation points that passes the empirical equation.
-
-### Which lines need a CAESAR II stress analysis?
-
-Those on the project's critical line list: typically hot and large lines, lines connected to rotating equipment, air coolers or fired heaters, relief systems, and high-pressure, alloy or lined lines. Thresholds vary by company.
-
-### What load cases does a pipe stress model check?
-
-Sustained (weight plus pressure), expansion (thermal displacement stress range), occasional (wind, seismic, relief thrust, slugs added to sustained) and operating, which gives support loads and displacements.
-
-### Why do pump nozzle loads fail when pipe stress passes?
-
-Equipment standards such as API <span data-nofact>610</span> set nozzle allowables far lower than what the pipe itself can take. Extra bends, guides or spring supports are the usual fixes, and each needs space reserved early in layout.
-
 ## TEG gas dehydration for large trains: design choices that matter
 URL: https://www.brillante-engineers.com/news/teg-gas-dehydration-design/
-Date: 2026-12-10
+Date: 2026-12-11
 
-TEG gas dehydration meets its water dew point through one number above all: the purity of the lean triethylene glycol. Circulation rate and contactor stages help, but if the glycol is not dry enough, no amount of extra flow will get the gas to spec. Sizing a large dehydration train is mostly about getting that purity reliably, at the lowest fuel and emissions cost.
+TEG gas dehydration meets its water dew point through one number above all: the purity of the lean triethylene glycol. Circulation rate and contactor trays help, but if the glycol is not dry enough, no amount of extra flow will get the gas to spec. Sizing a large dehydration train is mostly about getting that purity reliably, at the lowest fuel and emissions cost.
 
 Brillante's major projects include <span data-src="S2">20 x 100 MMSCFD Gas Dehydration Units</span>. This article is general design guidance from public sources and does not describe that project's details.
 
 **Key points**
 
 - Lean TEG purity sets the achievable dew point; circulation cannot make up for wet glycol.
-- The reboiler has a ceiling of about <span data-nofact>204°C (400°F)</span>, so extra purity comes from stripping gas or enhanced regeneration.
-- About <span data-nofact>3 gallons of TEG per pound of water</span> is the usual circulation starting point.
-- Most operating trouble starts with dirty inlet gas, not with the contactor itself.
-- BTEX at the still vent is a design item, not an afterthought.
+- The reboiler has a ceiling of about <span data-nofact>204 to 206°C (400 to 404°F)</span>, so extra purity comes from stripping gas or enhanced regeneration.
+- Design references give <span data-nofact>2 to 6 gallons of TEG per pound of water</span>, with <span data-nofact>3</span> the usual starting point.
+- Real contactor trays reach only about <span data-nofact>20 to 35%</span> efficiency, so never count simulation stages as trays.
+- Dirty inlet gas causes most foaming and glycol loss, and BTEX at the still vent is a design item from day one.
 
 ## How is a TEG gas dehydration unit sized?
 
-A TEG gas dehydration unit is sized from the dew point depression it must achieve. Work out the inlet water content at contactor pressure and temperature, compare it with the outlet spec, and that gap fixes the lean glycol purity. Purity then decides whether stripping gas is needed, and only after that do circulation rate and contactor stages follow.
+TEG gas dehydration design starts from the water dew point the dry gas must meet. That outlet dew point, at the contactor temperature, fixes the lean TEG purity, which the Sivalls method puts at about <span data-nofact>99.5 wt%</span> for most designs. The dew point depression then sets the circulation, at <span data-nofact>2 to 6 gallons</span> of TEG per pound of water removed, and the contactor trays.
 
 The steps, in order:
 
 1. Fix the design cases: full rate, turndown and the hottest summer inlet temperature.
 2. Calculate the inlet water content and the dew point depression each case needs.
-3. Choose the lean TEG purity that meets the worst case, with margin.
+3. Choose the lean TEG purity that meets the outlet dew point at the hottest contactor temperature, with margin.
 4. Decide the regeneration method that delivers that purity.
-5. Set the circulation rate and the number of contactor stages together.
+5. Set the circulation rate and the number of contactor trays together.
 6. Check reboiler duty, fuel use and the BTEX load at the still vent.
+
+## What does a worked TEG sizing example look like?
+
+The classic worked example in the Sivalls design paper sizes a field dehydrator for <span data-nofact>10 MMSCFD</span> of gas at <span data-nofact>1,000 psig</span> and <span data-nofact>100°F</span>, dried to <span data-nofact>7 lb of water per MMSCF</span>. Read from the water content chart, the gas must lose about <span data-nofact>54 lb</span> of water per MMSCF, a dew point depression of <span data-nofact>67°F</span>.
+
+| Step | Value in the Sivalls example |
+|---|---|
+| Inlet water content at <span data-nofact>1,000 psig, 100°F</span> | <span data-nofact>61 lb/MMSCF</span> |
+| Outlet water content (specification) | <span data-nofact>7 lb/MMSCF, a 33°F dew point</span> |
+| Water removed and dew point depression | <span data-nofact>54 lb/MMSCF and 67°F</span> |
+| Design choices | <span data-nofact>99.5 wt% lean TEG at 3.0 gal per lb of water</span> |
+| Contactor diameter | <span data-nofact>24 inch OD</span>, read from the gas capacity chart at operating pressure |
+| Actual trays | <span data-nofact>4.5</span> from the tray chart, rounded up to <span data-nofact>5</span> |
+
+The same steps scale to a large train. What changes is the margin: a bigger train is checked at more cases, and every design figure is confirmed in a simulator with a property package validated for glycol systems.
 
 ## What sets the lean glycol purity?
 
-Regeneration sets it. Rich glycol is boiled in a reboiler at close to atmospheric pressure and the water leaves up the still column. Because TEG degrades above about <span data-nofact>204°C (400°F)</span>, the reboiler temperature has a ceiling, and that ceiling limits how dry simple boiling can make the glycol. Going further needs stripping gas or a special process.
+Regeneration sets it. Rich glycol is boiled in a reboiler at close to atmospheric pressure and the water leaves up the still column. Because TEG degrades above about <span data-nofact>204 to 206°C (400 to 404°F)</span>, the reboiler temperature has a ceiling. Trimeric gives about <span data-nofact>98.6 wt%</span> TEG as the equilibrium purity at <span data-nofact>400°F</span> and atmospheric pressure, and John M. Campbell gives <span data-nofact>98.7 wt%</span> at <span data-nofact>404°F (206°C)</span>, so going further needs stripping gas or a special process.
 
-Sources differ on the exact degradation figure by a few degrees, but most designs run the reboiler at about <span data-nofact>175 to 205°C</span>. The usual options compare like this:
+Most designs run the reboiler at about <span data-nofact>175 to 204°C</span>. The usual options compare like this:
 
 | Regeneration method | Typical lean TEG purity | When it is used |
 |---|---|---|
-| Reboiler only, near atmospheric pressure | <span data-nofact>About 98.6 to 98.9 wt%</span> | Modest dew point depression |
-| Reboiler plus stripping gas (in the reboiler or a packed column) | <span data-nofact>About 99.5 wt% or higher</span> | Most pipeline specifications |
+| Reboiler only, near atmospheric pressure | <span data-nofact>About 98.6 to 98.7 wt%</span> | Modest dew point depression |
+| Reboiler plus stripping gas (in the reboiler or a packed column) | <span data-nofact>About 99.5 wt% or higher</span> | Lower dew points, hot contactors, or where margin is needed |
 | Proprietary enhanced regeneration | Higher again | Very low dew points |
 
-Stripping gas works by lowering the partial pressure of water above the glycol. At scale it is a real fuel load, which matters in the multi-train layout discussed below.
+The contactor never quite reaches equilibrium, so purity is set with margin. Trimeric recommends a margin of about <span data-nofact>10 to 20°F</span> on the dew point to cover the gap between equilibrium and real operation.
+
+## Should the design use the water dew point or the hydrate temperature?
+
+For very low dew point specifications, check both. Standard water content charts assume the water condenses as a liquid. Below the gas’s hydrate temperature it condenses as hydrate instead, and John M. Campbell notes that gas in equilibrium with hydrate holds less water than gas over liquid water. A design read only from the liquid chart can then remove too little water.
 
 ## How much glycol should circulate?
 
-About <span data-nofact>3 gallons of TEG per pound of water removed</span> is the industry rule of thumb quoted by the US EPA, within a working range of about <span data-nofact>2 to 5</span>; SPE guidance gives <span data-nofact>3 to 5 gal/lb</span>. Design for the rate the dew point needs plus a sensible margin, not more, because over-circulation costs fuel and raises emissions.
+Sivalls and Trimeric give a range of <span data-nofact>2 to 6 gallons of TEG per pound of water removed</span>, about <span data-nofact>17 to 50 litres per kilogram</span>, and the US EPA calls <span data-nofact>3 gallons per pound</span> the industry rule of thumb. Design for the rate the dew point needs plus a sensible margin, not more, because extra circulation costs fuel and raises emissions.
 
-Over-circulation raises reboiler duty in direct proportion, returns warmer lean glycol to the contactor because the exchangers work less well, and increases the methane and aromatics absorbed and later released at the regenerator. Give operators a flow meter so they can see what they are circulating.
+Over-circulation raises reboiler duty roughly in proportion, raises methane venting in direct proportion according to the EPA, returns warmer lean glycol to the contactor because the exchangers work less well, and increases the methane and aromatics absorbed and later released at the regenerator. Give operators a flow meter so they can see what they are circulating.
+
+## How many trays does a TEG contactor need?
+
+At least <span data-nofact>4</span> actual trays, the minimum Sivalls sets for any glycol contactor. Trimeric puts real tray efficiency in a TEG absorber at about <span data-nofact>20 to 35%</span> and warns against equating trays with simulation stages. In the Sivalls example, a <span data-nofact>67°F</span> depression at <span data-nofact>3 gal/lb</span> and <span data-nofact>99.5 wt%</span> TEG needs <span data-nofact>4.5</span> trays, rounded up to <span data-nofact>5</span>.
+
+Contactor diameter comes from gas capacity at operating pressure, in the same way as a separator, with a system factor applied to de-rate capacity for foaming (Trimeric). Height follows from the tray count and spacing: both Sivalls and Trimeric use at least <span data-nofact>24 inch</span> tray spacing, because closer spacing turns any foaming into carry-over. An outlet scrubber or coalescer after the contactor catches carried-over glycol; Trimeric says all designs should end with one.
 
 ## Trays or structured packing in the contactor?
 
@@ -1175,11 +407,11 @@ Whichever is chosen, the contactor needs a good inlet scrubber or integral separ
 
 Lean glycol should enter the contactor slightly warmer than the gas, typically about <span data-nofact>5 to 15°C</span> above it according to the AspenTech note. Colder glycol lets heavy hydrocarbons condense in the column and foam; hotter glycol raises glycol losses to the dry gas and spoils the dew point. A controlled glycol-gas exchanger or air cooler holds this window all year.
 
-## What about BTEX and emissions?
+## What about the flash tank, BTEX and emissions?
 
-Glycol absorbs benzene, toluene, ethylbenzene and xylenes along with water, and the still column vent concentrates them. The AspenTech paper notes the BTEX concentration at the regenerator overhead can be hundreds of times higher than in the raw gas. That makes the still vent an emissions source to design for, alongside the flash drum and the circulation rate.
+Glycol absorbs benzene, toluene, ethylbenzene and xylenes along with water, and the still column vent concentrates them. The AspenTech paper notes the BTEX concentration at the regenerator overhead can be hundreds of times higher than in the raw gas. That makes the still vent an emissions source to design for, alongside the flash tank and the circulation rate.
 
-A flash drum on the rich glycol recovers methane and light ends for fuel. A still vent condenser, with the non-condensables routed to the reboiler firebox or a flare, is now normal practice. Lower circulation also cuts BTEX at source. Plants that also remove acid gas face similar questions upstream, covered in [amine sweetening unit design](/news/amine-sweetening-unit-design/).
+A flash tank on the rich glycol recovers methane and light ends for fuel. Trimeric sizes it for about <span data-nofact>5 to 10 minutes</span> of liquid residence time in normal service and <span data-nofact>20 to 30 minutes</span> where liquid hydrocarbons may form. Many newer units add a still vent condenser, with the non-condensables routed to the reboiler firebox or a combustor, and lower circulation cuts BTEX at source.
 
 ## How should a multi-train facility be laid out?
 
@@ -1190,6 +422,8 @@ Standardise the trains. When a facility needs several large trains, identical co
 - **Fuel gas and stripping gas supply.** At scale, stripping gas is a real fuel load and needs its own metering.
 - **Spacing for maintenance.** Reboiler fire tubes and contactor internals need pull-out and lifting space that is easy to lose in a compact plot plan.
 
+A shared [3D model](/services/3d-modelling/) is the place to check that pull-out space and the [piping layout](/services/piping-engineering/) between trains before the plot plan freezes.
+
 ## What goes wrong once the train is running?
 
 Most operating trouble starts with what enters the contactor, and the rest with heat. Liquid hydrocarbons, compressor oil or amine carried over from upstream cause foaming and glycol loss. A reboiler run above its temperature ceiling degrades the glycol, which turns acidic and fouls the system. Both are cheaper to prevent in design than to fix in operation.
@@ -1198,7 +432,9 @@ A good inlet scrubber or filter separator is worth its cost. Glycol filters, a c
 
 ## What should the design package show?
 
-The package should prove the train holds its dew point in summer, at full rate, with a dirty inlet. Ask for the dew point depression calculation at design and turndown, the lean TEG purity with and without stripping gas, the circulation rate in gallons per pound of water, the reboiler duty and fuel use, the contactor stage count and diameter check, and the BTEX estimate at the still vent.
+The package should prove the train holds its dew point in summer, at full rate, with a dirty inlet. Every design figure in it should trace back to a calculation or a named reference, so a reviewer can check the margin rather than trust it.
+
+Ask for the dew point depression calculation at design and turndown, the hydrate check for low dew point specifications, the lean TEG purity with and without stripping gas, the circulation rate in gallons per pound of water, the reboiler duty and fuel use, the tray count with the efficiency used, the contactor diameter check, the flash tank residence time and the BTEX estimate at the still vent.
 
 Brillante's [process engineering](/services/process-engineering/) team prepares these calculations as part of FEED and detailed design.
 
@@ -1206,321 +442,23 @@ Brillante's [process engineering](/services/process-engineering/) team prepares 
 
 ### What lean TEG purity does a gas dehydration unit need?
 
-It depends on the dew point depression required. Simple reboiling gives about <span data-nofact>98.6 to 98.9 wt%</span> TEG. Stripping gas can raise it to about <span data-nofact>99.5 wt%</span> or more, and enhanced regeneration processes go further where very low dew points are needed.
+It depends on the outlet water dew point and the contactor temperature. Simple reboiling gives about <span data-nofact>98.6 to 98.7 wt%</span> TEG. Stripping gas can raise it to about <span data-nofact>99.5 wt%</span> or more, which the Sivalls design method treats as adequate for most designs. Enhanced regeneration processes go further where very low dew points are needed.
 
 ### How much glycol should a TEG unit circulate?
 
-The common rule of thumb is about <span data-nofact>3 gallons of TEG per pound of water removed</span>, within a working range of about <span data-nofact>2 to 5</span>. Circulating more raises reboiler duty and BTEX emissions without fixing a purity problem.
+Design references give <span data-nofact>2 to 6 gallons of TEG per pound of water removed (about 17 to 50 litres per kilogram)</span>, and <span data-nofact>3 gallons per pound</span> is the usual starting point. Circulating more raises reboiler duty and BTEX emissions without fixing a purity problem.
+
+### How many trays does a TEG contactor need?
+
+At least <span data-nofact>4</span> actual trays, the minimum Sivalls sets for any glycol contactor. Real trays reach only about <span data-nofact>20 to 35%</span> efficiency, so a simulation’s theoretical stages are divided by the tray efficiency to get actual trays. In the published Sivalls example, a <span data-nofact>67°F</span> dew point depression at <span data-nofact>3 gallons per pound and 99.5 wt%</span> TEG needs <span data-nofact>4.5</span> trays, rounded up to <span data-nofact>5</span>. Trays sit at least <span data-nofact>24 inches</span> apart because glycol tends to foam.
+
+### Should TEG design be based on the water dew point or the hydrate temperature?
+
+For very low dew point specifications, check both. Standard water content charts assume the water condenses as liquid. Below the gas’s hydrate temperature it condenses as hydrate, and gas in equilibrium with hydrate holds less water, so a design based only on the liquid chart can fall short.
 
 ### What is the maximum TEG reboiler temperature?
 
-TEG starts to degrade above about <span data-nofact>204°C (400°F)</span>, so most reboilers run at about <span data-nofact>175 to 205°C</span>. Running hotter turns the glycol acidic and fouls the system.
-
-### Why does a TEG unit foam?
-
-Foaming is usually caused by what enters with the gas: liquid hydrocarbons, compressor oil, salt, well chemicals or amine carry-over. A good inlet scrubber or filter separator and lean glycol slightly warmer than the gas are the main defences.
-
-## Well manifolds and flowlines for multi-well pads
-URL: https://www.brillante-engineers.com/news/well-manifolds-flowlines-multi-well-pads/
-Date: 2026-12-10
-
-On a multi-well pad, the well manifold and flowlines decide how flexibly the field can be produced: which well goes to test, which goes to the high or low pressure header, and how much room there is to add wells later. The sizing rules are well known. The judgement is in the cases you design for, because a pad's pressures, rates and sand change over its life.
-
-**Key points**
-
-- API RP <span data-nofact>14E</span> sizes flowlines and manifolds mainly on velocity; its erosional equation is a screen, not physics.
-- Shut-in wellhead pressure sets the rating upstream of the choke; downstream rating is a design choice.
-- Chokes need straight runs downstream and easy trim access.
-- Spare slots, a full-size test header and operator access save the most trouble later.
-- Erosion and corrosion monitoring points are cheap at design and awkward to retrofit.
-
-Brillante's major projects include <span data-src="S2">2 x 100 Slot Well Manifolds</span> and <span data-src="S2">Wellheads and Flowlines</span>. The project details are not published here; this is general design guidance.
-
-## How should a flowline be sized?
-
-A flowline is sized mainly on velocity: fast enough that liquid does not settle and slug, slow enough to avoid erosion, noise and excessive pressure drop. API RP <span data-nofact>14E</span>'s erosional velocity equation gives the first check, and wells that produce sand need a separate erosion assessment on top.
-
-API RP <span data-nofact>14E</span> (fifth edition, still current after reaffirmation) says lines carrying gas and liquid in two-phase flow, which includes flowlines, production manifolds and process headers, should be sized primarily on flow velocity. Its familiar erosional velocity equation is:
-
-<span data-nofact>Ve = C / √ρm</span>
-
-Here Ve is in feet per second and ρm is the gas-liquid mixture density in pounds per cubic foot at flowing conditions. For solids-free fluids, RP <span data-nofact>14E</span> calls a C factor of <span data-nofact>100</span> for continuous service and <span data-nofact>125</span> for intermittent service conservative. Where corrosion is not expected or is controlled by inhibitor or corrosion resistant alloy, it allows <span data-nofact>150 to 200</span> continuous, and notes that values up to <span data-nofact>250</span> have been used successfully in intermittent service. If sand is expected, velocities "should be significantly reduced".
-
-| Service (RP <span data-nofact>14E</span>) | C factor, continuous | C factor, intermittent |
-|---|---|---|
-| Solids-free, conservative | <span data-nofact>100</span> | <span data-nofact>125</span> |
-| Solids-free, corrosion controlled or not expected | <span data-nofact>150 to 200</span> | up to <span data-nofact>250</span> used successfully |
-| Sand expected | Significantly reduced, with a separate erosion study | Significantly reduced |
-
-
-That equation is a screening tool, not physics. A widely cited review by Madani Sani and Nesic traces its origin and shows it neither predicts sand erosion well nor covers corrosion properly, and can be over-conservative for clean service. Use it as the first check, then add a dedicated sand erosion assessment where the reservoir produces solids.
-
-Velocity is one of five criteria RP <span data-nofact>14E</span> lists for two-phase lines. The others are minimum velocity, so liquids do not settle and slug; pressure drop; noise; and pressure containment. Low velocity matters at the end of field life, when a line sized for peak rates starts to collect water in low spots.
-
-## Which pressure rating should the well manifold have?
-
-Everything upstream of the choke is rated for shut-in wellhead pressure. Downstream, the owner can either rate the whole system for that pressure, which is simple but heavy, or rate it lower and protect it with a high-integrity pressure protection system or relief, which needs a safety case.
-
-Wellhead and tree equipment follows API Specification <span data-nofact>6A</span>, which uses six rated working pressures from <span data-nofact>2,000 to 20,000 psi</span>, with product specification levels (PSL) chosen by pressure, sour service and gas content.
-
-The lower rating also needs a SIL assessment of the protection system. For a pad of many wells, the steel saving can be large, so the decision deserves a proper study rather than a default.
-
-## Where should the chokes go?
-
-Chokes usually go on each wellhead or at the manifold inlet, with a straight run downstream and removable spools for inspection. The jet leaving a choke is fast enough to cut metal, so the first few metres after it need no sharp turns, and trims must be easy to change.
-
-RP <span data-nofact>14E</span> advises that if only one choke is used, it sits near the wellhead, and that the flow passage for about ten pipe diameters downstream should be free of abrupt changes of direction, because the high velocity jet cuts metal. Choke bodies should be installed so trims can be changed easily. On a pad, that usually means chokes on each wellhead or at the manifold inlet, with straight runs and spool pieces that can be removed for inspection.
-
-## How should the manifold be arranged?
-
-A well manifold should let operators send any well to any header, reach every valve safely, and add wells without hot work on live headers. Short routing, quarter-turn valves, spare slots and a test header sized for the biggest well do most of that work.
-
-A production manifold routes each well to one of several headers, typically production, test and sometimes high pressure, low pressure or flare. RP <span data-nofact>14E</span>'s example shows a six-header manifold and recommends the shortest, least tortuous routing, quarter-turn valves where available, and provision for non-destructive testing of headers.
-
-Practical points that save trouble later:
-
-- **Spare slots.** Leave slots, valves or at least blind tees for wells the drilling plan has not confirmed. Adding a branch to a live header is far harder than opening a blind.
-- **Test header sizing.** Size the test header and test separator for the biggest well, not the average one.
-- **Access.** Valve handwheels and actuators need to be reachable without climbing over other branches. A 3D model review with operators catches most problems.
-- **Thermal and slug loads.** Headers that switch between hot and cold wells, or take slugs, need [pipe stress analysis](/news/pipe-stress-analysis-caesar-ii-which-lines/) and supports designed for dynamic loads.
-- **Pigging.** Decide early whether flowlines will be pigged. ADNOC's onshore pipeline specification, for example, requires gas pipelines, including gas production flowlines, to be designed piggable, with provision for portable pig traps.
-
-## What about materials and corrosion?
-
-Materials follow the corrosion study for each well: carbon steel with allowance and inhibitor, lined pipe, or corrosion resistant alloy for the worst cases, with sour service materials to NACE <span data-nofact>MR0175</span> / ISO <span data-nofact>15156</span>. Where inhibitor is the defence, injection points and chemical supply are part of the design.
-
-Flowlines see produced water, <span data-nofact>CO2</span> and often <span data-nofact>H2S</span>. Material selection follows the corrosion study: carbon steel with a corrosion allowance and inhibitor, internally lined pipe, or corrosion resistant alloy for the worst wells. Sour service materials must meet NACE <span data-nofact>MR0175</span> / ISO <span data-nofact>15156</span>. Where inhibitor is the defence, the design must include injection points and reliable chemical supply, because the inhibitor is only as good as the pump feeding it.
-
-## How is erosion monitored once the pad is producing?
-
-Design velocity limits are an estimate, so producing wells need measurement. Sand detectors, erosion probes or wall thickness monitoring at the first bends after each choke, and regular ultrasonic thickness surveys at the manifold headers show whether the design assumptions hold. Their access fittings and platforms are cheap to add at design and awkward to retrofit later.
-
-## What should a well manifold design basis state?
-
-The design basis should fix the numbers every sizing and rating decision depends on, for today and for later in field life: well count, pressures, rates, sand, acid gas and test frequency. Agreeing them before layout is what stops the manifold being designed twice.
-
-Before layout starts, pin down the well count now and later, the shut-in and flowing pressures over field life, gas, oil and water rates per well, sand expectations, <span data-nofact>H2S</span> and <span data-nofact>CO2</span> content, and the test frequency. With those agreed, the sizing and rating are straightforward. Without them, the manifold gets designed twice. Flowlines and gathering lines sit with Brillante's [pipeline engineering](/services/pipeline-engineering/) team; where the gas goes next, see [TEG gas dehydration design](/news/teg-gas-dehydration-design/).
-
-## Frequently asked questions
-
-### How is a well manifold or flowline sized?
-
-API RP <span data-nofact>14E</span> says two-phase lines, including flowlines and production manifolds, should be sized primarily on velocity, using its erosional velocity equation as a screen. Minimum velocity, pressure drop, noise and pressure containment are also checked, and sand needs its own erosion assessment.
-
-### What C factor does API RP <span data-nofact>14E</span> use?
-
-For solids-free fluids, RP <span data-nofact>14E</span> calls a C factor of <span data-nofact>100</span> for continuous service and <span data-nofact>125</span> for intermittent service conservative, and allows <span data-nofact>150 to 200</span> continuous where corrosion is controlled. With sand, velocities should be significantly reduced.
-
-### Should the manifold be rated for full shut-in pressure?
-
-It can be, which is simple but heavy. The alternative is a lower downstream rating protected by a high-integrity pressure protection system or relief, which needs a safety case and SIL assessment. On a large pad the choice deserves a study.
-
-### How many spare slots should a well manifold have?
-
-Enough for every well the drilling plan might add. Leave slots, valves or at least blind tees, because adding a branch to a live header is far harder than opening a blind.
-
-## What a good pressure vessel calculation package contains
-URL: https://www.brillante-engineers.com/news/pressure-vessel-calculation-package-pv-elite/
-Date: 2026-12-10
-
-A pressure vessel calculation package is the evidence that a vessel is safe to build and safe to operate. It should let a reviewer, an inspector or a future engineer see every load considered, every part checked and which part limits the vessel's pressure rating. A package that only shows shell thickness under internal pressure is not finished.
-
-**Key points**
-
-- ASME Section VIII Division <span data-nofact>1</span> UG-<span data-nofact>22</span> lists the loads to consider; pressure is only the first.
-- PV Elite checks shells, heads, nozzles, flanges, supports, wind, seismic, transport and MDMT.
-- The package should name the controlling element that sets the MAWP.
-- The hydrotest basis and pressures at top and bottom belong in the package.
-- Most review comments are about inputs: design data, materials, joint efficiency, nozzle loads and site data.
-
-## Which loads must a pressure vessel calculation consider?
-
-A pressure vessel calculation must consider every load that can act on the vessel in operation and under test: pressure, weight, attached piping and platforms, supports, cyclic loads, wind, snow, seismic, impact and thermal effects. For tall columns and drums on saddles, these other loads often govern more than pressure does.
-
-ASME Section VIII Division <span data-nofact>1</span>, paragraph UG-<span data-nofact>22</span>, lists the loadings a vessel design must consider where they apply:
-
-- Internal or external design pressure.
-- Weight of the vessel and its normal contents, in operation and under test.
-- Superimposed loads from attached equipment, piping, platforms and insulation.
-- Loads from internals and from the supports: lugs, rings, saddles, skirts and legs.
-- Cyclic and dynamic loads from pressure or temperature changes and from attached equipment.
-- Wind, snow and seismic reactions.
-- Impact loads such as fluid shock.
-- Temperature gradients and differential thermal expansion.
-- Abnormal pressures, such as those from a deflagration.
-- Test pressure with any coincident static head.
-
-Pressure is only the first line. For a tall column in the Gulf, wind and seismic often govern the lower shell and skirt. For a horizontal drum on saddles, the saddle region can govern. For a vessel feeding a compressor, nozzle loads from piping matter.
-
-## What does PV Elite check?
-
-PV Elite checks each part of the vessel against the chosen code: shells and heads, nozzles and their local loads, flanges, supports, wind and seismic, transport and lifting, and minimum design metal temperature. It then reports the maximum allowable working pressure and the part that controls it.
-
-PV Elite is Hexagon's vessel design program. Its product sheet lists design to ASME Section VIII Divisions <span data-nofact>1</span> and <span data-nofact>2</span>, EN <span data-nofact>13445</span> and PD <span data-nofact>5500</span>, plus fitness for service to API <span data-nofact>579</span>. Within a Division <span data-nofact>1</span> design, the main checks are:
-
-- **Shells and heads** for internal and external pressure, with corrosion allowance.
-- **Nozzles** for area replacement (reinforcement) and for local stresses from external loads, using WRC <span data-nofact>107</span>, <span data-nofact>297</span>, <span data-nofact>537</span> or <span data-nofact>538</span> methods.
-- **Flanges**, including body flanges and girth flanges not covered by standard ratings.
-- **Supports**: saddles, legs, lugs and skirts, with base rings and anchor bolts.
-- **Wind and seismic** loads on tall vessels, combined with weight and pressure along the height.
-- **Transport and lifting** cases, which can govern thin tall vessels.
-- **Minimum design metal temperature (MDMT)**, checked against the material impact test rules in UCS-<span data-nofact>66</span>, as the CodeCalc documentation describes.
-
-The program also reports the maximum allowable working pressure (MAWP) and names the controlling element: the component whose strength sets the vessel's rating. Often it is a flange or a nozzle, not the shell.
-
-## How is the hydrotest pressure set?
-
-The hydrotest pressure for a Division <span data-nofact>1</span> vessel is set from the MAWP, raised by a code factor and adjusted for how much stronger the materials are at test temperature than at design temperature. The package should state the basis used and the pressure at both the top and the bottom of the vessel.
-
-For a Division <span data-nofact>1</span> vessel, UG-<span data-nofact>99</span> sets the standard hydrostatic test at <span data-nofact>1.3</span> times the MAWP, multiplied by the lowest ratio of allowable stress at test temperature to allowable stress at design temperature among the vessel's materials. UG-<span data-nofact>100</span> covers pneumatic testing at <span data-nofact>1.1</span> times that basis where a hydrotest is not practical.
-
-PV Elite's quick start guide shows the user chooses which basis to apply. The package should state it, along with the test pressure at the top and at the bottom of the vessel (a tall column sees extra static head at the bottom during a hydrotest), and confirm that no part is overstressed under test. Large vessels tested in the horizontal position need a separate check for the test weight on saddles or temporary supports.
-
-## What should a reviewer look for in a calculation package?
-
-A reviewer should check inputs before results, because a correct calculation on wrong data is still wrong. Design conditions, materials, joint efficiency, nozzle loads, site data and the drawing all feed the numbers, and each should trace to a named source:
-
-| Input | Where it should come from |
-|---|---|
-| Design pressure, temperature, corrosion allowance, MDMT | Process data sheet and design basis |
-| Material allowable stresses | Material specification and the code edition in force |
-| Joint efficiency | Radiography specified on the drawing |
-| Nozzle loads | Piping stress analysis or the project nozzle load table |
-| Wind and seismic data | Project site data, not program defaults |
-| Nozzles, orientations, thicknesses, weights | General arrangement drawing |
-
-Two input faults recur: nozzle loads left at zero instead of taken from the [piping stress analysis](/news/pipe-stress-analysis-caesar-ii-which-lines/), and wind and seismic data left at program defaults. One check sits outside the table: the controlling element should make sense. If MAWP is set by a nozzle flange rating, that may be acceptable, but someone should decide it, not discover it later.
-
-The package should be consistent with the general arrangement drawing: same nozzles, orientations, thicknesses and weights. A mismatch between the calculation and the drawing is one of the most common review comments.
-
-## Why does MDMT catch people out?
-
-MDMT catches people out because it can make a thick part need impact testing when the thinner shell does not, and because process events such as blowdown can chill a vessel far below its normal temperature. The minimum design metal temperature is the lowest metal temperature expected in service at the coincident pressure, and a vessel can be stamped with more than one MDMT and pressure pair.
-
-Under UCS-<span data-nofact>66</span>, whether a carbon steel part needs impact testing depends on its material group, its governing thickness and the MDMT. A thicker part, such as a heavy body flange or a thick nozzle neck, can need impact testing when the shell does not. Lower MDMTs also come from process events: depressurising a gas vessel chills its wall well below normal operating temperature. The process team should supply the coldest credible metal temperature, including blowdown, before materials are ordered.
-
-## How does this fit into a project?
-
-Vessel design normally flows from the process data sheet to a mechanical data sheet, then to the calculation package and fabrication drawings. On EPC projects, the vendor often produces the final calculations, and the engineering contractor reviews them. In both cases, nozzle loads from piping, wind and seismic data from civil, and process conditions must all be fixed early, or the calculations will be repeated.
-
-Brillante Engineers lists <span data-src="S2">pressure vessels</span> among the equipment it provides [mechanical engineering](/services/mechanical-engineering/) for and <span data-src="S2">PV Elite</span> among its software. A calculation package that names its controlling element and traces every input to a source gives the reviewer and the inspector what they need. Vessels for gas plants, such as the contactors in [TEG gas dehydration](/news/teg-gas-dehydration-design/), follow the same package.
-
-## Frequently asked questions
-
-### What should a pressure vessel calculation package include?
-
-Every load in ASME Section VIII Division <span data-nofact>1</span> UG-<span data-nofact>22</span> that applies, checks for shells, heads, nozzles, flanges, supports, wind, seismic, transport and MDMT, the MAWP with its controlling element, and the hydrotest pressure and basis.
-
-### How is the hydrotest pressure set for a Division <span data-nofact>1</span> vessel?
-
-UG-<span data-nofact>99</span> sets the standard hydrostatic test at <span data-nofact>1.3</span> times the MAWP, multiplied by the lowest ratio of allowable stress at test temperature to allowable stress at design temperature among the vessel's materials.
-
-### What is the controlling element in a vessel calculation?
-
-The component whose strength sets the vessel's maximum allowable working pressure. It is often a flange or a nozzle rather than the shell, and someone should decide that it is acceptable.
-
-### Why does MDMT matter for carbon steel vessels?
-
-Under UCS-<span data-nofact>66</span>, whether a carbon steel part needs impact testing depends on its material group, governing thickness and the MDMT. A thick flange can need testing when the shell does not, and blowdown can chill the wall far below normal.
-
-## Working with a Lahore design office from the Gulf: standards, time zones and deliverables
-URL: https://www.brillante-engineers.com/news/working-with-lahore-design-office-from-gulf/
-Date: 2026-12-10
-
-A Lahore design office can serve a Gulf project well, provided four things are settled at kickoff: which company standards govern, how the working day overlaps, what each deliverable must contain, and how reviews and queries flow. Most problems on remote engineering work come from leaving one of those to be sorted out later.
-
-**Key points**
-
-- Lahore is one hour ahead of the UAE and two ahead of Saudi Arabia, all year.
-- Company standards such as ADNOC's and Saudi Aramco's govern the detail; list them with revisions in the contract.
-- Use the client's templates and status codes from the first issue.
-- A numbered query register and written comment replies prevent most delays.
-- Settle standards, calendar, templates and queries in one kickoff meeting.
-
-## How much do the working days overlap with a Lahore design office?
-
-A lot. Lahore is one hour ahead of the UAE and two hours ahead of Saudi Arabia, with no daylight saving shift in any of the three, so most of a Gulf office day falls inside Lahore's hours. The working week differs more than the clock, so a shared calendar matters most.
-
-Pakistan Standard Time is <span data-nofact>UTC+5</span>, the UAE runs on Gulf Standard Time at <span data-nofact>UTC+4</span>, and Saudi Arabia is on <span data-nofact>UTC+3</span>. None of the three uses daylight saving time, so the gap never shifts during the year.
-
-Brillante Engineers' office hours are <span data-src="S1">Monday to Friday, 9:00 to 18:30</span>, Pakistan time. In Gulf time:
-
-| Place | Time zone | Lahore office hours in local time |
-|---|---|---|
-| Lahore, Karachi | <span data-nofact>UTC+5</span> | <span data-nofact>9:00 to 18:30</span> |
-| Abu Dhabi, Dubai | <span data-nofact>UTC+4</span> | <span data-nofact>8:00 to 17:30</span> |
-| Riyadh, Dhahran | <span data-nofact>UTC+3</span> | <span data-nofact>7:00 to 16:30</span> |
-
-Most of a Gulf office day falls inside Lahore's hours. UAE clients who start at <span data-nofact>7:00</span> or <span data-nofact>7:30</span> have the first hour or so before Lahore opens, and a Saudi client's late afternoon falls after Lahore has closed.
-
-The working week needs checking too. The UAE federal government moved to a four and a half day week from <span data-nofact>1 January 2022</span>, with Friday a half day and Saturday and Sunday the weekend, although Sharjah set its own pattern. Private companies and operators each choose their own calendar. In Saudi Arabia, a <span data-nofact>2013</span> royal order set the official working week as Sunday to Thursday, with Friday and Saturday the weekend. Against a Monday to Friday office in Lahore, that leaves Monday to Thursday as shared days, with Sunday and Friday as gaps on either side. Agree a shared calendar with public holidays from both countries at kickoff, and put review deadlines on days when both sides are working.
-
-## Which standards govern the design?
-
-The client's company standards govern, on top of the international codes they reference. Gulf operators such as ADNOC and Saudi Aramco publish their own engineering specifications, and a design that meets ASME or IEC but ignores them will be rejected at review. The contract should list every one, with its revision.
-
-ADNOC publishes standardised engineering specifications for its group companies and suppliers on its supplier pages. Saudi Aramco likewise works to its own SAES engineering standards, which add requirements to the international codes they reference.
-
-Practical steps that avoid rework:
-
-- **Get the full standards list in the contract.** The project specification should name every company standard, its revision, and the order of precedence when documents conflict.
-- **Get the standards themselves.** Company standards are not always public. The client should provide current copies through a controlled channel.
-- **Use the client's templates.** Data sheets, drawing borders, document numbering and title blocks should follow the client's format from the first issue, not be converted later.
-- **Log deviations early.** Where a design cannot meet a company standard, raise a deviation request with the reason before the design is built around it.
-
-## What should each deliverable contain?
-
-Each deliverable should answer a reviewer's questions before they are asked: its content standard, the software and file formats, its status code and the holds still open. Agreeing these per document type at kickoff, ideally against the client's own examples, removes most comment rounds.
-
-For each document, agree:
-
-- **The content standard.** What a "complete" line list, data sheet or stress report contains, using the client's own examples where possible.
-- **The software and file formats.** Native files in the client's version of the design tools, plus PDFs. Brillante Engineers lists <span data-src="S2">Aspen HYSYS, PV Elite, CAESAR II, STAAD Pro, E3D, SP3D, CADWorx and AutoCAD Plant 3D</span> among its software, and the version must match the client's to avoid conversion problems; for [3D modelling](/services/3d-modelling/) that means the client's E3D, SP3D or Plant 3D release.
-- **Status codes.** Issued for review, issued for approval, issued for construction, with what each means for the client's response time.
-- **Hold lists.** Every document should list its open holds and what is needed to close them, so a reviewer can see what is not yet final.
-
-What a complete package looks like for one discipline is set out in [what a pressure vessel calculation package contains](/news/pressure-vessel-calculation-package-pv-elite/). For 3D models, agree the model review milestones and whether reviews run by screen sharing or by sending the model.
-
-## How should reviews and queries flow?
-
-Reviews and queries should flow through named leads, a numbered query register and written replies to every comment, with a short regular call in the shared hours. The biggest delays on remote projects come from queries waiting for answers and comments that are unclear, and these habits fix both.
-
-- **Single points of contact on both sides.** Technical queries go through named leads, not scattered emails.
-- **A query register.** Every technical query gets a number, a date raised, an owner and a date closed. Overdue queries are discussed in the weekly call.
-- **Comment sheets with replies.** Each review comment gets a written response, accepted, rejected with reason, or to be discussed, before the next revision is issued.
-- **A short regular call.** Thirty minutes a week, or more often during busy phases, using the overlap in working hours.
-
-None of this is specific to Pakistan or the Gulf. Any project split between two offices needs it. The difference is that a split team cannot fix a missing agreement by walking to someone's desk.
-
-## How are deliverables handed over?
-
-Deliverables are handed over by formal transmittal, logged in a document register both sides can see. Many Gulf clients expect uploads straight into their own document control system, so agree the formats, the transfer route for large models and who confirms receipt.
-
-Every issue should go through a formal transmittal, logged in a document register that both sides can see, with document number, revision, status and date. Many Gulf clients run their own document control system and expect the engineering office to upload into it directly. Agree whether native files, PDFs or both are transmitted, how large models are transferred, and who confirms receipt. A shared register removes most "which revision is current?" questions.
-
-## What is the case for using a Lahore design office?
-
-A Lahore office is one or two hours ahead of the Gulf, shares four or five working days a week with its clients there, and covers most of their working day. Brillante Engineers has offices in <span data-src="S1">Lahore and Karachi</span> and lists <span data-src="S2">clients in the Middle East, Europe and North America</span>.
-
-The work goes smoothly when the kickoff meeting settles the standards list, the shared calendar, the deliverable templates and the query process. For tender work on a short clock, see [EPC proposal engineering](/news/epc-proposal-engineering-win-bids/).
-
-## Frequently asked questions
-
-### What is the time difference between Lahore and the Gulf?
-
-Pakistan Standard Time is <span data-nofact>UTC+5</span>, the UAE is <span data-nofact>UTC+4</span> and Saudi Arabia is <span data-nofact>UTC+3</span>, and none of the three uses daylight saving. Lahore is one hour ahead of the UAE and two hours ahead of Saudi Arabia all year.
-
-### How many working days does a Lahore office share with Gulf clients?
-
-Against a Monday to Friday office in Lahore, a Saudi Sunday to Thursday week shares Monday to Thursday. UAE private companies set their own calendars, so agree a shared calendar with both countries' public holidays at kickoff.
-
-### Can a Pakistan design office work to ADNOC or Saudi Aramco standards?
-
-Yes, if the contract names every company standard with its revision and order of precedence, the client provides current copies, the client's templates are used from the first issue, and deviations are raised early.
-
-### How should queries be handled on remote engineering work?
-
-Through named leads on both sides, a numbered query register with owners and dates, written replies to every review comment, and a short weekly call in the shared working hours.
+TEG starts to degrade above about <span data-nofact>204 to 206°C (400 to 404°F)</span>, so most reboilers run at about <span data-nofact>175 to 204°C</span>. Running hotter turns the glycol acidic and fouls the system.
 
 ## Expert Industrial Engineering for Manufacturing & Industrial Optimization
 URL: https://www.brillante-engineers.com/news/expert-industrial-engineering-for-manufacturing-industrial-optimization/
