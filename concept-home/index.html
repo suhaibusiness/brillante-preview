@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Brillante Engineers: process plant engineering (design concept)</title>
+<meta name="description" content="Design concept: FEED, basic and detailed engineering for oil and gas, petrochemical, chemical and power plants, from Lahore and Karachi.">
+<link rel="preload" href="inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/plant-3d-model.webp" as="image" fetchpriority="high">
+<style>
+@font-face { font-family: Inter; src: url(inter-latin-wght-normal.woff2) format("woff2"); font-weight: 100 900; font-display: swap; }
+:root {
+  --paper: #f3f1ec; --paper-2: #e9e6de; --card: #fbfaf7; --ink: #101820; --ink-2: #3b4652; --ink-3: #5d6873;
+  --line: #d3cfc4; --line-2: #bdb8ab; --signal: #c2410c; --signal-ink: #9a3412; --night: #0d151d; --night-2: #16212b;
+  --r: 4px; --wrap: 1240px; --pad: clamp(20px, 4vw, 40px);
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 400 17px/1.6 Inter, system-ui, sans-serif; font-feature-settings: "ss01", "cv11"; }
+img { display: block; max-width: 100%; height: auto; }
+a { color: inherit; }
+h1, h2, h3 { margin: 0; font-weight: 650; letter-spacing: -0.022em; line-height: 1.08; text-wrap: balance; }
+p { margin: 0; }
+.wrap { max-width: var(--wrap); margin: 0 auto; padding: 0 var(--pad); }
+.label { font-size: 13.5px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-3); }
+.num { font-variant-numeric: tabular-nums; }
+:focus-visible { outline: 3px solid var(--signal); outline-offset: 3px; }
+.skip { position: absolute; left: -999px; top: 8px; background: var(--ink); color: #fff; padding: 10px 14px; z-index: 10; }
+.skip:focus { left: 8px; }
+
+/* Buttons */
+.btn { display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 22px; border-radius: var(--r); font-weight: 600; font-size: 16px; text-decoration: none; border: 2px solid transparent; transition: background .15s, color .15s, border-color .15s; }
+.btn--signal { background: var(--signal); color: #fff; }
+.btn--signal:hover { background: var(--signal-ink); }
+.btn--line { border-color: var(--ink); color: var(--ink); }
+.btn--line:hover { background: var(--ink); color: #fff; }
+.btn svg { width: 18px; height: 18px; flex: none; }
+
+/* Header */
+.top { position: sticky; top: 0; z-index: 5; background: rgb(243 241 236 / 94%); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+.top .wrap { display: flex; align-items: center; gap: 28px; height: 68px; }
+.top__logo img { height: 34px; width: auto; }
+.top nav { display: flex; gap: 22px; margin-left: auto; font-size: 15.5px; font-weight: 500; }
+.top nav a { text-decoration: none; color: var(--ink-2); padding: 12px 0; }
+.top nav a:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 6px; }
+.top__call { font-weight: 600; font-size: 15.5px; text-decoration: none; white-space: nowrap; }
+.top .btn { min-height: 44px; padding: 0 18px; font-size: 15px; }
+
+/* Hero */
+.hero { padding: clamp(36px, 6vw, 72px) 0 0; }
+.hero__grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: clamp(28px, 5vw, 64px); align-items: end; }
+.hero h1 { font-size: clamp(36px, 4.6vw, 62px); margin: 18px 0 22px; }
+.hero h1 em { font-style: normal; color: var(--signal); }
+.hero__lead { font-size: clamp(18px, 1.6vw, 20px); color: var(--ink-2); max-width: 46ch; margin-bottom: 30px; }
+.doors { display: grid; gap: 12px; }
+.door { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 4px 16px; padding: 18px 20px; background: var(--card); border: 1px solid var(--line); border-radius: var(--r); text-decoration: none; transition: border-color .15s, transform .15s; }
+.door:hover { border-color: var(--ink); transform: translateY(-1px); }
+.door strong { font-size: 18px; font-weight: 650; }
+.door span { grid-column: 1; color: var(--ink-3); font-size: 15.5px; }
+.door svg { grid-row: 1 / 3; grid-column: 2; width: 22px; height: 22px; color: var(--signal); }
+.exhibit { position: relative; margin: 0; background: var(--night); border-radius: var(--r); overflow: hidden; }
+.exhibit img { width: 100%; aspect-ratio: 1000 / 828; object-fit: cover; }
+.tblock { position: absolute; right: 14px; bottom: 14px; display: grid; grid-template-columns: auto auto; background: rgb(251 250 247 / 96%); border: 1px solid var(--ink); font-size: 13.5px; line-height: 1.3; }
+.tblock div { padding: 7px 12px; border-left: 1px solid var(--ink); border-top: 1px solid var(--ink); }
+.tblock div:nth-child(-n+2) { border-top: 0; }
+.tblock div:nth-child(odd) { border-left: 0; color: var(--ink-3); }
+.tblock div:nth-child(even) { font-weight: 600; }
+
+/* Proof figures */
+.figures { margin-top: clamp(40px, 6vw, 72px); border-top: 1px solid var(--ink); border-bottom: 1px solid var(--line); }
+.figures dl { display: grid; grid-template-columns: repeat(5, 1fr); margin: 0; }
+.figures dl > div { padding: 22px 20px 24px 0; }
+.figures dl > div + div { padding-left: 20px; border-left: 1px solid var(--line); }
+.figures dt { order: 2; color: var(--ink-3); font-size: 15px; line-height: 1.4; margin-top: 6px; }
+.figures dd { margin: 0; font-size: clamp(24px, 2.4vw, 32px); font-weight: 650; letter-spacing: -0.02em; line-height: 1.1; }
+.figures dl > div { display: flex; flex-direction: column; }
+.figures dd { order: 1; }
+
+/* Section heads */
+.sec { padding: clamp(64px, 9vw, 112px) 0; }
+.sec--line { border-top: 1px solid var(--line); }
+.head { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 24px 64px; align-items: end; margin-bottom: clamp(32px, 4vw, 48px); }
+.head h2 { font-size: clamp(30px, 3.4vw, 46px); margin-top: 12px; }
+.head p { color: var(--ink-2); max-width: 54ch; }
+
+/* Deliverables */
+.deliv { display: grid; grid-template-columns: repeat(6, 1fr); gap: 16px; list-style: none; padding: 0; margin: 0; }
+.deliv li { grid-column: span 2; background: var(--card); border: 1px solid var(--line); border-radius: var(--r); overflow: hidden; display: flex; flex-direction: column; }
+.deliv li.wide { grid-column: span 3; }
+.deliv figure { margin: 0; background: var(--night); aspect-ratio: 16 / 10; display: grid; place-items: center; overflow: hidden; }
+.deliv figure img { width: 100%; height: 100%; object-fit: cover; }
+.deliv figure.contain img { object-fit: contain; padding: 14px; background: #fff; }
+.deliv .cap { padding: 16px 18px 18px; display: grid; gap: 6px; }
+.deliv h3 { font-size: 19px; letter-spacing: -0.01em; }
+.deliv .cap p { color: var(--ink-3); font-size: 15.5px; line-height: 1.5; }
+.deliv .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+.deliv .tags span { font-size: 13.5px; font-weight: 600; color: var(--ink-2); border: 1px solid var(--line-2); border-radius: 2px; padding: 2px 8px; }
+
+/* Project x discipline matrix */
+.matrix-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: var(--r); background: var(--card); }
+.matrix { width: 100%; min-width: 760px; border-collapse: collapse; font-size: 15.5px; }
+.matrix th, .matrix td { padding: 14px 12px; border-bottom: 1px solid var(--line); text-align: center; }
+.matrix thead th { font-size: 13.5px; font-weight: 600; color: var(--ink-3); vertical-align: bottom; line-height: 1.3; }
+.matrix tbody th { text-align: left; font-weight: 600; white-space: nowrap; }
+.matrix tbody th small { display: block; font-weight: 500; color: var(--signal-ink); font-size: 14px; }
+.matrix tr:last-child > * { border-bottom: 0; }
+.matrix td .dot { display: inline-block; width: 14px; height: 14px; border-radius: 50%; background: var(--ink); }
+.matrix td .no { display: inline-block; width: 14px; height: 2px; background: var(--line-2); vertical-align: middle; }
+.matrix-note { margin-top: 14px; color: var(--ink-3); font-size: 15px; display: flex; gap: 22px; flex-wrap: wrap; }
+.swipe { display: none !important; }
+@media (max-width: 760px) { .swipe { display: block !important; width: 100%; } }
+.matrix-note span { display: inline-flex; align-items: center; gap: 8px; }
+
+/* Process steps (night band) */
+.night { background: var(--night); color: #dfe6ec; }
+.night .label { color: #9fb0bf; }
+.night .head h2 { color: #fff; }
+.night .head p { color: #b9c5d0; }
+.steps { display: grid; grid-template-columns: repeat(4, 1fr); list-style: none; margin: 0; padding: 0; border-top: 1px solid #33414e; counter-reset: s; }
+.steps li { padding: 24px 22px 8px 0; counter-increment: s; }
+.steps li + li { padding-left: 22px; border-left: 1px solid #33414e; }
+.steps li::before { content: counter(s, decimal-leading-zero); display: block; color: #f97316; font-weight: 650; font-size: 15px; margin-bottom: 14px; }
+.steps h3 { color: #fff; font-size: 20px; margin-bottom: 8px; }
+.steps p { color: #b9c5d0; font-size: 16px; }
+.night .btn--line { border-color: #fff; color: #fff; }
+.night .btn--line:hover { background: #fff; color: var(--night); }
+.steps-cta { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 40px; }
+
+/* Disciplines */
+.disc { display: grid; grid-template-columns: repeat(3, 1fr); list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--ink); }
+.disc li { border-bottom: 1px solid var(--line); }
+.disc li:not(:nth-child(3n+1)) { border-left: 1px solid var(--line); }
+.disc a { display: block; height: 100%; padding: 22px 22px 24px; text-decoration: none; transition: background .15s; }
+.disc a:hover { background: var(--card); }
+.disc h3 { font-size: 19px; letter-spacing: -0.01em; margin-bottom: 6px; display: flex; justify-content: space-between; gap: 10px; }
+.disc h3 svg { width: 18px; height: 18px; color: var(--signal); flex: none; margin-top: 2px; }
+.disc p { color: var(--ink-3); font-size: 15.5px; line-height: 1.5; }
+.soft { margin-top: 28px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; }
+.soft .label { margin-right: 8px; }
+.soft span:not(.label) { font-size: 15px; font-weight: 600; padding: 6px 12px; background: var(--paper-2); border-radius: 2px; }
+
+/* Contact */
+.contact { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: clamp(28px, 5vw, 64px); align-items: stretch; }
+.contact figure { margin: 0; border-radius: var(--r); overflow: hidden; background: var(--night); }
+.contact figure img { width: 100%; height: 100%; object-fit: cover; }
+.contact h2 { font-size: clamp(30px, 3.4vw, 46px); margin: 12px 0 16px; }
+.contact > div > p { color: var(--ink-2); margin-bottom: 28px; max-width: 46ch; }
+.offices { display: grid; grid-template-columns: 1fr 1fr; gap: 0; border-top: 1px solid var(--ink); margin-bottom: 28px; }
+.offices div { padding: 18px 18px 18px 0; }
+.offices div + div { padding-left: 18px; border-left: 1px solid var(--line); }
+.offices strong { display: block; margin-bottom: 4px; }
+.offices address { font-style: normal; color: var(--ink-3); font-size: 15.5px; line-height: 1.5; margin-bottom: 8px; }
+.offices a { font-weight: 600; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+.contact__cta { display: flex; gap: 12px; flex-wrap: wrap; }
+
+footer { border-top: 1px solid var(--line); padding: 28px 0 40px; color: var(--ink-3); font-size: 15px; }
+footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+
+/* Concept note */
+.concept { background: var(--ink); color: #fff; font-size: 14px; text-align: center; padding: 8px 16px; }
+.concept a { color: #fdba74; }
+
+@media (max-width: 1080px) {
+  .top nav { display: none; }
+  .top__call { margin-left: auto; }
+  .figures dl { grid-template-columns: repeat(3, 1fr); }
+  .figures dl > div:nth-child(4) { padding-left: 0; border-left: 0; }
+  .figures dl > div:nth-child(n+4) { border-top: 1px solid var(--line); }
+  .deliv li, .deliv li.wide { grid-column: span 3; }
+  .disc { grid-template-columns: 1fr 1fr; }
+  .disc li:not(:nth-child(3n+1)) { border-left: 0; }
+  .disc li:nth-child(even) { border-left: 1px solid var(--line); }
+  .steps { grid-template-columns: 1fr 1fr; }
+  .steps li:nth-child(3) { padding-left: 0; border-left: 0; }
+  .steps li:nth-child(n+3) { border-top: 1px solid #33414e; }
+}
+@media (max-width: 760px) {
+  body { font-size: 16.5px; }
+  .top .wrap { height: 60px; gap: 14px; }
+  .top__logo img { height: 28px; }
+  .top .btn { display: none; }
+  .hero__grid, .head, .contact { grid-template-columns: 1fr; }
+  .hero__grid { gap: 28px; }
+  .exhibit img { aspect-ratio: 16 / 10; }
+  .tblock { position: static; border: 0; border-top: 1px solid var(--ink); font-size: 14px; }
+  .figures dl { grid-template-columns: 1fr 1fr; }
+  .figures dl > div, .figures dl > div + div { padding: 16px 14px 18px 0; border-left: 0; }
+  .figures dl > div:nth-child(even) { padding-left: 14px; border-left: 1px solid var(--line); }
+  .figures dl > div:nth-child(n+3) { border-top: 1px solid var(--line); }
+  .figures dl > div:nth-child(5) { grid-column: 1 / -1; }
+  .deliv { grid-template-columns: 1fr; }
+  .deliv li, .deliv li.wide { grid-column: auto; }
+  .disc { grid-template-columns: 1fr; }
+  .disc li:nth-child(even) { border-left: 0; }
+  .steps { grid-template-columns: 1fr; }
+  .steps li, .steps li + li { padding: 20px 0 16px; border-left: 0; border-top: 1px solid #33414e; }
+  .steps li:first-child { border-top: 0; }
+  .offices { grid-template-columns: 1fr; }
+  .offices div + div { padding-left: 0; border-left: 0; border-top: 1px solid var(--line); }
+  .contact figure { order: 2; }
+  .btn { width: 100%; justify-content: center; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<p class="concept">Design concept for comparison, built from Brillante&rsquo;s own facts and pictures. <a href="https://suhaibusiness.github.io/brillante-preview/">See the current site</a></p>
+
+<header class="top">
+  <div class="wrap">
+    <a class="top__logo" href="https://suhaibusiness.github.io/brillante-preview/" aria-label="Brillante Engineers home"><img src="img/brillante-logo.png" alt="Brillante Engineers" width="160" height="34"></a>
+    <nav aria-label="Main">
+      <a href="#work">What you receive</a>
+      <a href="#projects">Projects</a>
+      <a href="#bids">For EPC bids</a>
+      <a href="#disciplines">Disciplines</a>
+      <a href="#contact">Offices</a>
+    </nav>
+    <a class="top__call" href="tel:+924235313338">Call +92 42 35313338</a>
+    <a class="btn btn--signal" href="https://suhaibusiness.github.io/brillante-preview/contact/?enquiry=epc#enquiry">Send a tender</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="h1">
+    <div class="wrap">
+      <div class="hero__grid">
+        <div>
+          <p class="label">Engineering design office, Lahore and Karachi</p>
+          <h1 id="h1">Process plants engineered from <em>FEED to detailed design</em></h1>
+          <p class="hero__lead">Basic and detailed engineering in every discipline for oil and gas, petrochemical, chemical and power plants, and pre-bid engineering for EPC contractors.</p>
+          <div class="doors">
+            <a class="door" href="https://suhaibusiness.github.io/brillante-preview/contact/?enquiry=operator#enquiry">
+              <strong>You run or are building a plant</strong>
+              <span>FEED, detailed design, review of contractor design</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a class="door" href="https://suhaibusiness.github.io/brillante-preview/contact/?enquiry=epc#enquiry">
+              <strong>You are bidding an EPC tender</strong>
+              <span>ITB review, pre-bid design, take-offs and estimates</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </div>
+        <figure class="exhibit">
+          <img src="img/plant-3d-model.webp" width="1000" height="828" alt="3D plant model by Brillante Engineers: columns, pipe racks, structures and equipment" fetchpriority="high">
+          <figcaption class="tblock">
+            <div>Exhibit</div><div>3D plant model</div>
+            <div>Content</div><div>Columns, racks, structures</div>
+            <div>Origin</div><div>Brillante design office</div>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="figures">
+        <dl aria-label="Brillante in figures">
+          <div><dt>gas dehydration units engineered, 100 MMSCFD each</dt><dd class="num">20</dd></div>
+          <div><dt>amine sweetening unit for gas treating</dt><dd class="num">70 MMSCFD</dd></div>
+          <div><dt>well manifolds of 100 slots each</dt><dd class="num">2</dd></div>
+          <div><dt>engineering disciplines in one office</dt><dd class="num">9</dd></div>
+          <div><dt>regions: Middle East, Africa, Central Asia, Pakistan</dt><dd class="num">4</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="work" aria-labelledby="work-h">
+    <div class="wrap">
+      <div class="head">
+        <div><p class="label">What you receive</p><h2 id="work-h">The drawings and models that leave this office</h2></div>
+        <p>Every discipline works in one 3D model, so the layouts, clash checks and drawings it produces come from one source. These are pieces of Brillante&rsquo;s own work.</p>
+      </div>
+      <ul class="deliv" role="list">
+        <li class="wide">
+          <figure class="contain"><img src="img/plot-plan-drawing.webp" width="700" height="460" alt="Plot plan drawing of a process facility" loading="lazy"></figure>
+          <div class="cap"><h3>Plot plans and layouts</h3><p>Plot plans and equipment layouts, issued as drawings to the client&rsquo;s requirements.</p><div class="tags"><span>Piping</span></div></div>
+        </li>
+        <li class="wide">
+          <figure><img src="img/piping-model-screen.webp" width="1000" height="628" alt="Piping model and isometric on an engineer&rsquo;s screen" loading="lazy"></figure>
+          <div class="cap"><h3>Piping models and isometrics</h3><p>Layouts, stress analysis and pipe supports, with isometrics from the model.</p><div class="tags"><span>Piping</span><span>3D modelling</span></div></div>
+        </li>
+        <li>
+          <figure><img src="img/structure-3d-model.webp" width="1000" height="433" alt="3D model of plant steel structures and a shed" loading="lazy"></figure>
+          <div class="cap"><h3>Structures</h3><p>Steel and concrete, pipe racks and plant buildings.</p><div class="tags"><span>Civil and structure</span></div></div>
+        </li>
+        <li>
+          <figure><img src="img/skid-3d-model.webp" width="1000" height="443" alt="3D model of a process skid with two vessels" loading="lazy"></figure>
+          <div class="cap"><h3>Equipment and skids</h3><p>Pressure vessels, columns and packaged skids.</p><div class="tags"><span>Mechanical</span></div></div>
+        </li>
+        <li>
+          <figure><img src="img/point-cloud.webp" width="1000" height="562" alt="Laser scan point cloud of an existing plant" loading="lazy"></figure>
+          <div class="cap"><h3>As-built from point cloud</h3><p>A laser scan turned into a model for brownfield changes.</p><div class="tags"><span>3D modelling</span></div></div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sec sec--line" id="projects" aria-labelledby="proj-h">
+    <div class="wrap">
+      <div class="head">
+        <div><p class="label">Projects</p><h2 id="proj-h">Which disciplines did what, project by project</h2></div>
+        <p>Facilities engineered by Brillante were fabricated, installed and commissioned in the Middle East, Africa, Central Asia and Pakistan. Client names follow once each client agrees to be named.</p>
+      </div>
+      <div class="matrix-wrap" role="region" aria-labelledby="proj-h" tabindex="0">
+        <table class="matrix">
+          <caption class="label" style="caption-side:bottom;text-align:left;padding:12px 14px">Disciplines by project</caption>
+          <thead><tr><th scope="col" style="text-align:left">Project</th><th scope="col">Process</th><th scope="col">Mechanical</th><th scope="col">Piping</th><th scope="col">Pipeline</th><th scope="col">Instruments</th><th scope="col">3D model</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Gas dehydration units<small>20 x 100 MMSCFD</small></th><td><span class="dot" role="img" aria-label="yes"></span></td><td><span class="dot" role="img" aria-label="yes"></span></td><td><span class="no" role="img" aria-label="no"></span></td><td><span class="no" role="img" aria-label="no"></span></td><td><span class="no" role="img" aria-label="no"></span></td><td><span class="dot" role="img" aria-label="yes"></span></td></tr>
+            <tr><th scope="row">Amine sweetening unit<small>70 MMSCFD</small></th><td><span class="dot" role="img" aria-label="yes"></span></td><td><span class="dot" role="img" aria-label="yes"></span></td><td><span class="no" role="img" aria-label="no"></span></td><td><span class="no" role="img" aria-label="no"></span></td><td><span class="no" role="img" aria-label="no"></span></td><td><span class="dot" role="img" aria-label="yes"></span></td></tr>
+            <tr><th scope="row">Well manifolds<small>2 x 100 slot</small></th><td><span class="no" role="img" aria-label="no"></span></td><td><span class="no" role="img" aria-label="no"></span></td><td><span class="dot" role="img" aria-label="yes"></span></td><td><span class="dot" role="img" aria-label="yes"></span></td><td><span class="no" role="img" aria-label="no"></span></td><td><span class="dot" role="img" aria-label="yes"></span></td></tr>
+            <tr><th scope="row">Early well test facility</th><td><span class="dot" role="img" aria-label="yes"></span></td><td><span class="no" role="img" aria-label="no"></span></td><td><span class="no" role="img" aria-label="no"></span></td><td><span class="no" role="img" aria-label="no"></span></td><td><span class="dot" role="img" aria-label="yes"></span></td><td><span class="dot" role="img" aria-label="yes"></span></td></tr>
+            <tr><th scope="row">Wellheads and flowlines</th><td><span class="no" role="img" aria-label="no"></span></td><td><span class="no" role="img" aria-label="no"></span></td><td><span class="dot" role="img" aria-label="yes"></span></td><td><span class="dot" role="img" aria-label="yes"></span></td><td><span class="no" role="img" aria-label="no"></span></td><td><span class="no" role="img" aria-label="no"></span></td></tr>
+            <tr><th scope="row">Oil trunk lines</th><td><span class="no" role="img" aria-label="no"></span></td><td><span class="no" role="img" aria-label="no"></span></td><td><span class="no" role="img" aria-label="no"></span></td><td><span class="dot" role="img" aria-label="yes"></span></td><td><span class="no" role="img" aria-label="no"></span></td><td><span class="dot" role="img" aria-label="yes"></span></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="matrix-note"><span class="swipe">Swipe the table sideways to see every discipline.</span><span><span class="dot" style="display:inline-block;width:12px;height:12px;border-radius:50%;background:var(--ink)"></span>Discipline on the project</span><a href="https://suhaibusiness.github.io/brillante-preview/project-list/">Request the full project list</a></p>
+    </div>
+  </section>
+
+  <section class="sec night" id="bids" aria-labelledby="bids-h">
+    <div class="wrap">
+      <div class="head">
+        <div><p class="label">For EPC contractors</p><h2 id="bids-h">Engineering behind your bid, on your tender deadline</h2></div>
+        <p>Send the invitation to bid. The engineering a technical proposal needs comes back from one team, ready to compile.</p>
+      </div>
+      <ol class="steps">
+        <li><h3>ITB review</h3><p>Tender documents and the FEED verified.</p></li>
+        <li><h3>Pre-bid design</h3><p>P&amp;IDs, layouts and the 3D model the proposal needs.</p></li>
+        <li><h3>Take-offs and quotes</h3><p>Bills of material, with vendor and subcontractor quotes and bid evaluation.</p></li>
+        <li><h3>Estimate and proposal</h3><p>The cost estimate and technical proposal compiled for submission.</p></li>
+      </ol>
+      <div class="steps-cta">
+        <a class="btn btn--signal" href="https://suhaibusiness.github.io/brillante-preview/contact/?enquiry=epc#enquiry">Send a tender<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn--line" href="https://suhaibusiness.github.io/brillante-preview/services/epc-proposal-support/">How a bid runs</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="disciplines" aria-labelledby="disc-h">
+    <div class="wrap">
+      <div class="head">
+        <div><p class="label">Disciplines</p><h2 id="disc-h">Nine disciplines in one office</h2></div>
+        <p>From concept selection and simulation to isometrics, substations and control rooms, with engineering management through commissioning.</p>
+      </div>
+      <ul class="disc" role="list">
+        <li><a href="https://suhaibusiness.github.io/brillante-preview/services/process-engineering/"><h3>Process<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></h3><p>Concept selection, FEED, simulation, PFDs and P&amp;IDs, hydraulics and flare networks.</p></a></li>
+        <li><a href="https://suhaibusiness.github.io/brillante-preview/services/mechanical-engineering/"><h3>Mechanical and static equipment<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></h3><p>Pressure vessels, columns, TEMA heat exchangers, storage tanks and specifications.</p></a></li>
+        <li><a href="https://suhaibusiness.github.io/brillante-preview/services/piping-engineering/"><h3>Piping<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></h3><p>Plot plans, layouts, isometrics, stress analysis, pipe supports and as-built drawings.</p></a></li>
+        <li><a href="https://suhaibusiness.github.io/brillante-preview/services/pipeline-engineering/"><h3>Pipeline<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></h3><p>Pipeline design, network hydraulics, flowlines and oil trunk lines.</p></a></li>
+        <li><a href="https://suhaibusiness.github.io/brillante-preview/services/civil-structural-engineering/"><h3>Civil and structure<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></h3><p>Site development, foundations, steel and concrete, pipe racks and plant buildings.</p></a></li>
+        <li><a href="https://suhaibusiness.github.io/brillante-preview/services/electrical-engineering/"><h3>Electrical<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></h3><p>Hazardous areas, single line diagrams, substations, lighting, earthing and cathodic protection.</p></a></li>
+        <li><a href="https://suhaibusiness.github.io/brillante-preview/services/instrumentation-control-engineering/"><h3>Instrumentation and controls<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></h3><p>Process control, ESD and FGS, PLC and SCADA, field instruments and control rooms.</p></a></li>
+        <li><a href="https://suhaibusiness.github.io/brillante-preview/services/3d-modelling/"><h3>3D modelling<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></h3><p>Plant models in E3D, SP3D, CADWorx and AutoCAD Plant 3D, and point cloud work.</p></a></li>
+        <li><a href="https://suhaibusiness.github.io/brillante-preview/services/epc-proposal-support/"><h3>EPC proposal support<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></h3><p>ITB review, pre-bid engineering, vendor quotes, bid evaluation and cost estimates.</p></a></li>
+      </ul>
+      <div class="soft" aria-label="Software in use"><span class="label">Software</span><span>Aspen HYSYS</span><span>PV Elite</span><span>CAESAR II</span><span>STAAD Pro</span><span>E3D</span><span>SP3D</span><span>CADWorx</span><span>AutoCAD Plant 3D</span></div>
+    </div>
+  </section>
+
+  <section class="sec sec--line" id="contact" aria-labelledby="contact-h">
+    <div class="wrap contact">
+      <figure><img src="img/office-engineers.webp" width="1400" height="934" alt="Engineers at work in a Brillante Engineers office" loading="lazy" decoding="async"></figure>
+      <div>
+        <p class="label">Offices</p>
+        <h2 id="contact-h">Talk to the engineers</h2>
+        <p>Send a tender package, a scope or a question, or call either office.</p>
+        <div class="offices">
+          <div><strong>Lahore, head office</strong><address>318, Block H-3, Johar Town, Lahore</address><a href="tel:+924235313338">+92 42 35313338</a></div>
+          <div><strong>Karachi office</strong><address>House No. B-143, Block 5, Gulshan-e-Iqbal, Karachi</address><a href="tel:+922134832916">+92 21 34832916</a></div>
+        </div>
+        <div class="contact__cta">
+          <a class="btn btn--signal" href="https://suhaibusiness.github.io/brillante-preview/contact/#enquiry">Request a proposal<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="btn btn--line" href="mailto:info@brillante-engineers.com">info@brillante-engineers.com</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap"><span>Brillante Engineers, Lahore and Karachi</span><span>Design concept, not the live site</span></div></footer>
+</body>
+</html>
