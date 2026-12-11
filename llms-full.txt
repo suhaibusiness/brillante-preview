@@ -352,6 +352,79 @@ The steps, in order:
 5. Set the circulation rate and the number of contactor trays together.
 6. Check reboiler duty, fuel use and the BTEX load at the still vent.
 
+The flow is the same on every train: gas meets glycol in the contactor, and the glycol is cleaned and dried in a loop before it returns.
+
+<figure class="flow">
+<div class="flow__scroll" tabindex="0" role="region" aria-label="TEG flow diagram">
+<svg viewBox="0 0 680 440" width="100%" role="img" aria-labelledby="teg-flow-t teg-flow-d" font-family="inherit" font-size="13" fill="#0b1b33">
+<title id="teg-flow-t">TEG gas dehydration unit, simplified flow diagram</title>
+<desc id="teg-flow-d">Wet gas enters the bottom of the contactor and leaves the top as dry gas. Rich glycol from the contactor goes to the flash tank, through the filters and the lean/rich exchanger, then to the still column on the reboiler, where water leaves as vapour. Lean glycol drops to the surge drum, returns through the lean/rich exchanger, and the pump sends it through the glycol cooler to the top of the contactor.</desc>
+<defs>
+<marker id="teg-ar-lean" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0054a2"/></marker>
+<marker id="teg-ar-rich" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#33415c"/></marker>
+<marker id="teg-ar-gas" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6f8f1c"/></marker>
+</defs>
+<g fill="none" stroke-width="2.5" stroke-linejoin="round">
+<path d="M2 320H38" stroke="#6f8f1c" marker-end="url(#teg-ar-gas)"/>
+<path d="M70 50V22H158" stroke="#6f8f1c" marker-end="url(#teg-ar-gas)"/>
+<path d="M200 310V284" stroke="#6f8f1c" marker-end="url(#teg-ar-gas)"/>
+<path d="M575 40V10" stroke="#6f8f1c" marker-end="url(#teg-ar-gas)"/>
+<path d="M100 330H148" stroke="#33415c" stroke-dasharray="7 5" marker-end="url(#teg-ar-rich)"/>
+<path d="M250 330H283" stroke="#33415c" stroke-dasharray="7 5" marker-end="url(#teg-ar-rich)"/>
+<path d="M335 330H368" stroke="#33415c" stroke-dasharray="7 5" marker-end="url(#teg-ar-rich)"/>
+<path d="M440 305V90H558" stroke="#33415c" stroke-dasharray="7 5" marker-end="url(#teg-ar-rich)"/>
+<path d="M500 218H480V345H462" stroke="#0054a2" marker-end="url(#teg-ar-lean)"/>
+<path d="M372 355V400H266" stroke="#0054a2" marker-end="url(#teg-ar-lean)"/>
+<path d="M236 400H130V82H102" stroke="#0054a2" marker-end="url(#teg-ar-lean)"/>
+<path d="M570 180V198" stroke="#0054a2" marker-end="url(#teg-ar-lean)"/>
+</g>
+<g fill="#eaf2fa" stroke="#0054a2" stroke-width="2">
+<rect x="40" y="50" width="60" height="300" rx="28"/>
+<rect x="150" y="310" width="100" height="40" rx="20"/>
+<rect x="285" y="305" width="22" height="50" rx="6"/>
+<rect x="313" y="305" width="22" height="50" rx="6"/>
+<rect x="370" y="305" width="90" height="50" rx="6"/>
+<rect x="560" y="40" width="30" height="90" rx="8"/>
+<rect x="480" y="130" width="180" height="50" rx="14"/>
+<rect x="500" y="200" width="140" height="36" rx="18"/>
+<rect x="118" y="190" width="24" height="40" rx="5"/>
+<circle cx="250" cy="400" r="14"/>
+</g>
+<g stroke="#0054a2" stroke-width="1.5">
+<path d="M48 100H92M48 140H92M48 180H92M48 220H92M48 260H92"/>
+<path d="M370 355L460 305"/>
+<path d="M257 393L241 400L257 407z" fill="#0054a2"/>
+</g>
+<text x="70" y="370" text-anchor="middle" font-weight="650">Contactor</text>
+<text x="2" y="296">Wet</text>
+<text x="2" y="310">gas</text>
+<text x="164" y="26">Dry gas</text>
+<text x="200" y="372" text-anchor="middle" font-weight="650">Flash tank</text>
+<text x="208" y="292">Flash gas</text>
+<text x="310" y="372" text-anchor="middle" font-weight="650">Filters</text>
+<text x="415" y="372" text-anchor="middle" font-weight="650">Lean/rich</text>
+<text x="415" y="388" text-anchor="middle" font-weight="650">exchanger</text>
+<text x="598" y="76" font-weight="650">Still</text>
+<text x="598" y="92" font-weight="650">column</text>
+<text x="595" y="22">Water vapour</text>
+<text x="570" y="160" text-anchor="middle" font-weight="650">Reboiler</text>
+<text x="570" y="223" text-anchor="middle" font-weight="650">Surge drum</text>
+<text x="150" y="207">Glycol</text>
+<text x="150" y="222">cooler</text>
+<text x="250" y="432" text-anchor="middle" font-weight="650">Pump</text>
+<g font-size="12">
+<path d="M500 404H530" stroke="#0054a2" stroke-width="2.5"/>
+<text x="536" y="408">Lean glycol</text>
+<path d="M500 422H530" stroke="#33415c" stroke-width="2.5" stroke-dasharray="7 5"/>
+<text x="536" y="426">Rich glycol</text>
+<path d="M500 386H530" stroke="#6f8f1c" stroke-width="2.5"/>
+<text x="536" y="390">Gas or vapour</text>
+</g>
+</svg>
+</div>
+<figcaption>Simplified flow of a TEG gas dehydration unit. Real units add an inlet scrubber, an outlet scrubber, a reflux coil at the top of the still, stripping gas and a still vent condenser where the design needs them.</figcaption>
+</figure>
+
 ## What does a worked TEG sizing example look like?
 
 The classic worked example in the Sivalls design paper sizes a field dehydrator for <span data-nofact>10 MMSCFD</span> of gas at <span data-nofact>1,000 psig</span> and <span data-nofact>100°F</span>, dried to <span data-nofact>7 lb of water per MMSCF</span>. Read from the water content chart, the gas must lose about <span data-nofact>54 lb</span> of water per MMSCF, a dew point depression of <span data-nofact>67°F</span>.
@@ -378,6 +451,17 @@ Most designs run the reboiler at about <span data-nofact>175 to 204°C</span>. T
 | Reboiler only, near atmospheric pressure | <span data-nofact>About 98.6 to 98.7 wt%</span> | Modest dew point depression |
 | Reboiler plus stripping gas (in the reboiler or a packed column) | <span data-nofact>About 99.5 wt% or higher</span> | Lower dew points, hot contactors, or where margin is needed |
 | Proprietary enhanced regeneration | Higher again | Very low dew points |
+
+How far lean TEG purity can pull the dew point down is read from published equilibrium data. Real outlet dew points sit above these values, by the approach discussed below.
+
+| Lean TEG | Contactor temperature | Equilibrium water dew point | Depression | Source |
+|---|---|---|---|---|
+| <span data-nofact>About 98.5 wt%</span> | <span data-nofact>38°C (100°F)</span> | <span data-nofact>-4°C (24°F)</span> | <span data-nofact>42°C (76°F)</span> | GPSA Data Book (Worley data) example, in Colorado School of Mines course notes |
+| <span data-nofact>98.7 wt%</span> | <span data-nofact>38°C (100°F)</span> | <span data-nofact>-8°C (18°F)</span> | <span data-nofact>46°C (82°F)</span> | John M. Campbell |
+| <span data-nofact>99.7 wt%</span> | <span data-nofact>27°C (81°F)</span> | <span data-nofact>-38°C (-36°F) (Worley data) or -26°C (-15°F) (Parrish data)</span> | <span data-nofact>65°C (117°F) or 53°C (95°F)</span> | Collins and Breu, GPA Europe |
+| <span data-nofact>99.9 wt%</span> | <span data-nofact>38°C (100°F)</span> | <span data-nofact>-40°C (-40°F)</span> | <span data-nofact>78°C (140°F)</span> | GPSA Data Book (Worley data) figure, in Colorado School of Mines course notes |
+
+The two published equilibrium data sets disagree at high purity, by <span data-nofact>12°C</span> in the row above, so the design basis should name which one it uses. Collins and Breu recommend the more conservative Parrish data above <span data-nofact>99.7 wt%</span> and the Worley data, used in the GPSA Data Book, below <span data-nofact>99.3 wt%</span>. On Parrish data the <span data-nofact>99.9 wt%</span> row would sit warmer than <span data-nofact>-40°C</span>.
 
 The contactor never quite reaches equilibrium, so purity is set with margin. Trimeric recommends a margin of about <span data-nofact>10 to 20°F</span> on the dew point to cover the gap between equilibrium and real operation.
 
