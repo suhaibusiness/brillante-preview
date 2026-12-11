@@ -201,6 +201,25 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
   .contact figure { order: 2; }
   .btn { width: 100%; justify-content: center; }
 }
+.pmenu { display: none; position: relative; }
+.pmenu summary { list-style: none; cursor: pointer; min-height: 44px; display: flex; align-items: center; padding: 0 14px; border: 2px solid var(--ink); border-radius: var(--r); font-weight: 600; font-size: 15.5px; }
+.pmenu summary::-webkit-details-marker { display: none; }
+.pmenu div { position: absolute; right: 0; top: 52px; width: 240px; background: var(--card); border: 1px solid var(--ink); border-radius: var(--r); display: grid; padding: 6px; box-shadow: 0 12px 30px rgb(16 24 32 / 18%); }
+.pmenu div a { padding: 12px 12px; text-decoration: none; font-weight: 500; border-radius: 2px; }
+.pmenu div a:hover { background: var(--paper-2); }
+.pcards { display: none; }
+@media (max-width: 760px) {
+  .pmenu { display: block; }
+  .top__call { margin-left: auto; }
+  .hide-s { display: none; }
+  .matrix-wrap, .matrix-note .swipe { display: none !important; }
+  .legend { display: none !important; }
+  .pcards { display: grid; gap: 10px; list-style: none; padding: 0; margin: 0; }
+  .pcards li { background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: 16px 18px; }
+  .pcards strong { display: block; font-size: 17.5px; }
+  .pcards em { font-style: normal; color: var(--signal-ink); font-weight: 600; font-size: 15px; }
+  .pcards p { color: var(--ink-3); font-size: 15.5px; margin-top: 6px; }
+}
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
 </style>
 </head>
@@ -218,7 +237,8 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
       <a href="#disciplines">Disciplines</a>
       <a href="#contact">Offices</a>
     </nav>
-    <a class="top__call" href="tel:+924235313338">Call +92 42 35313338</a>
+    <a class="top__call" href="tel:+924235313338">Call<span class="hide-s"> +92 42 35313338</span></a>
+    <details class="pmenu"><summary>Menu</summary><div><a href="#work">What you receive</a><a href="#projects">Projects</a><a href="#bids">For EPC bids</a><a href="#disciplines">Disciplines</a><a href="#contact">Offices</a><a href="https://suhaibusiness.github.io/brillante-preview/contact/?enquiry=epc#enquiry">Send a tender</a></div></details>
     <a class="btn btn--signal" href="https://suhaibusiness.github.io/brillante-preview/contact/?enquiry=epc#enquiry">Send a tender</a>
   </div>
 </header>
@@ -317,7 +337,8 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
           </tbody>
         </table>
       </div>
-      <p class="matrix-note"><span class="swipe">Swipe the table sideways to see every discipline.</span><span><span class="dot" style="display:inline-block;width:12px;height:12px;border-radius:50%;background:var(--ink)"></span>Discipline on the project</span><a href="https://suhaibusiness.github.io/brillante-preview/project-list/">Request the full project list</a></p>
+      <ul class="pcards" role="list"><li><strong>Gas dehydration units</strong><em>20 x 100 MMSCFD</em><p>Process, Mechanical, 3D model</p></li><li><strong>Amine sweetening unit</strong><em>70 MMSCFD</em><p>Process, Mechanical, 3D model</p></li><li><strong>Well manifolds</strong><em>2 x 100 slot</em><p>Piping, Pipeline, 3D model</p></li><li><strong>Early well test facility</strong><p>Process, Instruments, 3D model</p></li><li><strong>Wellheads and flowlines</strong><p>Piping, Pipeline</p></li><li><strong>Oil trunk lines</strong><p>Pipeline, 3D model</p></li></ul>
+      <p class="matrix-note"><span class="swipe">Swipe the table sideways to see every discipline.</span><span class="legend"><span class="dot" style="display:inline-block;width:12px;height:12px;border-radius:50%;background:var(--ink)"></span>Discipline on the project</span><a href="https://suhaibusiness.github.io/brillante-preview/project-list/">Request the full project list</a></p>
     </div>
   </section>
 
