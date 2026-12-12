@@ -323,6 +323,226 @@ URL: https://www.brillante-engineers.com/projects/
 - Wellheads and Flowlines: Engineering for wellheads and the flowlines that carry production to the processing facilities.
 - Oil Trunk Lines: Engineering for oil trunk lines connecting production areas.
 
+## Designing an amine sweetening unit: the choices that decide performance
+URL: https://www.brillante-engineers.com/news/amine-sweetening-unit-design/
+Date: 2026-12-12
+
+An amine sweetening unit meets its treated gas specification only if the lean amine reaching the top of the contactor is lean enough and cool enough. Almost every other design choice, from solvent to reboiler duty to metallurgy, follows from protecting those two conditions while keeping the plant free of foam and corrosion. This note sets out those choices as general design guidance.
+
+Brillante's list of major projects includes a <span data-src="S2">70 MMSCFD Amine Sweetening Unit</span>. The project details are not published here; what follows draws on the public design literature, not on that project.
+
+**Key points**
+
+- Treated gas quality is set at the top of the contactor, by how lean and how cool the lean amine is.
+- MDEA suits specs that limit <span data-nofact>H2S</span> but tolerate some <span data-nofact>CO2</span>; MEA and DEA remove both.
+- Keep lean amine about <span data-nofact>5°C (10°F)</span> warmer than the gas, and size the cooler for the hottest day.
+- Rich loading drives circulation, and circulation drives cost; corrosion sets the upper limit.
+- The common rules of thumb are starting points; a simulation of the actual gas usually finds a cheaper set point.
+- Most foaming starts with what the feed brings in.
+
+## How does an amine sweetening unit work?
+
+An amine sweetening unit removes hydrogen sulphide and carbon dioxide from sour gas by washing it with a water solution of amine in a contactor. The amine absorbs the acid gases, is heated in a regenerator to release them, then is cooled and pumped back, so the same solvent circulates in a closed loop.
+
+The loop, in order:
+
+1. Sour gas enters the bottom of the contactor and rises against lean amine fed at the top. Sweet gas leaves overhead.
+2. Rich amine leaves the contactor bottom and drops in pressure into a flash drum, where dissolved hydrocarbons flash off.
+3. The lean/rich exchanger heats the rich amine with the hot lean amine coming back from the regenerator.
+4. In the regenerator, steam raised by the reboiler strips the acid gas out of the amine.
+5. The overhead is cooled; water condenses in the reflux drum and returns to the column, and the acid gas goes to flare, incineration or sulphur recovery.
+6. Lean amine from the regenerator bottom is cooled, first in the lean/rich exchanger and then in the lean cooler, and is pumped back to the contactor.
+
+<figure class="flow" id="amine-flow">
+<div class="flow__scroll" tabindex="0" role="region" aria-label="Amine sweetening unit flow diagram">
+<svg viewBox="0 0 720 470" width="100%" role="img" aria-labelledby="amine-flow-t amine-flow-d" font-family="inherit" font-size="13" fill="#0b1b33">
+<title id="amine-flow-t">Amine sweetening unit, simplified flow diagram</title>
+<desc id="amine-flow-d">Sour gas enters the bottom of the contactor and leaves the top as sweet gas. Rich amine from the contactor bottom goes to the flash drum, then through the lean/rich exchanger to the regenerator. The reboiler at the regenerator bottom makes the stripping steam. Regenerator overhead passes through a condenser to the reflux drum, where acid gas leaves and reflux water returns to the column. Lean amine from the regenerator bottom returns through the lean/rich exchanger, the pump and the lean cooler to the top of the contactor.</desc>
+<defs>
+<marker id="amine-ar-lean" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0054a2"/></marker>
+<marker id="amine-ar-rich" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#33415c"/></marker>
+<marker id="amine-ar-gas" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6f8f1c"/></marker>
+</defs>
+<g fill="none" stroke-width="2.5" stroke-linejoin="round">
+<path d="M2 330H48" stroke="#6f8f1c" marker-end="url(#amine-ar-gas)"/>
+<path d="M80 60V30H168" stroke="#6f8f1c" marker-end="url(#amine-ar-gas)"/>
+<path d="M220 320V292" stroke="#6f8f1c" marker-end="url(#amine-ar-gas)"/>
+<path d="M524 100V60H580" stroke="#6f8f1c" marker-end="url(#amine-ar-gas)"/>
+<path d="M610 60H648V88" stroke="#6f8f1c" marker-end="url(#amine-ar-gas)"/>
+<path d="M671 90V30" stroke="#6f8f1c" marker-end="url(#amine-ar-gas)"/>
+<path d="M636 290V250H554" stroke="#6f8f1c" marker-end="url(#amine-ar-gas)"/>
+<path d="M110 340H168" stroke="#33415c" stroke-dasharray="7 5" marker-end="url(#amine-ar-rich)"/>
+<path d="M270 340H318" stroke="#33415c" stroke-dasharray="7 5" marker-end="url(#amine-ar-rich)"/>
+<path d="M380 315V150H494" stroke="#33415c" stroke-dasharray="7 5" marker-end="url(#amine-ar-rich)"/>
+<path d="M616 107H584V170H554" stroke="#33415c" stroke-width="1.5" marker-end="url(#amine-ar-rich)"/>
+<path d="M552 322H584" stroke="#0054a2" marker-end="url(#amine-ar-lean)"/>
+<path d="M524 340V352H412" stroke="#0054a2" marker-end="url(#amine-ar-lean)"/>
+<path d="M335 365V425H308" stroke="#0054a2" marker-end="url(#amine-ar-lean)"/>
+<path d="M278 425H222" stroke="#0054a2" marker-end="url(#amine-ar-lean)"/>
+<path d="M180 425H140V95H112" stroke="#0054a2" marker-end="url(#amine-ar-lean)"/>
+</g>
+<g fill="#eaf2fa" stroke="#0054a2" stroke-width="2">
+<rect x="50" y="60" width="60" height="300" rx="28"/>
+<rect x="170" y="320" width="100" height="40" rx="20"/>
+<rect x="320" y="315" width="90" height="50" rx="6"/>
+<rect x="496" y="100" width="56" height="240" rx="26"/>
+<circle cx="596" cy="60" r="14"/>
+<rect x="616" y="90" width="70" height="34" rx="17"/>
+<rect x="586" y="290" width="100" height="40" rx="14"/>
+<circle cx="292" cy="425" r="14"/>
+<rect x="180" y="407" width="40" height="36" rx="5"/>
+</g>
+<g stroke="#0054a2" stroke-width="1.5">
+<path d="M58 110H102M58 150H102M58 190H102M58 230H102M58 270H102"/>
+<path d="M504 190H544M504 220H544M504 250H544M504 280H544"/>
+<path d="M320 365L410 315"/>
+<path d="M299 418L283 425L299 432z" fill="#0054a2"/>
+</g>
+<text x="80" y="380" text-anchor="middle" font-weight="650">Contactor</text>
+<text x="2" y="306">Sour</text>
+<text x="2" y="320">gas</text>
+<text x="174" y="34">Sweet gas</text>
+<text x="220" y="380" text-anchor="middle" font-weight="650">Flash drum</text>
+<text x="228" y="302">Flash gas</text>
+<text x="384" y="385" text-anchor="middle" font-weight="650">Lean/rich</text>
+<text x="384" y="401" text-anchor="middle" font-weight="650">exchanger</text>
+<text x="488" y="230" text-anchor="end" font-weight="650">Regenerator</text>
+<text x="596" y="36" text-anchor="middle" font-weight="650">Condenser</text>
+<text x="652" y="142" text-anchor="middle" font-weight="650">Reflux drum</text>
+<text x="662" y="20" text-anchor="end">Acid gas</text>
+<text x="636" y="350" text-anchor="middle" font-weight="650">Reboiler</text>
+<text x="292" y="458" text-anchor="middle" font-weight="650">Pump</text>
+<text x="200" y="460" text-anchor="middle" font-weight="650">Lean cooler</text>
+<g font-size="12">
+<path d="M440 400H470" stroke="#0054a2" stroke-width="2.5"/>
+<text x="476" y="404">Lean amine</text>
+<path d="M440 418H470" stroke="#33415c" stroke-width="2.5" stroke-dasharray="7 5"/>
+<text x="476" y="422">Rich amine</text>
+<path d="M440 436H470" stroke="#6f8f1c" stroke-width="2.5"/>
+<text x="476" y="440">Gas or vapour</text>
+<path d="M440 454H470" stroke="#33415c" stroke-width="1.5"/>
+<text x="476" y="458">Reflux water</text>
+</g>
+</svg>
+</div>
+<figcaption>Simplified flow of an amine sweetening unit. Real units add an inlet separator and filter, an outlet scrubber, particulate and carbon filters on the amine, a reflux pump and a reclaimer where the design needs them.</figcaption>
+</figure>
+
+The target is the sales gas specification. GPA Canada gives the usual gas plant figures as less than <span data-nofact>2 mol% CO2</span> and <span data-nofact>4 to 16 ppmv H2S</span>, and the Colorado School of Mines notes put pipeline quality gas at <span data-nofact>0.25 grains of H2S per 100 scf (4 ppmv)</span>. GPA Canada also notes that a contactor normally has around <span data-nofact>20</span> trays, or the equivalent height of packing.
+
+## Which amine should an amine sweetening unit use?
+
+The choice depends on what has to come out of the gas. If the spec limits <span data-nofact>H2S</span> tightly but tolerates some <span data-nofact>CO2</span>, a selective tertiary amine such as MDEA usually costs least to run. If <span data-nofact>CO2</span> must also come down hard, a primary or secondary amine, or MDEA with an activator, does the job better.
+
+| Amine | Type | Reacts with | Typical strength (GPA Canada) | Usual role |
+|---|---|---|---|---|
+| MEA | Primary | <span data-nofact>H2S</span> and <span data-nofact>CO2</span> | Up to about <span data-nofact>20 wt%</span> | Deep removal of both acid gases |
+| DEA | Secondary | <span data-nofact>H2S</span> and <span data-nofact>CO2</span> | <span data-nofact>About 35 to 37 wt%</span> | Deep removal of both acid gases |
+| MDEA | Tertiary | <span data-nofact>H2S</span> fast, <span data-nofact>CO2</span> slowly | <span data-nofact>About 40 to 50 wt%</span> | Selective <span data-nofact>H2S</span> removal, lower energy |
+
+Primary and secondary amines (MEA, DEA) react with both <span data-nofact>H2S</span> and <span data-nofact>CO2</span> and remove both to low levels. MDEA, a tertiary amine, reacts directly with <span data-nofact>H2S</span> but only slowly with <span data-nofact>CO2</span>, so it lets a share of the <span data-nofact>CO2</span> slip through. The Campbell comparison of MEA, DEA and MDEA, a simulated <span data-nofact>50 MMSCFD</span> case, found that for the same <span data-nofact>H2S</span> content in the sweet gas, MDEA needed the lowest stripping steam, the lowest circulation and the lowest reboiler duty, while MEA and DEA did better on <span data-nofact>CO2</span> removal.
+
+## Why does lean amine temperature matter so much?
+
+The treated gas quality is set at the top tray, by the lean amine. If it arrives with too much acid gas still in it, or too warm, the vapour pressure of <span data-nofact>H2S</span> above it is too high to meet spec, and no extra circulation will fix it. Gas treating texts call this the lean end pinch at the top of the tower.
+
+The other limit is hydrocarbon condensation. If the lean amine is colder than the gas, heavy hydrocarbons can condense in the contactor, and a second liquid phase is a classic cause of foaming. GPA Canada's advice is to keep lean amine as cool as possible but still warmer than the feed gas. The usual rule of thumb is an approach of about <span data-nofact>5°C (10°F)</span>.
+
+Hot climates squeeze that window. In selective treating, BASF notes that <span data-nofact>H2S</span> selectivity of generic solvents falls off quickly once the amine is above about <span data-nofact>45°C</span>, and that lean amine at <span data-nofact>50°C</span> or more is typical in the Middle East, which is why chillers or specialised solvents appear in many Gulf designs. Pakistan's summer air temperatures raise the same question for air coolers. Size the lean cooler on the hottest design day, not the average one.
+
+## How far can the solvent be loaded?
+
+Rich loading (moles of acid gas per mole of amine) sets the circulation rate, and circulation sets almost everything downstream: pump power, exchanger size, reboiler duty. Pushing loading up saves money until corrosion begins, so the design loading is a balance between running cost and the life of the carbon steel.
+
+GPA Canada gives a maximum total rich loading of roughly <span data-nofact>0.45 to 0.55 mol/mol</span> depending on amine and <span data-nofact>CO2</span> content. Inside those limits, a unit that runs well below its design loading at start-up has room to take more sour gas later.
+
+A first estimate of circulation follows four steps, as set out in the Colorado School of Mines notes:
+
+1. Fix the lean amine strength and the lean and rich loadings; the difference between the loadings is the acid gas pickup.
+2. Work out the acid gas to remove: what is in the feed, less what the treated gas may still hold.
+3. Divide the acid gas removed by the pickup to get the molar amine rate, then use the amine strength and solution density to get the volume circulated.
+4. Estimate the reboiler duty from the circulation rate and the heat of regeneration.
+
+The figures an engineer looks up for those steps are the representative values the GPSA Engineering Data Book gives for each amine:
+
+| Design figure (GPSA Data Book, Figure <span data-nofact>21-4</span>) | MEA | DEA | MDEA |
+|---|---|---|---|
+| Lean solution residual acid gas, mol/mol | <span data-nofact>About 0.12</span> | <span data-nofact>About 0.01</span> | <span data-nofact>0.005 to 0.01</span> |
+| Rich solution loading, mol/mol | <span data-nofact>0.45 to 0.52</span> | <span data-nofact>0.21 to 0.81</span> | <span data-nofact>0.20 to 0.81</span> |
+| Acid gas pickup, mol/mol | <span data-nofact>0.33 to 0.40</span> | <span data-nofact>0.20 to 0.80</span> | <span data-nofact>0.20 to 0.80</span> |
+| Reboiler duty, Btu per US gallon of lean solution | <span data-nofact>1,000 to 1,200</span> | <span data-nofact>840 to 1,000</span> | <span data-nofact>800 to 900</span> |
+| Reboiler duty, kJ per litre of lean solution | <span data-nofact>About 279 to 334</span> | <span data-nofact>About 234 to 279</span> | <span data-nofact>About 223 to 251</span> |
+| Reboiler temperature | <span data-nofact>225 to 260°F (107 to 127°C)</span> | <span data-nofact>230 to 260°F (110 to 127°C)</span> | <span data-nofact>230 to 270°F (110 to 132°C)</span> |
+
+The values are from the <span data-nofact>14th</span> edition of the Data Book, as reproduced in the Colorado School of Mines notes; the metric figures are converted here. The top of the GPSA loading range for DEA and MDEA sits well above GPA Canada's corrosion limit, so the design basis should state which limit governs.
+
+## How should the regenerator of an amine sweetening unit be sized?
+
+The regenerator is sized on reboiler duty, and reboiler duty splits roughly into three parts: breaking the amine-acid gas bond, heating the rich solution up to regenerator temperature, and making the stripping steam that leaves as reflux. Four long-standing rules of thumb set the starting point for each.
+
+A study by Addington and Ness of Bryan Research and Engineering tested those four rules in a process simulator:
+
+| Rule of thumb | Usual set point | What the study found |
+|---|---|---|
+| Lean amine warmer than the feed gas | <span data-nofact>5°C (10°F)</span> | The approach to the hydrocarbon dew point matters more. Of four gases fed at <span data-nofact>40°C</span>, only one formed a second liquid phase, and only once the amine was down to <span data-nofact>28°C</span>, which is <span data-nofact>17°C</span> below the rule's <span data-nofact>45°C</span>. |
+| Reboiler steam per volume of amine circulated | <span data-nofact>0.12 kg/L (1 lb/gal)</span> | Total reboiler duty was lowest at about <span data-nofact>0.09 to 0.1 kg/L</span> in all three cases, a saving of <span data-nofact>10 to 15%</span>. |
+| Rich amine leaving the lean/rich exchanger | <span data-nofact>99°C (210°F)</span> | Right for many loadings. At higher loadings a hotter outlet cut reboiler duty by up to <span data-nofact>5%</span>, at the price of more acid gas breaking out in the line. |
+| Regenerator pressure | <span data-nofact>About 2.1 to 2.2 bar</span>, with the reboiler no hotter than <span data-nofact>127°C</span> | Higher pressure cut reboiler duty in most cases. Thermal degradation of the amine is the limit. |
+
+Taken together, the study's modified MDEA unit used <span data-nofact>28%</span> less reboiler duty than the same unit run by the rules (<span data-nofact>1.67 MW against 2.33 MW</span>) and circulated about <span data-nofact>14%</span> less amine (<span data-nofact>28.1 against 32.7 Sm³/h</span>). The authors' conclusion is that each rule is a first guess, and that the gains from moving away from it have to be weighed against the risks.
+
+That is why process simulation with a rate-based amine model is now the normal way to settle these figures, and to check the case where the field's <span data-nofact>H2S</span> or <span data-nofact>CO2</span> rises over its life. The columns, drums and exchangers that come out of it are then sized and checked under [mechanical engineering](/services/mechanical-engineering/).
+
+## What velocities and materials keep corrosion down?
+
+Rich amine flashing in pipes and exchangers is where carbon steel suffers, so low velocities, stress-relieved carbon steel and stainless steel at the hottest rich amine points keep corrosion down. Each of these is cheap at design and expensive to add after the first leak.
+
+GPA Canada recommends a maximum amine pipe velocity of about <span data-nofact>2 m/s (6 ft/s)</span>, and about <span data-nofact>1 m/s</span> in exchanger tubes, plus post-weld heat treatment of carbon steel amine piping, all of which belong in the [piping engineering](/services/piping-engineering/) specification. Stainless steel is common for the hot rich amine line downstream of the lean/rich exchanger, the regenerator feed nozzle area and the reboiler tubes, where temperature and released acid gas combine.
+
+Heat stable amine salts deserve a line in the operating philosophy. They build up from acids stronger than <span data-nofact>H2S</span> or <span data-nofact>CO2</span>, do not regenerate, and make the solution more corrosive. GPA Canada puts a ceiling of about <span data-nofact>2 to 3 wt%</span> on them. Design in a way to remove them (reclaimer, ion exchange or bleed and feed) from day one.
+
+## What causes foaming, and what does the design do about it?
+
+Foaming is the most common operating complaint in amine units, and most of its causes arrive with the feed: condensed hydrocarbons, well treatment chemicals, corrosion inhibitors, fine solids and degradation products. The design cannot stop the field sending them, but it can separate them early, clean the solvent and show operators foam before the gas goes off spec.
+
+The design answers are plain:
+
+- A proper inlet separator and coalescing filter ahead of the contactor, sized for the liquids the field will actually send.
+- A rich amine flash drum that lets light hydrocarbons flash and heavier ones be skimmed.
+- Solvent filtration: a particulate filter on a slipstream or full flow, plus an activated carbon bed.
+- Differential pressure instruments across the contactor trays or packing, so operators see foam before the treated gas goes off spec.
+- An antifoam injection point, used as a fix and not as a habit.
+
+## What should an operator ask for in the design package?
+
+The package should show the unit meets spec at its hardest operating case: the highest gas rate, the most acid gas and the hottest ambient. A few pages of simulation results and line checks prove it, and they are worth asking for by name.
+
+Ask for the simulation cases at minimum, normal and maximum gas rates and acid gas contents, the lean amine temperature at the hottest ambient, the rich loading at each case, the steam ratio and reboiler duty, and the velocity check on the rich amine lines. Those few pages show whether the unit will meet spec on its worst day, which is the only day that counts.
+
+Brillante's [process engineering](/services/process-engineering/) team prepares these simulation cases. Gas that leaves the sweetening unit usually goes on to dehydration, covered in [TEG gas dehydration for large trains](/news/teg-gas-dehydration-design/).
+
+## Frequently asked questions
+
+### How does an amine sweetening unit work?
+
+Sour gas rises through a contactor against a falling water solution of amine, which absorbs the hydrogen sulphide and carbon dioxide. The loaded amine is flashed, heated and stripped with steam in a regenerator to release the acid gas, then cooled and pumped back to the contactor in a closed loop.
+
+### Which amine is best for hydrogen sulphide removal?
+
+Where the spec limits <span data-nofact>H2S</span> tightly but tolerates some <span data-nofact>CO2</span>, MDEA or an MDEA-based formulated solvent is usually the starting point, because it removes <span data-nofact>H2S</span> with lower circulation and reboiler duty. Where <span data-nofact>CO2</span> must also come down hard, MEA, DEA or activated MDEA is used.
+
+### How much warmer than the gas should lean amine be?
+
+A few degrees warmer, usually about <span data-nofact>5°C (10°F)</span>, so heavy hydrocarbons do not condense in the contactor and cause foaming.
+
+### What is a safe rich amine loading?
+
+GPA Canada gives a maximum total rich loading of roughly <span data-nofact>0.45 to 0.55 mol/mol</span>, depending on the amine and the <span data-nofact>CO2</span> content. Above that, corrosion rises.
+
+### What causes amine unit foaming?
+
+Most causes arrive with the feed: condensed hydrocarbons, well treatment chemicals, corrosion inhibitors, fine solids and degradation products. Inlet separation, a rich amine flash drum and solvent filtration are the design answers.
+
 ## TEG gas dehydration for large trains: design choices that matter
 URL: https://www.brillante-engineers.com/news/teg-gas-dehydration-design/
 Date: 2026-12-11
