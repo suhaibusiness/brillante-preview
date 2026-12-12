@@ -740,7 +740,7 @@ The package should prove the train holds its dew point in summer, at full rate, 
 
 Ask for the dew point depression calculation at design and turndown, the hydrate check for low dew point specifications, the lean TEG purity with and without stripping gas, the circulation rate in gallons per pound of water, the reboiler duty and fuel use, the tray count with the efficiency used, the contactor diameter check, the flash tank residence time and the BTEX estimate at the still vent.
 
-Brillante's [process engineering](/services/process-engineering/) team prepares these calculations as part of FEED and detailed design.
+These calculations are [process engineering](/services/process-engineering/) work, done during FEED and detailed design.
 
 ## Frequently asked questions
 
