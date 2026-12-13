@@ -323,6 +323,230 @@ URL: https://www.brillante-engineers.com/projects/
 - Wellheads and Flowlines: Engineering for wellheads and the flowlines that carry production to the processing facilities.
 - Oil Trunk Lines: Engineering for oil trunk lines connecting production areas.
 
+## FEED or detailed engineering: what an operator should get at each stage
+URL: https://www.brillante-engineers.com/news/feed-or-detailed-engineering/
+Date: 2026-12-13
+
+FEED or detailed engineering: the two stages answer different questions. FEED (front-end engineering design) fixes what the plant is: the process, the main equipment, the layout and a cost estimate good enough to approve the money. Detailed engineering fixes how to build it: every line, support, cable and foundation, issued for construction. An operator who knows what belongs in each stage can spot a thin FEED before it turns into change orders on site.
+
+**Key points**
+
+- FEED takes deliverables to issued for design; detailed engineering takes them to issued for construction.
+- A FEED estimate is normally AACE Class <span data-nofact>3</span>, and its range is wider on the high side than on the low side.
+- HAZID and the relief study belong in FEED. IPA’s data say the first HAZOP does too, on complete P&IDs.
+- IPA finds that more than half of large projects are approved with FEED unfinished, and pay for it in late changes and slip.
+- Common FEED gaps are unconfirmed vendor data, unwalked tie-ins and safety studies run at the wrong time.
+- Agree the deliverables list and status for each gate before any drawing starts.
+
+| Stage | FEED | Detailed engineering |
+|---|---|---|
+| Question it answers | What the plant is, and what it costs | How to build it |
+| Status of deliverables | Issued for design | Issued for construction |
+| P&IDs | Complete, reviewed in the first HAZOP | Updated with vendor data, changes controlled |
+| Piping | Plot plan, general arrangement, line list; the 3D model may be started | 3D model, isometrics for every line, stress analysis, supports |
+| Equipment | Datasheets good enough for a purchase enquiry | Final datasheets, vendor drawings reviewed |
+| Quantities | Semi-detailed: assembly level items, bulk materials largely from factors | Taken off the model, line by line |
+| Safety studies | HAZID, relief study, first HAZOP on complete P&IDs (IPA) | Full HAZOP and SIL work where the firm runs them after design freeze; all studies closed out against the final design |
+| Cost estimate (AACE) | Normally Class <span data-nofact>3</span> | Class <span data-nofact>2</span>, then Class <span data-nofact>1</span> |
+| Ends with | Final investment decision and EPC tender | Fabrication and construction |
+
+## Where does FEED sit in a project?
+
+FEED is the last stage before the owner commits the money. A concept study and a pre-FEED study compare options and select one; FEED defines that one option until the owner can take a final investment decision and tender the EPC contract. Detailed engineering follows the contract, and construction follows the drawings.
+
+<figure class="flow" id="feed-stages">
+<div class="flow__scroll" tabindex="0" role="region" aria-label="Project stages from concept to construction, and how the cost estimate range narrows">
+<svg viewBox="0 0 720 380" width="100%" role="img" aria-labelledby="feed-stages-t feed-stages-d" font-family="inherit" font-size="13" fill="#0b1b33">
+<title id="feed-stages-t">Project stages from concept to construction, with the cost estimate range</title>
+<desc id="feed-stages-d">Five stages in a row: concept, pre-FEED, FEED, detailed engineering and construction. The final investment decision is a gate between FEED and detailed engineering. FEED ends with deliverables issued for design; detailed engineering ends with them issued for construction. Below the stages, a band shows the range of the cost estimate. It is widest at concept, narrows at every stage, and is always wider on the high side than on the low side.</desc>
+<defs>
+<marker id="feed-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0054a2"/></marker>
+</defs>
+<path d="M68 200L214 250L360 270L506 280L652 285V310L506 315L360 320L214 330L68 350z" fill="#eaf2fa" stroke="#0054a2" stroke-width="2" stroke-linejoin="round"/>
+<path d="M68 300H652" stroke="#33415c" stroke-width="1.5" stroke-dasharray="7 5" fill="none"/>
+<path d="M433 84V344" stroke="#6f8f1c" stroke-width="2" stroke-dasharray="4 4" fill="none"/>
+<g fill="none" stroke="#0054a2" stroke-width="2.5">
+<path d="M126 70H154" marker-end="url(#feed-ar)"/>
+<path d="M272 70H300" marker-end="url(#feed-ar)"/>
+<path d="M564 70H592" marker-end="url(#feed-ar)"/>
+</g>
+<g fill="#eaf2fa" stroke="#0054a2" stroke-width="2">
+<rect x="10" y="40" width="116" height="60" rx="8"/>
+<rect x="156" y="40" width="116" height="60" rx="8"/>
+<rect x="302" y="40" width="116" height="60" rx="8"/>
+<rect x="448" y="40" width="116" height="60" rx="8"/>
+<rect x="594" y="40" width="116" height="60" rx="8"/>
+</g>
+<path d="M433 57L446 70L433 83L420 70z" fill="#6f8f1c"/>
+<g text-anchor="middle" font-weight="650">
+<text x="68" y="75">Concept</text>
+<text x="214" y="75">Pre-FEED</text>
+<text x="360" y="75">FEED</text>
+<text x="506" y="67">Detailed</text>
+<text x="506" y="83">engineering</text>
+<text x="652" y="75">Construction</text>
+<text x="433" y="24">Final investment decision</text>
+</g>
+<g text-anchor="middle" font-size="12" fill="#33415c">
+<text x="68" y="122">Is it worth</text>
+<text x="68" y="137">studying?</text>
+<text x="214" y="122">Which option</text>
+<text x="214" y="137">to develop?</text>
+<text x="360" y="122">What the plant is,</text>
+<text x="360" y="137">and what it costs</text>
+<text x="506" y="122">How to</text>
+<text x="506" y="137">build it</text>
+<text x="652" y="122">Built to the</text>
+<text x="652" y="137">drawings</text>
+</g>
+<g text-anchor="middle" font-size="12" font-weight="650" fill="#0054a2">
+<text x="360" y="160">Ends at issued</text>
+<text x="360" y="175">for design</text>
+<text x="506" y="160">Ends at issued</text>
+<text x="506" y="175">for construction</text>
+</g>
+<text x="700" y="222" text-anchor="end" font-weight="650">Cost estimate range</text>
+<text x="700" y="240" text-anchor="end" font-size="12">narrows at every stage</text>
+<g font-size="12">
+<text x="84" y="268">High side</text>
+<text x="84" y="324">Low side</text>
+<text x="8" y="304">Estimate</text>
+</g>
+</svg>
+</div>
+<figcaption>The stages of a plant project and the range of the cost estimate at each one. The band is drawn to the widest values AACE gives for each estimate class, matched to the stage where that class is common. The last class, the check estimate, belongs to late detailed engineering and is drawn at the end of the band. The table further down has the figures.</figcaption>
+</figure>
+
+IPA, the project benchmarking firm, describes FEED as the engineering done between the end of concept selection and the final investment decision. It also gives the cleanest test of scope: FEED takes deliverables to "issued for design" status, and detailed engineering takes them from issued for design to "issued for construction". If a FEED contractor promises issued for construction isometrics, the stages have been blurred, and somebody is paying for it.
+
+Names differ between companies. FEED is also called basic engineering, the define stage, or FEL <span data-nofact>3</span> (front-end loading, stage three). Pre-FEED is also called concept selection or FEL <span data-nofact>2</span>. Some firms mark FEED deliverables "approved for design". What matters is the status, not the label.
+
+## What should a FEED package contain?
+
+A FEED package should contain everything the owner needs to approve the money and tender the EPC contract: the process design developed to issued for design, equipment datasheets good enough for enquiries, the layout, the key safety studies, a Class <span data-nofact>3</span> estimate and an execution plan. Lists vary by operator, but the core is consistent.
+
+IPA lists the deliverables it expects at issued for design. Used as a checklist, they are:
+
+1. Piping and instrumentation diagrams (P&IDs).
+2. General arrangement drawings and plot plans.
+3. Electrical single-line diagrams.
+4. Equipment specifications, mainly for long-lead items.
+5. Control narratives, the instrument index and the automation scheme.
+6. Hazardous area classification.
+7. Piping line list and electrical line list.
+8. Emissions report.
+9. Tie-in list to existing facilities, for piping, electrical and instrumentation, on a brownfield site.
+
+Behind those sit the process documents: the design basis, process flow diagrams with heat and material balances for every operating case, the hydraulic and line sizing checks, and process datasheets for each vessel, exchanger and pump. The Chemical Engineer’s guide to FEED adds the trip and alarm schedule and the cause and effect matrix, which it calls key items for a successful HAZOP.
+
+Studies belong here too: a HAZID, the flare and relief load study, and a first HAZOP once the P&IDs are complete. Practice differs on how far the safety studies go. IPA says the first HAZOP must happen in FEED. FEEC puts the HAZID in FEED and says the full HAZOP and the safety integrity level work largely follow once the design is frozen in detailed engineering. Either way, a finding is cheap on paper and expensive once steel is ordered.
+
+Finally, the cost estimate and the execution plan, with the long-lead items named so they can be ordered early.
+
+A useful check is to ask for the master document register at the start of FEED. It shows every planned deliverable, its discipline and its target status. Gaps in the register are gaps in the package.
+
+## How accurate is a FEED cost estimate?
+
+A FEED estimate is normally an AACE Class <span data-nofact>3</span> estimate, used to authorise the budget. Its typical range is <span data-nofact>-10% to -20%</span> on the low side and <span data-nofact>+10% to +30%</span> on the high side. The range is lopsided: the high side is wider than the low side.
+
+The reference is AACE International Recommended Practice <span data-nofact>18R-97</span> for the process industries. It sorts estimates into five classes by how mature the project definition is:
+
+| Estimate class | Project definition | Typical use (AACE) | Low side | High side | Widest band on an estimate of <span data-nofact>100</span> million US dollars |
+|---|---|---|---|---|---|
+| Class <span data-nofact>5</span> | <span data-nofact>0% to 2%</span> | Concept screening | <span data-nofact>-20% to -50%</span> | <span data-nofact>+30% to +100%</span> | <span data-nofact>50 to 200</span> million |
+| Class <span data-nofact>4</span> | <span data-nofact>1% to 15%</span> | Study or feasibility | <span data-nofact>-15% to -30%</span> | <span data-nofact>+20% to +50%</span> | <span data-nofact>70 to 150</span> million |
+| Class <span data-nofact>3</span> | <span data-nofact>10% to 40%</span> | Budget authorisation or control | <span data-nofact>-10% to -20%</span> | <span data-nofact>+10% to +30%</span> | <span data-nofact>80 to 130</span> million |
+| Class <span data-nofact>2</span> | <span data-nofact>30% to 75%</span> | Control or bid/tender | <span data-nofact>-5% to -15%</span> | <span data-nofact>+5% to +20%</span> | <span data-nofact>85 to 120</span> million |
+| Class <span data-nofact>1</span> | <span data-nofact>65% to 100%</span> | Check estimate or bid/tender | <span data-nofact>-3% to -10%</span> | <span data-nofact>+3% to +15%</span> | <span data-nofact>90 to 115</span> million |
+
+The first five columns are from Table <span data-nofact>1</span> of the recommended practice, in its revision of <span data-nofact>7 August 2020</span>. The last column is worked here from the widest low and high values, as an illustration.
+
+Three points in the recommended practice matter more than the figures:
+
+- The ranges are set at an <span data-nofact>80%</span> confidence interval, after contingency has been added. About one project in five is expected to land outside them.
+- For weak project systems and complex or risky projects, AACE notes that the high side may be two to three times the value in the table. A Class <span data-nofact>3</span> estimate for a revamp of a plant nobody has surveyed in years deserves more contingency than one for a repeat of a known design.
+- The class is set by the maturity of the deliverables, not by a percentage. The percentages are a rough guide. A FEED with incomplete P&IDs does not produce a Class <span data-nofact>3</span> estimate, whatever the cover sheet says.
+
+Class <span data-nofact>2</span> and Class <span data-nofact>1</span> are the levels AACE links to bids and tenders. Reaching them takes engineering during the tender, the work covered by [EPC proposal support](/services/epc-proposal-support/).
+
+## How much of the project does FEED cover?
+
+FEED is a small share of the money and of the engineering. Assai, a document control firm, puts the FEED stage at about <span data-nofact>2%</span> of total project execution cost on average, with engineering generally <span data-nofact>12% to 20%</span> complete when it ends. Most of the engineering hours, and nearly all of the spending, come after the investment decision.
+
+That is the case for doing FEED properly: it is the cheapest stage in which to find a problem. FEEC, an engineering firm, notes that a Class <span data-nofact>3</span> estimate typically carries <span data-nofact>10% to 15%</span> contingency, and that a full FEED is usually justified when the capital cost is above about <span data-nofact>10</span> million US dollars, when the EPC contract will be tendered, or when a lender asks for a defined scope and estimate. For smaller jobs, such as package equipment or a retrofit, FEEC says a pre-FEED study may be enough to go straight to procurement.
+
+The sources used here give no single duration for FEED; it follows the size of the plant. FEEC reports fast-track FEED studies for early production facilities done in four to eight weeks. That is the short end, for small plants on a compressed schedule, not a guide for a full plant.
+
+## What does detailed engineering add?
+
+Detailed engineering turns every FEED document into something a fabricator or a construction crew can use without asking a question. It adds the full model, the drawings and calculations for every line, vessel, cable and foundation, and vendor data checked against the design, which is why quantities and cost firm up at this stage.
+
+For piping, that means the 3D model taken through its staged reviews (IPA refers to <span data-nofact>30-60-90</span> 3D models), clash checks, isometrics for every line, the stress analysis of critical lines and the support design. For mechanical, it means final datasheets, vendor document review and the code calculations for every vessel. For electrical and instrumentation, cable schedules, loop diagrams, final cause and effect charts and the control system configuration data. For civil, foundation and steel drawings checked against final vendor loads.
+
+The material take-off also firms up. In FEED, bulk quantities come largely from factors and typical layouts. In detailed engineering they come from the model, line by line, which is why the cost picture narrows.
+
+Changes still happen. The Chemical Engineer’s guide calls managing changes from FEED to detailed design critical, and says it requires re-HAZOP studies.
+
+## What does an incomplete FEED cost?
+
+An incomplete FEED costs more than the time it saves. IPA’s project data show that most large projects are approved before FEED is finished, and that those projects see more late changes, more design quality problems and longer slip in detailed engineering. The delay in execution is longer than the time saved at the front.
+
+| IPA finding | Figure |
+|---|---|
+| Large capital projects (over <span data-nofact>20</span> million US dollars) that do not complete FEED before authorisation | <span data-nofact>55%</span> |
+| Saving in total installed cost when front-end definition as a whole reaches IPA’s Best Practical level (FEED completeness is one of the three parts IPA scores) | About <span data-nofact>6%</span> |
+| Less execution slip at that same level | Roughly <span data-nofact>10%</span> |
+| Lower likelihood of a major late change when FEED is completed | <span data-nofact>10% to 15%</span> |
+| Lower likelihood of design quality issues in detailed engineering | <span data-nofact>10% to 15%</span> |
+| Less slip in detailed engineering | <span data-nofact>10% to 20%</span> |
+| Detail found on the average P&ID, against what IPA expects at issued for design | About <span data-nofact>60%</span> |
+
+The cause IPA’s clients named most often was schedule pressure: the drive to reach authorisation fast. IPA also found that starting detailed engineering before FEED is complete makes it much less likely that FEED will ever be completed.
+
+The P&ID row deserves a second look. IPA graded P&IDs from large projects and found that what counts as "issued for design" varies widely. Projects with the most detailed P&IDs had about <span data-nofact>12%</span> less cost growth and about <span data-nofact>20%</span> less execution slip than those with the least.
+
+## Where do FEED packages usually fall short?
+
+Three gaps are common: vendor data that was assumed rather than confirmed, brownfield tie-ins that nobody walked, and safety studies run on P&IDs that were not ready. Each one is cheap to close during FEED and expensive to discover during detailed engineering or on site.
+
+**Vendor data assumed, not confirmed.** A FEED that sizes foundations or nozzle loads on guessed vendor data will be redone once real data arrives. Long-lead items such as compressors and fired heaters should have at least budget quotes with dimensions and weights.
+
+**Brownfield tie-ins not walked.** Tie-in lists drawn from old drawings can be wrong. Where the existing plant has changed since its last as-built, a site survey or a laser scan turned into a [3D model](/services/3d-modelling/) during FEED costs far less than a mismatch found during the shutdown.
+
+**Safety studies at the wrong time.** A HAZOP run on preliminary P&IDs is too early: IPA found outcomes about as poor as with no HAZOP in FEED at all. Where the first HAZOP is left until detailed engineering, its actions land as changes. On IPA’s evidence the place for it is the end of FEED, on complete P&IDs.
+
+## Who should own FEED or detailed engineering?
+
+Either model works: the same firm for both stages, or FEED by one firm and an EPC tender on it. What matters is that every FEED deliverable has a clear status and the owner reviews it before the gate. IPA’s advice to owners is to keep enough engineering strength in house to check a contractor’s deliverables for completeness.
+
+What does not work is a FEED that says "to be confirmed in detailed engineering" on every sheet.
+
+The same split applies inside a process unit. In an [amine sweetening unit](/news/amine-sweetening-unit-design/), for example, FEED fixes the solvent, the circulation rate and the reboiler duty; detailed engineering fixes the nozzle orientations, the pipe supports and the cable routes.
+
+Brillante Engineers provides multidisciplinary engineering for <span data-src="S2">complete production and processing facilities as well as individual equipment such as pressure vessels, heat exchangers, fired heaters, and skid-mounted units</span>. For a FEED or detailed engineering scope, the first useful step is to share the deliverables list you expect at each gate, so both sides agree on status before any drawing starts. Brillante’s [process engineering](/services/process-engineering/) team usually starts there.
+
+## Frequently asked questions
+
+### What is the difference between FEED and detailed engineering?
+
+FEED fixes what the plant is: process, main equipment, layout and a cost estimate good enough to approve the money, with deliverables at issued for design status. Detailed engineering fixes how to build it, taking every deliverable to issued for construction.
+
+### What is the difference between pre-FEED and FEED?
+
+Pre-FEED compares options and selects one. FEED defines the selected option. In IPA’s example, pre-FEED settles that the plant needs a reactor and its capacity; FEED defines the pipes that connect to it, where it sits in the plant and the controls that keep it safe.
+
+### How accurate is a FEED cost estimate?
+
+Under AACE International Recommended Practice <span data-nofact>18R-97</span> a FEED estimate is normally Class <span data-nofact>3</span>, with a typical range of <span data-nofact>-10% to -20%</span> on the low side and <span data-nofact>+10% to +30%</span> on the high side, at an <span data-nofact>80%</span> confidence interval. For complex or risky projects the high side can be wider.
+
+### Should the HAZOP be done in FEED?
+
+IPA’s project data say yes. A first HAZOP on the FEED P&IDs, once they are complete, lets its actions change the design before detailed engineering. IPA has found that a HAZOP on incomplete or preliminary P&IDs gives outcomes about as poor as no HAZOP in FEED at all.
+
+### Can the same firm do FEED and detailed engineering?
+
+Yes. Some operators give both stages to one firm for continuity; others tender the EPC contract on the FEED. Either works if the FEED deliverables have a clear status and the owner reviews them before the gate.
+
 ## Designing an amine sweetening unit: the choices that decide performance
 URL: https://www.brillante-engineers.com/news/amine-sweetening-unit-design/
 Date: 2026-12-12
