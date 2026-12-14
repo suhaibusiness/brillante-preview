@@ -323,6 +323,243 @@ URL: https://www.brillante-engineers.com/projects/
 - Wellheads and Flowlines: Engineering for wellheads and the flowlines that carry production to the processing facilities.
 - Oil Trunk Lines: Engineering for oil trunk lines connecting production areas.
 
+## How EPC contractors use proposal engineering to win bids
+URL: https://www.brillante-engineers.com/news/epc-proposal-engineering-win-bids/
+Date: 2026-12-14
+
+An EPC bid is a fixed promise built on a few weeks of engineering. EPC proposal engineering is the work that turns the client’s invitation to bid (ITB) into quantities, vendor prices and a list of risks, so the price is low enough to win and safe enough to deliver. Whatever the tender team does not read, count or ask about is priced at nothing and paid for later.
+
+**Key points**
+
+- The ITB review produces two things: technical queries for the client and the assumptions the estimate rests on.
+- AACE links bids and tenders to Class <span data-nofact>2</span> and Class <span data-nofact>1</span> estimates, tighter than the Class <span data-nofact>3</span> FEED estimate the client approved.
+- Quantities come from the model, from factors or from stated allowances, and the bid should say which.
+- Vendor quotes pass a technical check before the final price comparison, and prices are normalised first.
+- The basis of estimate explains the price: scope, pricing basis, allowances, assumptions and exclusions.
+- Tender engineering is worth doing only where it changes the price or the risk.
+- A technical proposal convinces when every clause is answered and every deviation is declared and justified.
+
+## How does EPC proposal engineering run, from ITB to submission?
+
+EPC proposal engineering runs as one chain. The team reviews the ITB, checks and firms up the FEED where it matters, takes off the quantities, gets vendor quotes, evaluates and normalises them, builds the estimate and writes the technical proposal. A log of questions and answers stays open the whole time.
+
+<figure class="flow" id="epc-bid-steps">
+<div class="flow__scroll" tabindex="0" role="region" aria-label="The steps of EPC proposal engineering, from ITB review to the submitted proposal">
+<svg viewBox="0 0 720 360" width="100%" role="img" aria-labelledby="epc-bid-steps-t epc-bid-steps-d" font-family="inherit" font-size="13" fill="#0b1b33">
+<title id="epc-bid-steps-t">The steps of EPC proposal engineering, from ITB review to the submitted proposal</title>
+<desc id="epc-bid-steps-d">Eight steps in two rows. Top row, left to right: ITB review, which produces queries to the client and stated assumptions; tender engineering, with sizing checks and firmer layouts; material take-off, where quantities are counted, factored or carried as an allowance; and vendor enquiries, with budget quotes for long-lead items. Bottom row, left to right: quote evaluation, which rates each quote acceptable, to clarify or not acceptable; normalised prices, with missing scope added back; the cost estimate with its basis of estimate; and the proposal, in technical and commercial parts. A bar under both rows shows the query and answer log, open from the first day and closed at submission.</desc>
+<defs>
+<marker id="epc-bid-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0054a2"/></marker>
+</defs>
+<text x="10" y="24" font-weight="650">From ITB to submission</text>
+<g fill="none" stroke="#0054a2" stroke-width="2.5">
+<path d="M160 86H188" marker-end="url(#epc-bid-ar)"/>
+<path d="M340 86H368" marker-end="url(#epc-bid-ar)"/>
+<path d="M520 86H548" marker-end="url(#epc-bid-ar)"/>
+<path d="M625 128V159H85V188" marker-end="url(#epc-bid-ar)" stroke-linejoin="round"/>
+<path d="M160 232H188" marker-end="url(#epc-bid-ar)"/>
+<path d="M340 232H368" marker-end="url(#epc-bid-ar)"/>
+<path d="M520 232H548" marker-end="url(#epc-bid-ar)"/>
+</g>
+<g fill="#eaf2fa" stroke="#0054a2" stroke-width="2">
+<rect x="10" y="44" width="150" height="84" rx="8"/>
+<rect x="190" y="44" width="150" height="84" rx="8"/>
+<rect x="370" y="44" width="150" height="84" rx="8"/>
+<rect x="550" y="44" width="150" height="84" rx="8"/>
+<rect x="10" y="190" width="150" height="84" rx="8"/>
+<rect x="190" y="190" width="150" height="84" rx="8"/>
+<rect x="370" y="190" width="150" height="84" rx="8"/>
+<rect x="550" y="190" width="150" height="84" rx="8"/>
+</g>
+<rect x="10" y="304" width="690" height="40" rx="8" fill="#ffffff" stroke="#6f8f1c" stroke-width="2" stroke-dasharray="6 4"/>
+<g text-anchor="middle" font-weight="650">
+<text x="85" y="72">ITB review</text>
+<text x="265" y="72">Tender engineering</text>
+<text x="445" y="72">Material take-off</text>
+<text x="625" y="72">Vendor enquiries</text>
+<text x="85" y="218">Quote evaluation</text>
+<text x="265" y="218">Normalised prices</text>
+<text x="445" y="218">Cost estimate</text>
+<text x="625" y="218">Proposal</text>
+<text x="355" y="329">Query and answer log: open from the first day, closed at submission</text>
+</g>
+<g text-anchor="middle" font-size="12" fill="#33415c">
+<text x="85" y="94">Queries to the client,</text>
+<text x="85" y="110">stated assumptions</text>
+<text x="265" y="94">Sizing checks,</text>
+<text x="265" y="110">firmer layouts</text>
+<text x="445" y="94">Counted, factored</text>
+<text x="445" y="110">or allowance</text>
+<text x="625" y="94">Budget quotes for</text>
+<text x="625" y="110">long-lead items</text>
+<text x="85" y="240">Acceptable, clarify</text>
+<text x="85" y="256">or not acceptable</text>
+<text x="265" y="240">Missing scope</text>
+<text x="265" y="256">added back</text>
+<text x="445" y="240">With a basis</text>
+<text x="445" y="256">of estimate</text>
+<text x="625" y="240">Technical and</text>
+<text x="625" y="256">commercial parts</text>
+</g>
+</svg>
+</div>
+<figcaption>The steps of proposal engineering in an EPC tender. In practice the steps overlap: vendor enquiries go out while layouts are still being firmed up, and client answers keep changing the assumptions until the day of submission.</figcaption>
+</figure>
+
+The order matters less than the links between the steps. A query answered late changes an assumption, the assumption changes a quantity, and the quantity changes a vendor enquiry. Teams that keep one log for queries, assumptions and exclusions can trace any number in the price back to the document it came from.
+
+## What does the ITB review produce?
+
+The ITB review produces two lists before any pricing starts: the questions for the client and the assumptions the estimate will rest on. The tender team reads the whole package, logs what conflicts or is missing, and sends the questions before the clarification deadline, so that gaps do not become silent risk in the price.
+
+Engineers from each discipline read the scope of work, the FEED package, the specifications and the commercial terms, and sort every point into clear, conflicting or missing. Conflicts and gaps become numbered technical queries; anything the client will not answer in time becomes a stated assumption.
+
+Common findings at this stage:
+
+- Specifications that contradict the data sheets, or two specifications that contradict each other.
+- FEED P&IDs that do not match the heat and material balance.
+- Tie-ins on a brownfield site with no survey data.
+- Scope split gaps: who supplies the control system, who does commissioning spares, who designs foundations for client-supplied equipment.
+- Local codes or client standards the FEED did not apply.
+
+Every one of these is either a query, an exclusion or a priced allowance. Leaving it silent is how a contractor ends up paying for it.
+
+## How accurate does a bid estimate need to be?
+
+A bid estimate needs to be tighter than the estimate the client approved. AACE International Recommended Practice <span data-nofact>18R-97</span> links bids and tenders to Class <span data-nofact>2</span> and Class <span data-nofact>1</span> estimates. A Class <span data-nofact>2</span> estimate has a typical range of <span data-nofact>-5% to -15%</span> on the low side and <span data-nofact>+5% to +20%</span> on the high side.
+
+The three classes a tender team works between, from Table <span data-nofact>1</span> of the recommended practice in its revision of <span data-nofact>7 August 2020</span>:
+
+| | Class <span data-nofact>3</span> | Class <span data-nofact>2</span> | Class <span data-nofact>1</span> |
+|---|---|---|---|
+| Project definition | <span data-nofact>10% to 40%</span> | <span data-nofact>30% to 75%</span> | <span data-nofact>65% to 100%</span> |
+| Typical use (AACE) | Budget authorisation or control | Control or bid/tender | Check estimate or bid/tender |
+| Typical method (AACE) | Semi-detailed unit costs with assembly level line items | Detailed unit cost with forced detailed take-off | Detailed unit cost with detailed take-off |
+| Low side | <span data-nofact>-10% to -20%</span> | <span data-nofact>-5% to -15%</span> | <span data-nofact>-3% to -10%</span> |
+| High side | <span data-nofact>+10% to +30%</span> | <span data-nofact>+5% to +20%</span> | <span data-nofact>+3% to +15%</span> |
+| Widest band on an estimate of <span data-nofact>100</span> million US dollars | <span data-nofact>80 to 130</span> million | <span data-nofact>85 to 120</span> million | <span data-nofact>90 to 115</span> million |
+| Width of that band | <span data-nofact>50</span> million | <span data-nofact>35</span> million | <span data-nofact>25</span> million |
+
+The first five rows are AACE’s. The last two are worked here from the widest low and high values, as an illustration. The ranges are set at an <span data-nofact>80%</span> confidence interval, after contingency has been added.
+
+The gap between the columns is the contractor’s problem. The client’s FEED often supports a Class <span data-nofact>3</span> estimate, built from semi-detailed unit costs. To price at Class <span data-nofact>2</span> the contractor needs a take-off, and AACE’s word for it is "forced": quantities are counted in detail even where the design is not finished.
+
+AACE <span data-nofact>36R-08</span>, the recommended practice on estimate plans, explains why the stakes change. A Class <span data-nofact>3</span> estimate may be prepared open book, working closely with the owner, and the contractor is generally not at risk for the resulting cost. Class <span data-nofact>2</span> estimates are usually developed as tender estimates on well advanced design. Under a lump sum the owner loses insight into how the estimate was built, which, AACE says, adds significant uncertainty about the contractor’s ability to perform, particularly on low bids.
+
+## Where does the material take-off come from?
+
+In a tender, the material take-off comes from the FEED model or layouts where they are good enough, from factors on similar past projects where they are not, and from stated allowances for what cannot yet be counted. The bulk materials are pipe, fittings, valves, steel, cable and concrete.
+
+The three methods:
+
+- **Model or layout based.** Where the FEED includes a 3D model or reliable layouts, pipe lengths and fittings are taken off line by line.
+- **Factored.** Where layouts are immature, quantities come from ratios on similar past projects, for example tonnes of steel per tonne of equipment.
+- **Allowances.** Items too uncertain to count carry a stated allowance and a reason.
+
+The bid is stronger when the tender team knows which items came from which method, and when growth allowances on factored quantities are explicit rather than hidden in unit rates.
+
+Valve Magazine describes the next step for valves, which applies to most tagged and bulk items: the MTO, specifications and data sheets go to potential suppliers for technical and commercial quotations, followed by rounds of clarification. It also names a difficulty that is sharper still in a tender: early in engineering, the quantities of smaller valves are not yet clear, so a "false material take-off" covering every likely size, pressure class and material is sometimes sent out to get prices.
+
+## How are vendor quotes evaluated?
+
+Vendor quotes are evaluated on two tracks, technical and commercial. Engineers check each quote against the requisition, and only technically acceptable quotes stay in the final price comparison. Prices are normalised first, so a cheap offer that leaves out testing, spares or supervision never wins by accident.
+
+Discipline engineers do the technical bid evaluation (TBE): each quote is checked against the requisition for code, material, performance, deviations, documentation, inspection and spares, and rated acceptable, acceptable after clarification, or not acceptable.
+
+A published EPC procedure, Red-Bag’s <span data-nofact>CM-PE-510</span>, shows who does what:
+
+| Role | Part in the technical evaluation (Red-Bag procedure) |
+|---|---|
+| Evaluator (discipline engineer) | Reviews the technical part of each quotation, writes the requests for clarification, lists unacceptable deviations and exceptions, updates the comparison sheets and decides technical acceptability |
+| Lead specialist engineer | Responsible for the technical evaluation of quotations in the discipline |
+| Project buyer | Issues the clarification requests, asks for revised bids where deviations are unacceptable, and chairs the clarification meetings with vendors |
+| Project manager | Overall responsibility for the commercial and technical evaluation and for the selection of vendors |
+
+The same procedure tells the evaluator what to give special attention to: whether the quote is based on the correct issue of the requisition, whether all reference documents are followed, the technical details, the vendor’s quality manual, and the deviations and exclusions.
+
+The order of the two tracks differs between companies. In the Red-Bag procedure, purchasing preselects quotations on a commercial basis and the engineer evaluates those. Other buyers run the technical check first and open prices only for acceptable bids. Either way, a quote that fails the technical check does not win on price.
+
+Before prices are compared, they are normalised. If one vendor excluded commissioning spares or site supervision, the cost of those items is added back.
+
+The size of the job explains why tender teams ration it:
+
+| Vendor quote evaluation in figures | Figure | Source |
+|---|---|---|
+| Line items in the evaluation of one equipment or instrument package | <span data-nofact>200 to 2,000</span> | Pathnovo |
+| Time to close the compliance matrix for one package, by hand | <span data-nofact>2 to 6</span> weeks | Pathnovo |
+| Manual evaluation of a major package such as a compressor | <span data-nofact>4 to 8</span> weeks | Pathnovo |
+| Instrument requisitions on an average size job | Sixty to seventy | Red-Bag <span data-nofact>CM-PE-510</span> |
+
+Pathnovo sells software for this work, so its figures are a vendor’s view, and they describe the execution phase of a project. A tender seldom allows that much time. The Red-Bag guideline for instruments shows the practical answer: extract the most important requirements from the requisition, list them, and compare the bidders on those.
+
+## What goes in the basis of estimate?
+
+The basis of estimate is the document that explains the price. AACE’s Total Cost Management Framework, as Recommended Practice <span data-nofact>34R-05</span> notes, makes it a required part of a cost estimate. Written properly, it lets any person with capital project experience understand and assess the estimate without the other supporting documents.
+
+AACE’s summary of a well-written basis of estimate, as a checklist:
+
+1. The purpose of the estimate.
+2. The project scope.
+3. The pricing basis.
+4. Allowances.
+5. Assumptions.
+6. Exclusions.
+7. Cost risks and opportunities.
+8. Any deviations from standard practices.
+
+The recommended practice (revision of <span data-nofact>5 October 2021</span>) adds that the basis of estimate is a record of the agreements made between the estimator and the other parties, and that it becomes the basis for change management. For a bid that matters twice. Before submission, it is where the answers to client queries and the stated assumptions are written down. After the contract is signed, it is the evidence of what the price did and did not include.
+
+## What engineering is worth doing during the tender?
+
+Only the engineering that changes the price or the risk is worth doing in a tender, because every bid hour is spent at the contractor’s own cost and may never be recovered. In practice that means checking the FEED where an error would change major equipment, and quantifying what drives cost. The usual sequence:
+
+1. Check the process design at key points, such as equipment sizes and relief loads, where a FEED error would change major equipment.
+2. Firm up layouts enough to quantify piping and steel with confidence.
+3. Get budget quotes with weights and dimensions for long-lead items, so foundations and lifting are realistic.
+4. Build the deliverables list and estimate engineering hours by discipline.
+5. Write the technical part of the proposal: execution plan, compliance statements, deviations and exclusions.
+
+## What makes a technical proposal convincing?
+
+A technical proposal convinces when compliance is easy to verify. It answers every clause, keeps deviations short and justified, and shows the codes, software and review steps each discipline will use. The client’s evaluators read it the way the contractor’s own engineers read a vendor quote: looking for what differs from the requirement.
+
+OdysseyGPT’s guide to technical bid evaluation, written for manufacturers bidding to EPC buyers, describes how evaluators work, and the same habits apply one level up, to the contractor’s offer:
+
+1. Evaluators mostly start with the deviation list, because that is where differences show. Declare every deviation, with its clause and a justification.
+2. They then spot-check the rows marked compliant. A compliance matrix that cites the clause and the evidence saves them time and questions.
+3. A missing mandatory document can make a whole bid non-responsive. Send everything the tender lists, in the order it asks.
+4. What counts in the end is the written record. Agreed points from a clarification meeting go into a revised offer or deviation list, not only into an email.
+
+Clarification questions are part of the proposal too. Raising them early, in writing and through the client’s stated channel, turns gaps in the ITB into shared assumptions instead of priced risk. Keeping a log of every question and answer also gives the estimate a clear audit trail.
+
+## How can an outside office help a tender team?
+
+An outside engineering office adds hands for the short peak of a tender, when deadlines do not move and the contractor’s own engineers are already committed. It typically takes on the countable, checkable work: material take-offs, data sheets and technical bid evaluations, leaving the bid manager and estimators to price and decide.
+
+Brillante Engineers offers [EPC proposal support](/services/epc-proposal-support/) alongside process, piping, mechanical, pipeline, electrical, instrumentation, civil and 3D modelling disciplines. Its proposal support scope includes <span data-src="S1">review of the ITB and verification of the FEED, queries for the client, requests for quotations, vendor clarifications, technical and commercial evaluation of bids and quotes, material take-off and bill of quantities, and cost estimates</span>. Piping quantities in particular depend on layout maturity; see [piping engineering](/services/piping-engineering/). Where the FEED itself is thin, [FEED or detailed engineering](/news/feed-or-detailed-engineering/) explains what each stage should deliver.
+
+## Frequently asked questions
+
+### What is proposal engineering in an EPC bid?
+
+It is the engineering a contractor does during a tender to turn the client’s invitation to bid into quantities, vendor prices and a list of risks, so the lump-sum price is low enough to win and safe enough to deliver.
+
+### How accurate is an EPC bid estimate?
+
+AACE International Recommended Practice <span data-nofact>18R-97</span> links bids and tenders to Class <span data-nofact>2</span> and Class <span data-nofact>1</span> estimates. Class <span data-nofact>2</span> has <span data-nofact>30% to 75%</span> project definition and a typical range of <span data-nofact>-5% to -15%</span> on the low side and <span data-nofact>+5% to +20%</span> on the high side, at an <span data-nofact>80%</span> confidence interval.
+
+### What is a technical bid evaluation?
+
+A technical bid evaluation (TBE) checks each vendor quote against the requisition for code, material, performance, deviations, documentation, inspection and spares. Only technically acceptable bids go on to the final commercial comparison.
+
+### What is a basis of estimate in a bid?
+
+It is the document that explains the price: scope, pricing basis, allowances, assumptions, exclusions, and cost risks and opportunities. AACE International Recommended Practice <span data-nofact>34R-05</span> says a reader with capital project experience should be able to assess the estimate from it alone.
+
+### Why send clarification questions during a tender?
+
+Raising questions early, in writing, turns gaps in the ITB into shared assumptions instead of priced risk, and the question log gives the estimate a clear audit trail.
+
 ## FEED or detailed engineering: what an operator should get at each stage
 URL: https://www.brillante-engineers.com/news/feed-or-detailed-engineering/
 Date: 2026-12-13
@@ -467,7 +704,7 @@ Three points in the recommended practice matter more than the figures:
 - For weak project systems and complex or risky projects, AACE notes that the high side may be two to three times the value in the table. A Class <span data-nofact>3</span> estimate for a revamp of a plant nobody has surveyed in years deserves more contingency than one for a repeat of a known design.
 - The class is set by the maturity of the deliverables, not by a percentage. The percentages are a rough guide. A FEED with incomplete P&IDs does not produce a Class <span data-nofact>3</span> estimate, whatever the cover sheet says.
 
-Class <span data-nofact>2</span> and Class <span data-nofact>1</span> are the levels AACE links to bids and tenders. Reaching them takes engineering during the tender, the work covered by [EPC proposal support](/services/epc-proposal-support/).
+Class <span data-nofact>2</span> and Class <span data-nofact>1</span> are the levels AACE links to bids and tenders. Reaching them takes engineering during the tender, the work explained in [EPC proposal engineering](/news/epc-proposal-engineering-win-bids/).
 
 ## How much of the project does FEED cover?
 

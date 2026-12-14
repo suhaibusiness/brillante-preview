@@ -33,6 +33,7 @@ Contact: info@brillante-engineers.com, Lahore Office +92 42 35313338, Karachi Of
 ## News
 
 - [News and engineering notes](https://www.brillante-engineers.com/news/): Technical notes from the design office.
+- [How EPC contractors use proposal engineering to win bids](https://www.brillante-engineers.com/news/epc-proposal-engineering-win-bids/): From ITB review to basis of estimate: the engineering an EPC contractor does in a tender, the AACE class a bid needs, and how vendor quotes are checked.
 - [FEED or detailed engineering: what an operator should get at each stage](https://www.brillante-engineers.com/news/feed-or-detailed-engineering/): What a FEED package contains, what detailed engineering adds, the AACE estimate class at each stage, and what an incomplete FEED costs a plant project.
 - [Designing an amine sweetening unit: the choices that decide performance](https://www.brillante-engineers.com/news/amine-sweetening-unit-design/): How an amine sweetening unit works and the design choices that make it meet spec: solvent, lean amine temperature, loading, regeneration and foaming.
 - [TEG gas dehydration for large trains: design choices that matter](https://www.brillante-engineers.com/news/teg-gas-dehydration-design/): How to design TEG gas dehydration: lean glycol purity, circulation rate, contactor trays and sizing, reboiler limits and BTEX control, with a worked example.
