@@ -323,6 +323,228 @@ URL: https://www.brillante-engineers.com/projects/
 - Wellheads and Flowlines: Engineering for wellheads and the flowlines that carry production to the processing facilities.
 - Oil Trunk Lines: Engineering for oil trunk lines connecting production areas.
 
+## Pipe stress analysis with CAESAR II: which lines need it and why
+URL: https://www.brillante-engineers.com/news/pipe-stress-analysis-caesar-ii-which-lines/
+Date: 2026-12-15
+
+Not every pipe needs pipe stress analysis in a computer model, but every pipe needs a decision about whether it does. ASME <span data-nofact>B31.3</span> lets a designer skip formal flexibility analysis only in narrow cases. Everything else is analysed, by hand for the simplest lines and in a tool such as CAESAR II for the rest, which in practice means most hot, large or equipment-connected lines. The real skill is drawing up the critical line list early, getting it right and recording why each line is on it or off it.
+
+**Key points**
+
+- ASME <span data-nofact>B31.3</span> exempts only a few lines from formal pipe stress analysis.
+- Each project screens lines into a critical line list; issue it before routing starts.
+- Published screening lists disagree on size and temperature limits, so the project’s own list decides.
+- A carbon steel run of <span data-nofact>30 m</span> heated to about <span data-nofact>204°C</span> grows by about <span data-nofact>68 mm</span>, and that growth has to go somewhere.
+- CAESAR II checks sustained, expansion, occasional and operating load cases.
+- Equipment nozzle loads drive much of the redesign, because their allowables are low.
+- A stress package should end with a list of open items that could change the results.
+
+## How does a line get from the line list to a CAESAR II model?
+
+Every line on the line list passes two questions. Does a code exemption apply, and does the line meet the project’s critical line criteria? A line with no exemption that meets the criteria gets a CAESAR II model, and the model is re-run until code stresses, nozzle loads and support loads are all within limits.
+
+<figure class="flow" id="pipe-stress-path">
+<div class="flow__scroll" tabindex="0" role="region" aria-label="How a line is screened for pipe stress analysis, from the line list to the issued stress package">
+<svg viewBox="0 0 760 390" width="100%" role="img" aria-labelledby="pipe-stress-path-t pipe-stress-path-d" font-family="inherit" font-size="13" fill="#0b1b33">
+<title id="pipe-stress-path-t">How a line is screened for pipe stress analysis, from the line list to the issued stress package</title>
+<desc id="pipe-stress-path-d">Top row, left to right: the line list and P&amp;IDs give size, temperature and connected equipment; the first question asks whether a code exemption applies; the second asks whether the line meets the critical line criteria; if it does, the line goes into a CAESAR II model with four load cases. If an exemption applies, or the line is not critical, the path drops to a box that says no computer model, record the basis and the check used. From the model, a check asks whether code stress, nozzle loads and support loads are within limits. If not, a bend, guide or spring is added, space is reserved and the model is run again. If they are, the stress package is issued. A bar along the bottom says every decision goes into the critical line list with its reason.</desc>
+<defs>
+<marker id="pipe-stress-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0054a2"/></marker>
+</defs>
+<text x="10" y="24" font-weight="650">From the line list to an issued stress package</text>
+<g fill="none" stroke="#0054a2" stroke-width="2.5" stroke-linejoin="round">
+<path d="M170 85H198" marker-end="url(#pipe-stress-ar)"/>
+<path d="M360 85H388" marker-end="url(#pipe-stress-ar)"/>
+<path d="M550 85H578" marker-end="url(#pipe-stress-ar)"/>
+<path d="M260 120V168" marker-end="url(#pipe-stress-ar)"/>
+<path d="M430 120V145H310V168" marker-end="url(#pipe-stress-ar)"/>
+<path d="M660 120V168" marker-end="url(#pipe-stress-ar)"/>
+<path d="M580 205H552" marker-end="url(#pipe-stress-ar)"/>
+<path d="M510 170V140H620V122" marker-end="url(#pipe-stress-ar)"/>
+<path d="M660 240V278" marker-end="url(#pipe-stress-ar)"/>
+</g>
+<g fill="#eaf2fa" stroke="#0054a2" stroke-width="2">
+<rect x="10" y="50" width="160" height="70" rx="8"/>
+<rect x="200" y="50" width="160" height="70" rx="8"/>
+<rect x="390" y="50" width="160" height="70" rx="8"/>
+<rect x="580" y="50" width="160" height="70" rx="8"/>
+<rect x="390" y="170" width="160" height="70" rx="8"/>
+<rect x="580" y="170" width="160" height="70" rx="8"/>
+<rect x="580" y="280" width="160" height="56" rx="8"/>
+</g>
+<rect x="200" y="170" width="160" height="70" rx="8" fill="#ffffff" stroke="#0054a2" stroke-width="2"/>
+<rect x="10" y="350" width="730" height="32" rx="8" fill="#ffffff" stroke="#6f8f1c" stroke-width="2" stroke-dasharray="6 4"/>
+<g text-anchor="middle" font-weight="650">
+<text x="90" y="78">Line list and P&amp;IDs</text>
+<text x="280" y="78">Code exemption?</text>
+<text x="470" y="78">Critical line?</text>
+<text x="660" y="78">CAESAR II model</text>
+<text x="280" y="198">No computer model</text>
+<text x="470" y="198">Add a bend, guide</text>
+<text x="660" y="198">Within limits?</text>
+<text x="660" y="313">Issue the package</text>
+<text x="375" y="371">Every decision goes into the critical line list, with its reason</text>
+</g>
+<g text-anchor="middle" font-size="12" fill="#33415c">
+<text x="90" y="98">Size, temperature,</text>
+<text x="90" y="112">connected equipment</text>
+<text x="280" y="98">Duplicate, comparison</text>
+<text x="280" y="112">or simple check</text>
+<text x="470" y="98">Project screening</text>
+<text x="470" y="112">criteria</text>
+<text x="660" y="98">Four load cases</text>
+<text x="660" y="112">and nozzle checks</text>
+<text x="280" y="218">Record the basis</text>
+<text x="280" y="232">and the check used</text>
+<text x="470" y="216">or spring, reserve</text>
+<text x="470" y="230">the space, re-run</text>
+<text x="660" y="218">Code stress, nozzle</text>
+<text x="660" y="232">and support loads</text>
+</g>
+<g font-size="12" font-weight="650" fill="#6f8f1c" text-anchor="middle">
+<text x="374" y="75">No</text>
+<text x="564" y="75">Yes</text>
+<text x="244" y="152">Yes</text>
+<text x="447" y="139">No</text>
+<text x="566" y="196">No</text>
+<text x="678" y="264">Yes</text>
+</g>
+</svg>
+</div>
+<figcaption>The screening path for one line. The loop from the fix back to the model is where time is lost: each added bend, guide or spring needs space, so the earlier the critical line list is agreed, the cheaper the loop.</figcaption>
+</figure>
+
+The path is simple; the discipline is in recording it. A line left out of the model still needs a written reason, so that when the temperature, the equipment or the route changes, someone knows the decision has to be made again.
+
+## When does pipe stress analysis become mandatory?
+
+Under ASME <span data-nofact>B31.3</span>, pipe stress analysis is needed for every line except a few: a copy of a system with a good service record, a system judged by comparison with analysed ones, or a uniform line with no more than two anchors and no restraints between them that passes an empirical check. Hot, large and equipment-connected lines rarely qualify.
+
+Paragraph <span data-nofact>319.4.1</span> of ASME <span data-nofact>B31.3</span> says formal flexibility analysis is not required when a piping system meets one of three conditions:
+
+- It duplicates, or replaces without significant change, a system with a successful service record.
+- It can be shown to be adequate by comparing it with systems already analysed.
+- It is of uniform size, has no more than two points of fixation and no intermediate restraints, and falls within an empirical equation.
+
+That empirical check compares the pipe’s outside diameter and resultant thermal displacement with the developed length and the straight-line distance between anchors.
+
+A worked example from Formación Industrial shows how quickly the shortcut runs out. An L-shaped NPS <span data-nofact>6</span> line with legs of <span data-nofact>20 m</span> and <span data-nofact>8 m</span>, heated from <span data-nofact>20°C</span> to <span data-nofact>220°C</span>, scores <span data-nofact>208.5</span> and fails against the older fixed constant of <span data-nofact>208.3</span>. The same source notes that recent editions write the limit as <span data-nofact>K1</span> = <span data-nofact>208,000</span>·SA/Ea, about <span data-nofact>212</span> for <span data-nofact>A106</span> Grade B at <span data-nofact>200°C</span>, so under a current edition the line would likely just pass, although that value is quoted for <span data-nofact>200°C</span> and the line runs to <span data-nofact>220°C</span>. Lengthen the short leg to <span data-nofact>12 m</span> and the score falls to <span data-nofact>125</span>, so the line passes. Even a simple L sits right at the edge at a modest temperature.
+
+On a brownfield modification the first exemption needs care. A good service record only counts if the system is still the one that earned it: a reroute, a new valve, a replacement pump or a changed service can change the load path, so the old calculation is checked against the new conditions before it is relied on.
+
+## Which lines go on the critical line list?
+
+The critical line list names every line that gets a formal stress model. It is built from the line list and P&IDs using thresholds on size, temperature, pressure and connected equipment, and it must be issued before routing starts so that loops and supports get the space they need.
+
+Because the code exemptions are narrow, every project writes its own screening criteria. Three published sample lists show how much the thresholds differ:
+
+| Trigger | Xceed Engineering (sample list) | Formación Industrial (example) | CCPGE (typical criteria) |
+|---|---|---|---|
+| Size with temperature | <span data-nofact>6 in</span> and larger at <span data-nofact>250°F</span> (about <span data-nofact>121°C</span>) and above; all lines at <span data-nofact>600°F</span> (about <span data-nofact>316°C</span>) and above | NPS <span data-nofact>3</span> and larger at <span data-nofact>150°C</span> or more, or minus <span data-nofact>30°C</span> or less; NPS <span data-nofact>8</span> and larger at <span data-nofact>100°C</span> or more (design temperature) | Operating temperature of <span data-nofact>150°C</span> or higher |
+| Size alone | <span data-nofact>16 in</span> and larger | Not listed | <span data-nofact>4 in</span> and above |
+| Rotating equipment | <span data-nofact>3 in</span> and larger | Every line, any size | <span data-nofact>2 in</span> and above |
+| Other equipment | <span data-nofact>4 in</span> and larger to air coolers, steam generators or fired heater tube sections; reciprocating equipment | Air coolers, furnaces and reboilers | Tanks or equipment with settlement or other imposed movement |
+| Special service | Alloy lines, over <span data-nofact>2,000 psi</span>, relief systems, lined, jacketed and underground lines | Jacketed lines, expansion joints, two-phase flow, vibration, relief discharge, Category M, severe cyclic service | Vibration, cryogenic and hazardous chemical service, owner or regulator named lines |
+
+The temperatures in brackets are converted here from the Fahrenheit values in the source. The lists agree on what matters, rotating equipment, heaters and coolers, relief and special service, but not on where the lines fall. A NPS <span data-nofact>4</span> line at <span data-nofact>160°C</span> is on two of the lists and off Xceed’s. That is why the project’s own list, agreed with the client, decides.
+
+A useful entry on the list records more than the line number: the service, size and material, the operating modes, the reason for selection, the connected equipment, the analysis boundary and the inputs still missing. JSC Engineers adds two points worth keeping. Screening should cover the whole operating history, including start-up, shutdown, steam-out, regeneration and upsets. And a cold line or one at ambient temperature can still need analysis when it shrinks onto nozzles, sits on settling equipment, carries heavy valves or vibrates.
+
+Two more triggers sit outside any size and temperature chart. The owner’s specification or the contract may call for a computer model where the code would accept a simpler check, and the screening record should say so. Dynamic events, such as relief discharge, fast valve closure, pump trips, slug flow and reciprocating machines, need their own screening, because a static thermal model does not capture them; JSC Engineers warns that small branches near vibrating equipment can fail by fatigue even with little thermal movement.
+
+Two scoping traps are worth knowing. One stress system may cover several line numbers, so counting lines misjudges the effort. And a hot common header feeding one running pump and one idle spare behaves differently from a model where every branch is at the same temperature, so the operating modes belong in the stress basis.
+
+The list is a process and piping deliverable, and on most projects it is first drafted when the line list matures, which ties it to the split between [FEED and detailed engineering](/news/feed-or-detailed-engineering/). It should be issued before routing starts, because a stress engineer who first sees a line after the model is frozen can only add loops and supports into whatever space is left.
+
+## How far does a hot carbon steel line grow?
+
+A carbon steel line grows about <span data-nofact>0.83 mm</span> per metre when heated from <span data-nofact>21°C</span> to about <span data-nofact>93°C</span>, and about <span data-nofact>3.83 mm</span> per metre at about <span data-nofact>316°C</span>. On a <span data-nofact>30 m</span> run that is <span data-nofact>25 mm</span> to <span data-nofact>115 mm</span> of movement that the layout must take up through bends, loops and supports.
+
+The growth figures below are the ASME <span data-nofact>B31.3</span> values for carbon steel from a base of <span data-nofact>70°F</span>, as reproduced by MechCodex. The Celsius column and the <span data-nofact>30 m</span> column are worked here.
+
+| Metal temperature | In Celsius (worked) | Growth per <span data-nofact>100 ft</span> | Growth per metre | Growth of a <span data-nofact>30 m</span> run (worked) |
+|---|---|---|---|---|
+| <span data-nofact>200°F</span> | <span data-nofact>93°C</span> | <span data-nofact>0.99 in</span> | <span data-nofact>0.83 mm</span> | <span data-nofact>24.9 mm</span> |
+| <span data-nofact>300°F</span> | <span data-nofact>149°C</span> | <span data-nofact>1.82 in</span> | <span data-nofact>1.52 mm</span> | <span data-nofact>45.6 mm</span> |
+| <span data-nofact>400°F</span> | <span data-nofact>204°C</span> | <span data-nofact>2.70 in</span> | <span data-nofact>2.25 mm</span> | <span data-nofact>67.5 mm</span> |
+| <span data-nofact>500°F</span> | <span data-nofact>260°C</span> | <span data-nofact>3.62 in</span> | <span data-nofact>3.02 mm</span> | <span data-nofact>90.6 mm</span> |
+| <span data-nofact>600°F</span> | <span data-nofact>316°C</span> | <span data-nofact>4.60 in</span> | <span data-nofact>3.83 mm</span> | <span data-nofact>114.9 mm</span> |
+| <span data-nofact>700°F</span> | <span data-nofact>371°C</span> | <span data-nofact>5.63 in</span> | <span data-nofact>4.69 mm</span> | <span data-nofact>140.7 mm</span> |
+| <span data-nofact>800°F</span> | <span data-nofact>427°C</span> | <span data-nofact>6.70 in</span> | <span data-nofact>5.58 mm</span> | <span data-nofact>167.4 mm</span> |
+
+Celsius is rounded to the nearest degree, and the <span data-nofact>30 m</span> figure is the growth per metre times <span data-nofact>30</span>. The base is about <span data-nofact>21°C</span>; a site installed in Gulf summer heat starts higher, so the design case should use the project’s own installation temperature. Growth on its own is not the problem. It becomes a problem when two stiff points sit at either end of the run and there is no bend between them to take it.
+
+## What does a CAESAR II model check?
+
+A CAESAR II model treats the pipe as a beam with its supports, restraints, flanges, valves and equipment connections, then checks it under four groups of loads: sustained, thermal expansion, occasional events and operating conditions. The results show whether code stresses pass and what loads reach supports and equipment.
+
+| Load case | What it checks | Typical failure |
+|---|---|---|
+| Sustained | Weight plus pressure against the hot allowable | Sagging spans, unsupported valves |
+| Expansion | Thermal stress range against the allowable range | Lines too stiff between anchors |
+| Occasional | Wind, seismic, relief thrust, slugs | Missing guides or restraints |
+| Operating | Real support loads and movements | Loads too high for steel or equipment |
+
+Sustained longitudinal stress must stay within the allowable at temperature, <span data-nofact>Sh</span>. The expansion stress range is compared with <span data-nofact>SA = f(1.25Sc + 0.25Sh)</span>. Occasional loads are checked with the allowable raised to <span data-nofact>1.33</span> times Sh, and the operating case gives the support loads and displacements that go to the civil and structural engineers.
+
+The factor f lowers the allowable range for lines that heat and cool many times. Recent editions of the code calculate it as <span data-nofact>f = 6.0N^-0.2</span>, where N is the number of full thermal cycles over the life of the line. Worked from that formula:
+
+| Full thermal cycles N | f (worked from the formula) | Cycles a day over about <span data-nofact>19</span> years (worked) |
+|---|---|---|
+| <span data-nofact>7,000</span> | <span data-nofact>1.02</span> | About <span data-nofact>1</span> |
+| <span data-nofact>14,000</span> | <span data-nofact>0.89</span> | About <span data-nofact>2</span> |
+| <span data-nofact>45,000</span> | <span data-nofact>0.70</span> | About <span data-nofact>6.5</span> |
+| <span data-nofact>100,000</span> | <span data-nofact>0.60</span> | About <span data-nofact>14</span> |
+
+According to Piping World, the <span data-nofact>2002</span> edition capped f at <span data-nofact>1.0</span>, later editions allow up to <span data-nofact>1.2</span> under conditions set in the code, and the <span data-nofact>2018</span> edition sets a floor of <span data-nofact>0.15</span>. Most continuous process lines sit at the top of the table. Lines on regeneration, batch or start-stop duty do not, and the cycle count belongs in the stress basis.
+
+Passing code stress is only half the job. The other half is the loads the pipe puts on equipment.
+
+## Why do equipment nozzles drive so much of the redesign?
+
+Equipment nozzles drive much of the redesign because the allowable loads on pumps, compressors, turbines and air coolers are set by their own standards and are low, whatever the pipe itself could carry. A line that passes code stress can still overload a pump nozzle, so the nozzle check is a separate test, not a by-product.
+
+This equipment is usually specified by the [mechanical engineering](/services/mechanical-engineering/) team, and each type’s nozzle limits come from its own standard and are checked separately from the piping code. CAESAR II’s equipment checks cover API <span data-nofact>610</span> for centrifugal pumps, API <span data-nofact>617</span> for compressors, NEMA SM <span data-nofact>23</span> for steam turbines, API <span data-nofact>661</span> for air coolers, API <span data-nofact>560</span> for fired heaters and HEI for feedwater heaters.
+
+A low code stress ratio says nothing about the load on the pump, and Formación Industrial lists accepting pump nozzle loads against the piping criterion instead of the API <span data-nofact>610</span> one as a common mistake. Typical fixes are an extra bend for flexibility, a guide that carries the load without stopping the growth, or a spring support that holds the weight through the thermal movement. Each fix needs space, and space is cheapest to reserve at the start of layout. That is the strongest argument for agreeing the critical line list and nozzle loads with vendors before routing.
+
+## What should the stress deliverables include?
+
+A good stress package lets someone else check the analysis and use its results: the stress isometric, the input data, the load case results, nozzle loads against allowables, support loads for the structural team and flange checks, closed by a list of open items. For each critical system it contains:
+
+- A stress isometric showing node numbers, supports and their types, and spring data.
+- The input echo with design conditions, material, corrosion allowance, insulation and fluid density.
+- Load case results with code stress ratios and the governing node.
+- Equipment nozzle loads compared with vendor or standard allowables.
+- Support loads and displacements for the structural team.
+- Flange leakage checks where the system calls for them.
+
+A list of open items should close the package: vendor allowables still to be confirmed, assumed spring data and any assumed equipment flexibility. Each one is a reason the results may change, so the list tells the reader how final the analysis really is.
+
+Brillante Engineers lists <span data-src="S2">CAESAR II</span> among the software it uses for [piping engineering](/services/piping-engineering/). A short meeting between process, piping and stress engineers at the start of layout to agree the critical line list costs a few hours. Missing a hot line until after the model is frozen usually costs a great deal more.
+
+## Frequently asked questions
+
+### When is pipe stress analysis not required under ASME <span data-nofact>B31.3</span>?
+
+Paragraph <span data-nofact>319.4.1</span> exempts a system that duplicates one with a successful service record, one judged adequate by comparison with analysed systems, or a uniform line with no more than two fixation points and no intermediate restraints that passes the empirical equation.
+
+### Which lines need a CAESAR II stress analysis?
+
+Those on the project’s critical line list: typically hot and large lines, lines connected to rotating equipment, air coolers or fired heaters, relief systems, and high-pressure, alloy or lined lines. The thresholds vary by company, so the project’s own list decides.
+
+### Can a cold or ambient-temperature line need stress analysis?
+
+Yes. Cold service shrinks the pipe and pulls on nozzles, and a line at ambient temperature can still be loaded by settlement, equipment growth, vibration, relief thrust or heavy valves. Screening should cover the whole operating history, not only the normal temperature.
+
+### What load cases does a pipe stress model check?
+
+Sustained (weight plus pressure), expansion (thermal displacement stress range), occasional (wind, seismic, relief thrust, slugs added to sustained) and operating, which gives support loads and displacements.
+
+### Why do pump nozzle loads fail when pipe stress passes?
+
+Equipment standards such as API <span data-nofact>610</span> set their own nozzle allowables, which are low and are checked separately from code stress. Extra bends, guides or spring supports are the usual fixes, and each needs space reserved early in layout.
+
 ## How EPC contractors use proposal engineering to win bids
 URL: https://www.brillante-engineers.com/news/epc-proposal-engineering-win-bids/
 Date: 2026-12-14
@@ -514,7 +736,7 @@ The recommended practice (revision of <span data-nofact>5 October 2021</span>) a
 Only the engineering that changes the price or the risk is worth doing in a tender, because every bid hour is spent at the contractor’s own cost and may never be recovered. In practice that means checking the FEED where an error would change major equipment, and quantifying what drives cost. The usual sequence:
 
 1. Check the process design at key points, such as equipment sizes and relief loads, where a FEED error would change major equipment.
-2. Firm up layouts enough to quantify piping and steel with confidence.
+2. Firm up layouts enough to quantify piping and steel with confidence, leaving room for the loops and supports that [pipe stress analysis](/news/pipe-stress-analysis-caesar-ii-which-lines/) of hot lines will call for.
 3. Get budget quotes with weights and dimensions for long-lead items, so foundations and lifting are realistic.
 4. Build the deliverables list and estimate engineering hours by discipline.
 5. Write the technical part of the proposal: execution plan, compliance statements, deviations and exclusions.
