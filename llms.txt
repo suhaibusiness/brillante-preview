@@ -33,6 +33,7 @@ Contact: info@brillante-engineers.com, Lahore Office +92 42 35313338, Karachi Of
 ## News
 
 - [News and engineering notes](https://www.brillante-engineers.com/news/): Technical notes from the design office.
+- [What a good pressure vessel calculation package contains](https://www.brillante-engineers.com/news/pressure-vessel-calculation-package-pv-elite/): The loads, checks and reports a pressure vessel design package to ASME Section VIII should include, and what to look for when reviewing PV Elite output.
 - [Pipe stress analysis with CAESAR II: which lines need it and why](https://www.brillante-engineers.com/news/pipe-stress-analysis-caesar-ii-which-lines/): Which lines need pipe stress analysis under the ASME process piping code, how critical line lists differ, how far hot pipe grows and what CAESAR II checks.
 - [How EPC contractors use proposal engineering to win bids](https://www.brillante-engineers.com/news/epc-proposal-engineering-win-bids/): From ITB review to basis of estimate: the engineering an EPC contractor does in a tender, the AACE class a bid needs, and how vendor quotes are checked.
 - [FEED or detailed engineering: what an operator should get at each stage](https://www.brillante-engineers.com/news/feed-or-detailed-engineering/): What a FEED package contains, what detailed engineering adds, the AACE estimate class at each stage, and what an incomplete FEED costs a plant project.

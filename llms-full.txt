@@ -323,6 +323,234 @@ URL: https://www.brillante-engineers.com/projects/
 - Wellheads and Flowlines: Engineering for wellheads and the flowlines that carry production to the processing facilities.
 - Oil Trunk Lines: Engineering for oil trunk lines connecting production areas.
 
+## What a good pressure vessel calculation package contains
+URL: https://www.brillante-engineers.com/news/pressure-vessel-calculation-package-pv-elite/
+Date: 2026-12-16
+
+A pressure vessel calculation package is the evidence that a vessel is safe to build and safe to operate. It should let a reviewer, an inspector or a future engineer see the design basis, every load considered, every part checked and which part limits the vessel’s pressure rating. A package that only shows shell thickness under internal pressure is not finished.
+
+**Key points**
+
+- ASME Section VIII Division <span data-nofact>1</span> UG-<span data-nofact>22</span> lists the loads to consider; pressure is only the first.
+- PV Elite checks shells, heads, nozzles, flanges, supports, wind, seismic, transport and MDMT.
+- Joint efficiency is a design decision: in a worked case, spot radiography adds <span data-nofact>1.6 mm</span> of shell and no radiography adds <span data-nofact>3.8 mm</span>.
+- The package should name the controlling element that sets the MAWP.
+- The hydrotest basis and the pressures at top and bottom belong in the package.
+- Reviews stall on an unclear design basis, unclear thickness intent and unexplained warnings, not on high stresses.
+
+## How does a pressure vessel calculation package come together?
+
+A pressure vessel calculation package starts from the design data and the loads other disciplines supply, goes through a PV Elite model built from the general arrangement drawing, and ends with code checks, the MAWP and its controlling element, and the hydrotest basis. A reviewer then traces every input before the package is issued.
+
+<figure class="flow" id="pv-calc-path">
+<div class="flow__scroll" tabindex="0" role="region" aria-label="How a pressure vessel calculation package is built, checked and issued">
+<svg viewBox="0 0 760 300" width="100%" role="img" aria-labelledby="pv-calc-path-t pv-calc-path-d" font-family="inherit" font-size="13" fill="#0b1b33">
+<title id="pv-calc-path-t">How a pressure vessel calculation package is built, checked and issued</title>
+<desc id="pv-calc-path-d">Top row, left to right: design data from the process data sheet (pressure, temperature, corrosion allowance and MDMT); loads from other disciplines (nozzle loads from piping, wind and seismic from the site data); the PV Elite model, with geometry from the general arrangement drawing; and the code checks on shells, heads, nozzles, flanges and supports. The path then drops to the MAWP and the controlling element, moves left to the hydrotest basis with pressures at top and bottom, and left again to the reviewer’s check that every input is traced and every warning read. If the check fails, the inputs are fixed and the model is run again. If it passes, the package is issued. A bar along the bottom says every input traces to a named source document.</desc>
+<defs>
+<marker id="pv-calc-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0054a2"/></marker>
+</defs>
+<text x="10" y="24" font-weight="650">From design data to an issued calculation package</text>
+<g fill="none" stroke="#0054a2" stroke-width="2.5" stroke-linejoin="round">
+<path d="M170 85H198" marker-end="url(#pv-calc-ar)"/>
+<path d="M360 85H388" marker-end="url(#pv-calc-ar)"/>
+<path d="M550 85H578" marker-end="url(#pv-calc-ar)"/>
+<path d="M660 120V168" marker-end="url(#pv-calc-ar)"/>
+<path d="M580 205H552" marker-end="url(#pv-calc-ar)"/>
+<path d="M390 205H362" marker-end="url(#pv-calc-ar)"/>
+<path d="M200 205H172" marker-end="url(#pv-calc-ar)"/>
+<path d="M280 170V145H450V122" marker-end="url(#pv-calc-ar)"/>
+</g>
+<g fill="#eaf2fa" stroke="#0054a2" stroke-width="2">
+<rect x="10" y="50" width="160" height="70" rx="8"/>
+<rect x="200" y="50" width="160" height="70" rx="8"/>
+<rect x="390" y="50" width="160" height="70" rx="8"/>
+<rect x="580" y="50" width="160" height="70" rx="8"/>
+<rect x="580" y="170" width="160" height="70" rx="8"/>
+<rect x="390" y="170" width="160" height="70" rx="8"/>
+<rect x="200" y="170" width="160" height="70" rx="8"/>
+</g>
+<rect x="10" y="170" width="160" height="70" rx="8" fill="#ffffff" stroke="#0054a2" stroke-width="2"/>
+<rect x="10" y="258" width="730" height="32" rx="8" fill="#ffffff" stroke="#6f8f1c" stroke-width="2" stroke-dasharray="6 4"/>
+<g text-anchor="middle" font-weight="650">
+<text x="90" y="78">Design data</text>
+<text x="280" y="78">Loads from others</text>
+<text x="470" y="78">PV Elite model</text>
+<text x="660" y="78">Code checks</text>
+<text x="660" y="198">MAWP</text>
+<text x="470" y="198">Hydrotest basis</text>
+<text x="280" y="198">Inputs traced?</text>
+<text x="90" y="198">Issue the package</text>
+<text x="375" y="279">Every input traces to a named source document</text>
+</g>
+<g text-anchor="middle" font-size="12" fill="#33415c">
+<text x="90" y="98">Pressure, temperature,</text>
+<text x="90" y="112">allowance and MDMT</text>
+<text x="280" y="98">Nozzle loads, wind</text>
+<text x="280" y="112">and seismic site data</text>
+<text x="470" y="98">Geometry from the</text>
+<text x="470" y="112">arrangement drawing</text>
+<text x="660" y="98">Shells, heads, nozzles,</text>
+<text x="660" y="112">flanges and supports</text>
+<text x="660" y="218">Set by the</text>
+<text x="660" y="232">controlling element</text>
+<text x="470" y="218">Pressure at top</text>
+<text x="470" y="232">and at bottom</text>
+<text x="280" y="218">Warnings read</text>
+<text x="280" y="232">and explained</text>
+<text x="90" y="218">Calculations match</text>
+<text x="90" y="232">the drawing</text>
+</g>
+<g font-size="12" font-weight="650" fill="#6f8f1c" text-anchor="middle">
+<text x="186" y="196">Yes</text>
+<text x="365" y="139">No: fix and re-run</text>
+</g>
+</svg>
+</div>
+<figcaption>The path for one vessel. The loop from the review back to the model costs time: nozzle loads and site data that arrive late, or a thickness the software changed without anyone deciding it, send the model round again.</figcaption>
+</figure>
+
+The order matters because each box depends on the ones before it. Nozzle loads and site data come from other teams, so they are inputs that can arrive late or be left at a default, and the review is where that is caught.
+
+A package that is easy to review usually runs in this order:
+
+1. **Design basis**: code and edition, design pressure and temperature (internal and external), corrosion allowance, MDMT, joint efficiencies and the radiography behind them.
+2. **Summary**: every component with its material, thickness, required thickness and MAWP, and the controlling element named.
+3. **Calculations**: shells and heads, nozzles, flanges, supports, wind and seismic, transport and lifting.
+4. **Test**: hydrotest basis, position and pressures at top and bottom.
+5. **Warnings log**: every software warning, with what was done about it.
+6. **Open items**: inputs still on hold, such as final nozzle loads or vendor weights.
+
+## Which loads must a pressure vessel calculation consider?
+
+A pressure vessel calculation must consider every load that can act on the vessel in operation and under test: pressure, weight, attached equipment and piping, supports, cyclic loads, wind, snow, seismic, impact and thermal effects. For tall columns and drums on saddles, these other loads can govern parts of the vessel more than pressure does.
+
+ASME Section VIII Division <span data-nofact>1</span>, paragraph UG-<span data-nofact>22</span>, lists the loadings a vessel design must consider where they apply. Paraphrased, as Hedderman Consulting sets them out:
+
+- Internal or external design pressure, including vacuum.
+- Weight of the vessel and its normal contents, in operation and under test.
+- Static reactions from the weight of attached equipment.
+- Loads from the attachment of internals and from the vessel supports.
+- Cyclic and dynamic loads from pressure or temperature changes, and from equipment mounted on the vessel.
+- Wind, snow and seismic reactions.
+- Impact loads such as fluid shock.
+- Temperature gradients and differential thermal expansion.
+- Abnormal pressures, such as those from a deflagration.
+- Test pressure, including static head.
+
+Hedderman adds that the list is not exhaustive, so the owner should be asked about any other load the vessel will see.
+
+Pressure is only the first line. The shell formulas assume a long, plain cylinder under pressure alone, and PV Cloud points out that the code’s shell rule itself tells the designer to make provision for the UG-<span data-nofact>22</span> loads when they are expected. For a tall column, wind and seismic bending can govern the lower shell and skirt. For a horizontal drum on saddles, the saddle region can govern. For a vessel feeding a compressor, nozzle loads from piping matter. And a vessel that can see vacuum, for example when vapour inside condenses after a steam-out or the vessel is pumped down, needs an external pressure check under UG-<span data-nofact>28</span>, which PV Elite runs together with any stiffening rings the shell needs.
+
+## What does PV Elite check?
+
+PV Elite checks each part of the vessel against the chosen code: shells and heads, nozzles and their local loads, flanges, supports, wind and seismic, transport and lifting, and minimum design metal temperature. It then reports the maximum allowable working pressure and the part that controls it.
+
+PV Elite is Hexagon’s vessel design program. Its quick start guide lists ASME Section VIII Divisions <span data-nofact>1</span> and <span data-nofact>2</span>, PD <span data-nofact>5500</span> and EN <span data-nofact>13445</span> as design codes, and its help adds fitness for service checks to API <span data-nofact>579</span>. Within a Division <span data-nofact>1</span> design, the main checks are:
+
+- **Shells and heads** for internal and external pressure, with corrosion allowance, and stiffening rings for external pressure.
+- **Nozzles** for area replacement (reinforcement) and for local stresses from external loads, using WRC <span data-nofact>107</span>, <span data-nofact>537</span> or <span data-nofact>297</span> methods.
+- **Flanges**, including body flanges and girth flanges not covered by standard ratings.
+- **Supports**: saddles (by the Zick method), legs, lugs and skirts, with base rings and anchor bolts.
+- **Wind and seismic** loads, generated from a code such as ASCE and combined with pressure and weight on each element in nineteen default load cases for the empty, operating and hydrotest conditions.
+- **Transport and lifting**: saddle loads for road, rail, barge and ocean transport, and lifting lugs and trunnions.
+- **Minimum design metal temperature (MDMT)**, checked against the material impact test rules in UCS-<span data-nofact>66</span>.
+
+The program also reports the maximum allowable working pressure (MAWP) for each component. The one with the lowest MAWP is the controlling element and sets the vessel’s rating. It can be a flange, a nozzle or a head, not necessarily the shell.
+
+## How much does joint efficiency change the shell thickness?
+
+Joint efficiency multiplies the allowable stress in the shell formula, so the radiography written on the drawing changes the steel. In the worked case below, spot radiography of the long seams needs about <span data-nofact>1.6 mm</span> more shell than full radiography, and no radiography about <span data-nofact>3.8 mm</span> more, on a vessel only <span data-nofact>1.5 m</span> across.
+
+For a cylindrical shell under internal pressure, UG-<span data-nofact>27</span> gives the required thickness as t = PR / (SE minus <span data-nofact>0.6</span>P), with R the inside radius in the corroded condition, S the allowable stress at design temperature and E the efficiency of the longitudinal seams. Table UW-<span data-nofact>12</span> sets E for a double-welded butt joint at <span data-nofact>1.0</span> with full radiography, <span data-nofact>0.85</span> with spot radiography and <span data-nofact>0.70</span> with none, as the US NRC’s Section VIII course notes summarise.
+
+The case is PV Cloud’s worked shell, re-run here for the three degrees of radiography: inside diameter <span data-nofact>1,500 mm</span> with a <span data-nofact>3 mm</span> corrosion allowance, so the corroded radius is <span data-nofact>753 mm</span>; design pressure <span data-nofact>1.6 MPa</span> at <span data-nofact>100°C</span>; SA-<span data-nofact>516</span> Grade <span data-nofact>70</span> plate with S = <span data-nofact>138 MPa</span>, the Division <span data-nofact>1</span> value PV Cloud reads from Section II Part D for <span data-nofact>40°C</span> to <span data-nofact>250°C</span>.
+
+| Radiography of the long seams | Joint efficiency E (UW-<span data-nofact>12</span>, Type <span data-nofact>1</span> joint, NRC notes) | Pressure thickness (worked, PV Cloud inputs) | Plus <span data-nofact>3 mm</span> corrosion allowance (worked) | More than full radiography (worked) |
+|---|---|---|---|---|
+| Full | <span data-nofact>1.00</span> | <span data-nofact>8.79 mm</span> | <span data-nofact>11.79 mm</span> | None |
+| Spot | <span data-nofact>0.85</span> | <span data-nofact>10.36 mm</span> | <span data-nofact>13.36 mm</span> | <span data-nofact>1.56 mm</span>, about <span data-nofact>18%</span> |
+| None | <span data-nofact>0.70</span> | <span data-nofact>12.60 mm</span> | <span data-nofact>15.60 mm</span> | <span data-nofact>3.81 mm</span>, about <span data-nofact>43%</span> |
+
+The full radiography row matches PV Cloud’s published <span data-nofact>8.79 mm</span>. Each row is <span data-nofact>1.6</span> × <span data-nofact>753</span> = <span data-nofact>1,204.8</span> divided by (<span data-nofact>138</span> × E minus <span data-nofact>0.96</span>). The longitudinal stress check, which uses the girth seams, needs only about half as much and does not govern here. PV Cloud also notes that a <span data-nofact>12 mm</span> plate clears the full radiography case by only <span data-nofact>0.21 mm</span>, so mill under-tolerance under UG-<span data-nofact>16</span> has to be checked before the plate is ordered.
+
+Two review points follow. The E in the calculation must match the radiography on the drawing and in the inspection plan, and Lexin Hydromet lists E taken as <span data-nofact>1.0</span> without full radiography specified as a common error. And the MAWP is worked back from the thickness actually ordered, less the corrosion allowance, so it is usually above the design pressure, not equal to it. Rearranged, the same formula gives P = SEt / (R + <span data-nofact>0.6</span>t). For the <span data-nofact>12 mm</span> plate with full radiography, t is <span data-nofact>9 mm</span> after corrosion, so the shell’s MAWP is <span data-nofact>138</span> × <span data-nofact>9</span> ÷ (<span data-nofact>753</span> + <span data-nofact>5.4</span>), about <span data-nofact>1.64 MPa</span>. If a nozzle flange or the head allows less, that part becomes the controlling element and sets the vessel’s MAWP.
+
+## How is the hydrotest pressure set?
+
+The hydrotest pressure for a Division <span data-nofact>1</span> vessel is set from the MAWP, raised by a code factor and adjusted for how much stronger the materials are at test temperature than at design temperature. The package should state the basis used and the pressure at both the top and the bottom of the vessel in its test position.
+
+UG-<span data-nofact>99</span> sets the standard hydrostatic test at <span data-nofact>1.3</span> times the MAWP, multiplied by the lowest ratio of allowable stress at test temperature to allowable stress at design temperature among the vessel’s materials. UG-<span data-nofact>100</span> covers pneumatic testing at <span data-nofact>1.1</span> times that basis where a hydrotest is not practical. The NRC course notes add that, after reaching test pressure, the pressure is lowered for the visual examination of the joints, to the test pressure divided by <span data-nofact>1.3</span>.
+
+PV Elite’s quick start guide lists the bases a user can choose, including UG-<span data-nofact>99</span>(b), UG-<span data-nofact>99</span>(c), the design pressure variant in footnote <span data-nofact>35</span>, UG-<span data-nofact>100</span> and the European PED rule, and it asks for the test position because that sets the static head. It notes that most vessels are tested horizontal. Water adds about <span data-nofact>0.0981 bar</span> per metre of height, as Ahrom Labs sets out, so the position changes the pressure at the bottom. The table uses the design pressure as the basis, the footnote <span data-nofact>35</span> option, so its figures differ from a test on the shell’s calculated MAWP:
+
+| Step, for the shell above, on the design pressure basis | Value (worked) | Source of the rule or input |
+|---|---|---|
+| Stress ratio for SA-<span data-nofact>516</span> Grade <span data-nofact>70</span>, test at ambient, design at <span data-nofact>100°C</span> (S is <span data-nofact>138 MPa</span> at design temperature) | Taken as <span data-nofact>1.0</span> | PV Cloud for S; Ahrom Labs: at ordinary temperatures the two stresses are often equal |
+| Minimum test pressure at the top: <span data-nofact>1.3</span> × <span data-nofact>1.6 MPa</span> × <span data-nofact>1.0</span> | <span data-nofact>2.08 MPa</span> | UG-<span data-nofact>99</span>, NRC notes; PV Elite Quick Start |
+| Tested horizontal: extra head across a <span data-nofact>1.5 m</span> diameter | About <span data-nofact>0.015 MPa</span>, so <span data-nofact>2.09 MPa</span> at the bottom | Ahrom Labs, water head |
+| Tested vertical as a <span data-nofact>20 m</span> column: extra head over <span data-nofact>20 m</span> | About <span data-nofact>0.196 MPa</span>, so <span data-nofact>2.28 MPa</span> at the bottom | Ahrom Labs, water head |
+| Lowest pressure for the visual examination: <span data-nofact>2.08</span> ÷ <span data-nofact>1.3</span> | <span data-nofact>1.60 MPa</span> | NRC notes |
+
+A vertical test of a tall column adds almost a tenth to the pressure at its base, and that part has to be checked for it. A large vessel tested horizontal needs its own check for the weight of test water on saddles or temporary supports. The package should state the basis, the position and both pressures, and confirm that no part is overstressed under test.
+
+## What should a reviewer look for in a calculation package?
+
+A reviewer should check the design basis and inputs before results, because a correct calculation on wrong data is still wrong. Design conditions, materials, joint efficiency, nozzle loads, site data and the drawing all feed the numbers, and each should trace to a named source document:
+
+| Input | Where it should come from |
+|---|---|
+| Design pressure, temperature, corrosion allowance, MDMT | Process data sheet and design basis |
+| Material allowable stresses | Material specification and the code edition in force |
+| Joint efficiency | Radiography specified on the drawing |
+| Nozzle loads | Piping stress analysis or the project nozzle load table |
+| Wind and seismic data | Project site data, not program defaults |
+| Nozzles, orientations, thicknesses, weights | General arrangement drawing |
+
+Two inputs deserve their own check, because both come from other teams: nozzle loads, which should be taken from the [piping stress analysis](/news/pipe-stress-analysis-caesar-ii-which-lines/) rather than left at zero, and wind and seismic data, which should come from the project site data. Hexagon’s own help notes that default values let an analysis run, but that loads and design constraints should be set before it continues.
+
+Engineering Trainer, which teaches PV Elite, finds that calculations are rarely held up because stresses are too high. They are held up for three reasons:
+
+1. **The design basis is not obvious.** The code, design pressure and temperature, corrosion allowance and reported MAWP should sit together at the front, and the MAWP should be at least the design pressure plus static head.
+2. **The thickness intent is unclear.** PV Elite can raise thicknesses, or add stiffening rings, on its own to pass a check, as its help describes, so the package should say whether each thickness was chosen or sized by the software, and whether it matches the drawing.
+3. **Warnings are not explained.** A model can pass with warnings, such as MDMT messages. Each should be read and either acted on or accepted, with the reason written down.
+
+One check sits outside these: the controlling element should make sense. If MAWP is set by a nozzle flange rating, that may be acceptable, but someone should decide it, not discover it later. And the package should match the general arrangement drawing: same nozzles, orientations, thicknesses and weights.
+
+## Why does MDMT catch people out?
+
+MDMT catches people out because it can make a thick part need impact testing when the thinner shell does not, and because process events such as blowdown can chill a vessel far below its normal temperature. The minimum design metal temperature is the lowest metal temperature expected in service, upsets included.
+
+Under UCS-<span data-nofact>66</span>, whether a carbon steel part needs impact testing depends on its material group, its governing thickness and the MDMT, and each shell, head, nozzle, flange and pad is judged as a separate component. A thicker part, such as a heavy body flange or a thick nozzle neck, can need impact testing when the shell does not. The NRC course notes summarise UG-<span data-nofact>20</span>: the MDMT must allow for the lowest operating temperature, upsets, autorefrigeration and the pressure test, including low ambient temperatures. Depressurising a gas vessel chills its wall well below normal operating temperature, so the process team should supply the coldest credible metal temperature, including blowdown, before materials are ordered. The same notes recommend that the hydrotest metal temperature be at least <span data-nofact>30°F</span> (about <span data-nofact>17°C</span>) above the MDMT.
+
+## How does this fit into a project?
+
+Vessel design normally flows from the process data sheet to a mechanical data sheet, then to the calculation package and fabrication drawings. On EPC projects, the vendor may produce the final calculations, with the engineering contractor reviewing them. In both cases, nozzle loads, wind and seismic data and process conditions must be fixed early, or the calculations will be repeated.
+
+Brillante Engineers lists <span data-src="S2">pressure vessels</span> among the individual equipment it provides multidisciplinary engineering for, which includes [mechanical engineering](/services/mechanical-engineering/), and <span data-src="S2">PV Elite</span> among its software. A calculation package that states its design basis, names its controlling element and traces every input to a source gives the reviewer and the inspector what they need. Vessels for gas plants, such as the contactors in [TEG gas dehydration](/news/teg-gas-dehydration-design/), follow the same package.
+
+## Frequently asked questions
+
+### What should a pressure vessel calculation package include?
+
+The design basis, every load from ASME Section VIII Division <span data-nofact>1</span> UG-<span data-nofact>22</span> that applies, checks for shells, heads, nozzles, flanges, supports, wind, seismic, transport and MDMT, the MAWP with its controlling element, the hydrotest basis and pressures, and a note on every software warning.
+
+### How does joint efficiency change the shell thickness?
+
+Joint efficiency multiplies the allowable stress in the shell formula. Full radiography of a double-welded butt seam gives <span data-nofact>1.0</span>, spot radiography <span data-nofact>0.85</span> and none <span data-nofact>0.70</span>, so the same shell needs nearly a fifth more pressure thickness with spot radiography and over two fifths more with none.
+
+### How is the hydrotest pressure set for a Division <span data-nofact>1</span> vessel?
+
+UG-<span data-nofact>99</span> sets the standard hydrostatic test at <span data-nofact>1.3</span> times the MAWP, multiplied by the lowest ratio of allowable stress at test temperature to allowable stress at design temperature among the vessel’s materials. Parts lower down see extra static head from the test water.
+
+### What is the controlling element in a vessel calculation?
+
+The component with the lowest maximum allowable working pressure, which sets the rating of the whole vessel. It can be a flange, a nozzle or a head rather than the shell, and someone should decide that it is acceptable.
+
+### Why does MDMT matter for carbon steel vessels?
+
+Under UCS-<span data-nofact>66</span>, whether a carbon steel part needs impact testing depends on its material group, governing thickness and the MDMT. A thick flange can need testing when the shell does not, and blowdown, upsets or autorefrigeration can chill the wall far below normal.
+
 ## Pipe stress analysis with CAESAR II: which lines need it and why
 URL: https://www.brillante-engineers.com/news/pipe-stress-analysis-caesar-ii-which-lines/
 Date: 2026-12-15
@@ -506,7 +734,7 @@ Equipment nozzles drive much of the redesign because the allowable loads on pump
 
 This equipment is usually specified by the [mechanical engineering](/services/mechanical-engineering/) team, and each type’s nozzle limits come from its own standard and are checked separately from the piping code. CAESAR II’s equipment checks cover API <span data-nofact>610</span> for centrifugal pumps, API <span data-nofact>617</span> for compressors, NEMA SM <span data-nofact>23</span> for steam turbines, API <span data-nofact>661</span> for air coolers, API <span data-nofact>560</span> for fired heaters and HEI for feedwater heaters.
 
-A low code stress ratio says nothing about the load on the pump, and Formación Industrial lists accepting pump nozzle loads against the piping criterion instead of the API <span data-nofact>610</span> one as a common mistake. Typical fixes are an extra bend for flexibility, a guide that carries the load without stopping the growth, or a spring support that holds the weight through the thermal movement. Each fix needs space, and space is cheapest to reserve at the start of layout. That is the strongest argument for agreeing the critical line list and nozzle loads with vendors before routing.
+A low code stress ratio says nothing about the load on the pump, and Formación Industrial lists accepting pump nozzle loads against the piping criterion instead of the API <span data-nofact>610</span> one as a common mistake. Typical fixes are an extra bend for flexibility, a guide that carries the load without stopping the growth, or a spring support that holds the weight through the thermal movement. Each fix needs space, and space is cheapest to reserve at the start of layout. That is the strongest argument for agreeing the critical line list and nozzle loads with vendors before routing. The same loads go to the vessel designer, because a [pressure vessel calculation package](/news/pressure-vessel-calculation-package-pv-elite/) checks each nozzle against the shell with them.
 
 ## What should the stress deliverables include?
 
