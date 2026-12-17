@@ -323,6 +323,233 @@ URL: https://www.brillante-engineers.com/projects/
 - Wellheads and Flowlines: Engineering for wellheads and the flowlines that carry production to the processing facilities.
 - Oil Trunk Lines: Engineering for oil trunk lines connecting production areas.
 
+## Hazardous area classification: how zones are set and what they decide
+URL: https://www.brillante-engineers.com/news/hazardous-area-classification-zones-explained/
+Date: 2026-12-17
+
+Hazardous area classification answers one question for every point in a plant: how likely is a flammable gas atmosphere to be present there? The answer, a zone, then decides what electrical and instrument equipment may be installed at that point. Get the zones wrong and the plant either carries ignition sources where gas collects, or pays for explosion-protected equipment where none is needed.
+
+**Key points**
+
+- Zones come from sources of release and ventilation, not from habit or hours per year.
+- With medium dilution and good ventilation, a continuous, primary or secondary grade of release gives Zone <span data-nofact>0</span>, <span data-nofact>1</span> or <span data-nofact>2</span>. High dilution can shrink a zone to negligible extent; low dilution makes it worse.
+- Gas properties set the rest: relative density decides where gas collects, and the autoignition temperature sets the temperature class.
+- The zone sets the equipment protection level; gas group, temperature class and ambient rating complete the selection.
+- Drains, vents, sample points, pits and enclosed shelters are the places most often missed.
+- Classification is one of the earliest electrical deliverables, because every Ex purchase depends on it.
+
+## What do the three zones mean?
+
+The three zones rank how likely a flammable gas atmosphere is at a point: Zone <span data-nofact>0</span> means present continuously, for long periods or frequently, Zone <span data-nofact>1</span> means likely now and then in normal operation, and Zone <span data-nofact>2</span> means unlikely, and brief if it happens. Everywhere outside them is non-hazardous.
+
+IEC <span data-nofact>60079-10-1</span>, the international standard for gas atmospheres, defines them as follows:
+
+- **Zone <span data-nofact>0</span>:** an explosive gas atmosphere is present continuously, for long periods or frequently. The vapour space inside a tank of flammable liquid is the classic example.
+- **Zone <span data-nofact>1</span>:** an explosive gas atmosphere is likely to occur occasionally in normal operation, as around tank vents, sample points and open drains.
+- **Zone <span data-nofact>2</span>:** an explosive gas atmosphere is not likely to occur in normal operation and, if it does, will persist for a short period only, as around flanges, valves and seals that leak only on failure.
+
+API RP <span data-nofact>505</span>, whose third edition was issued in January <span data-nofact>2025</span>, applies the same three-zone system to petroleum facilities in American practice. IEC <span data-nofact>60079-10-1</span> itself lists API RP <span data-nofact>505</span>, NFPA <span data-nofact>497</span> and the Energy Institute’s EI <span data-nofact>15</span> as industry codes that may be used where their examples fit the installation.
+
+Some guidance documents attach hours per year to each zone. As Ex Knowledge points out, neither IEC <span data-nofact>60079-10-1</span> nor the European directive sets hour limits; the zone follows from the release and the ventilation, not from a time budget.
+
+## How is a hazardous area classification done, step by step?
+
+A hazardous area classification under IEC <span data-nofact>60079-10-1</span> runs in five steps: list every source of release, give each a grade and a release rate, assess how well ventilation dilutes it, read the zone type from the standard’s table, then work out how far the zone extends. The zones then drive equipment selection and the drawings.
+
+<figure class="flow" id="hac-method">
+<div class="flow__scroll" tabindex="0" role="region" aria-label="How a hazardous area classification is carried out, from sources of release to equipment selection">
+<svg viewBox="0 0 760 300" width="100%" role="img" aria-labelledby="hac-method-t hac-method-d" font-family="inherit" font-size="13" fill="#0b1b33">
+<title id="hac-method-t">How a hazardous area classification is carried out, from sources of release to equipment selection</title>
+<desc id="hac-method-d">Top row, left to right: list the sources of release (flanges, seals, vents, drains and sample points); give each a grade of release (continuous, primary or secondary) and a release rate; assess the ventilation (its degree of dilution and its availability); and read the zone type from the zone table. The path then drops to the zone extent, set by release rate, gas density and lower flammable limit, moves left to equipment selection (protection level, gas group, temperature class and ambient rating), and left again to the zone drawings and the source schedule. The last box keeps the classification current: any change to the plant or its ventilation sends the work back to the source list. A bar along the bottom says the design aim is mostly the lowest zone or non-hazardous.</desc>
+<defs>
+<marker id="hac-method-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0054a2"/></marker>
+</defs>
+<text x="10" y="24" font-weight="650">From sources of release to the equipment on the zone drawing</text>
+<g fill="none" stroke="#0054a2" stroke-width="2.5" stroke-linejoin="round">
+<path d="M170 85H198" marker-end="url(#hac-method-ar)"/>
+<path d="M360 85H388" marker-end="url(#hac-method-ar)"/>
+<path d="M550 85H578" marker-end="url(#hac-method-ar)"/>
+<path d="M660 120V168" marker-end="url(#hac-method-ar)"/>
+<path d="M580 205H552" marker-end="url(#hac-method-ar)"/>
+<path d="M390 205H362" marker-end="url(#hac-method-ar)"/>
+<path d="M200 205H172" marker-end="url(#hac-method-ar)"/>
+<path d="M90 170V122" marker-end="url(#hac-method-ar)"/>
+</g>
+<g fill="#eaf2fa" stroke="#0054a2" stroke-width="2">
+<rect x="10" y="50" width="160" height="70" rx="8"/>
+<rect x="200" y="50" width="160" height="70" rx="8"/>
+<rect x="390" y="50" width="160" height="70" rx="8"/>
+<rect x="580" y="50" width="160" height="70" rx="8"/>
+<rect x="580" y="170" width="160" height="70" rx="8"/>
+<rect x="390" y="170" width="160" height="70" rx="8"/>
+<rect x="200" y="170" width="160" height="70" rx="8"/>
+</g>
+<rect x="10" y="170" width="160" height="70" rx="8" fill="#ffffff" stroke="#0054a2" stroke-width="2"/>
+<rect x="10" y="258" width="730" height="32" rx="8" fill="#ffffff" stroke="#6f8f1c" stroke-width="2" stroke-dasharray="6 4"/>
+<g text-anchor="middle" font-weight="650">
+<text x="90" y="78">Sources of release</text>
+<text x="280" y="78">Grade and rate</text>
+<text x="470" y="78">Ventilation</text>
+<text x="660" y="78">Zone type</text>
+<text x="660" y="198">Zone extent</text>
+<text x="470" y="198">Equipment selection</text>
+<text x="280" y="198">Drawings, schedule</text>
+<text x="90" y="198">Keep it current</text>
+<text x="375" y="279">Design aim: mostly the lowest zone or non-hazardous</text>
+</g>
+<g text-anchor="middle" font-size="12" fill="#33415c">
+<text x="90" y="98">Flanges, seals, vents,</text>
+<text x="90" y="112">drains, sample points</text>
+<text x="280" y="98">Continuous, primary</text>
+<text x="280" y="112">or secondary</text>
+<text x="470" y="98">Degree of dilution</text>
+<text x="470" y="112">and availability</text>
+<text x="660" y="98">Read from the</text>
+<text x="660" y="112">zone table</text>
+<text x="660" y="218">Release rate, density</text>
+<text x="660" y="232">and flammable limit</text>
+<text x="470" y="218">Protection level, group,</text>
+<text x="470" y="232">class and ambient</text>
+<text x="280" y="218">Plan, elevation and</text>
+<text x="280" y="232">one row per source</text>
+<text x="90" y="218">Plant or ventilation</text>
+<text x="90" y="232">change?</text>
+</g>
+<g font-size="12" font-weight="650" fill="#6f8f1c" text-anchor="start">
+<text x="98" y="150">Yes: classify again</text>
+</g>
+</svg>
+</div>
+<figcaption>The method for one area. The step most often skipped is the last: a new flange, a moved vent or a fan taken out of service changes the zones, and the drawings that equipment is bought against.</figcaption>
+</figure>
+
+1. **List the sources of release.** Every flange, seal, valve stem, vent, drain, sample point and relief outlet that can release flammable material, read from the P&IDs and the way the plant is operated.
+2. **Give each a grade and a release rate.** A continuous grade releases continuously or for long periods; a primary grade periodically or occasionally in normal operation; a secondary grade not in normal operation, and only rarely and briefly if it does.
+3. **Assess the ventilation.** Two things count: the degree of dilution (high, medium or low), which compares the release with the air movement around it, and the availability (good, fair or poor), which asks how reliably that air movement is there.
+4. **Read the zone type** from Table D.<span data-nofact>1</span> of the standard, shown in the next section.
+5. **Work out the extent:** the distance at which the release dilutes below its lower flammable limit. It depends on the release rate, the gas density, the ventilation and whether the area is open, sheltered or enclosed.
+
+The standard gives methods for release rates, dilution and hazard distances. API RP <span data-nofact>505</span> follows the same source of release method and also gives typical classification figures for common situations, such as a heavier-than-air source near grade or a compressor shelter, plus a release rate matrix for hazard radii. Typical figures are quicker but can be larger: in one published ethanol storage study, the IEC calculation gave a Zone <span data-nofact>2</span> of <span data-nofact>3 m</span>, while the NFPA <span data-nofact>497</span> figure for the same case reached <span data-nofact>7.62 m</span>.
+
+## How do ventilation and dilution change the zone?
+
+The grade of release only gives the usual zone; ventilation decides the actual one. With medium dilution and good availability, continuous, primary and secondary grades give Zone <span data-nofact>0</span>, <span data-nofact>1</span> and <span data-nofact>2</span>. High dilution lowers the zone, sometimes to negligible extent, and low dilution raises it. IEC <span data-nofact>60079-10-1</span> Table D.<span data-nofact>1</span> sets every combination.
+
+| Grade of release | High dilution, good availability | High dilution, fair | High dilution, poor | Medium dilution, good | Medium dilution, fair | Medium dilution, poor | Low dilution, any availability |
+|---|---|---|---|---|---|---|---|
+| Continuous | Non-hazardous (Zone <span data-nofact>0</span> NE) | Zone <span data-nofact>2</span> (Zone <span data-nofact>0</span> NE) | Zone <span data-nofact>1</span> (Zone <span data-nofact>0</span> NE) | Zone <span data-nofact>0</span> | Zone <span data-nofact>0</span> + Zone <span data-nofact>2</span> | Zone <span data-nofact>0</span> + Zone <span data-nofact>1</span> | Zone <span data-nofact>0</span> |
+| Primary | Non-hazardous (Zone <span data-nofact>1</span> NE) | Zone <span data-nofact>2</span> (Zone <span data-nofact>1</span> NE) | Zone <span data-nofact>2</span> (Zone <span data-nofact>1</span> NE) | Zone <span data-nofact>1</span> | Zone <span data-nofact>1</span> + Zone <span data-nofact>2</span> | Zone <span data-nofact>1</span> + Zone <span data-nofact>2</span> | Zone <span data-nofact>1</span> or Zone <span data-nofact>0</span> |
+| Secondary | Non-hazardous (Zone <span data-nofact>2</span> NE) | Non-hazardous (Zone <span data-nofact>2</span> NE) | Zone <span data-nofact>2</span> | Zone <span data-nofact>2</span> | Zone <span data-nofact>2</span> | Zone <span data-nofact>2</span> | Zone <span data-nofact>1</span> and even Zone <span data-nofact>0</span> |
+
+Source: IEC <span data-nofact>60079-10-1</span> Table D.<span data-nofact>1</span>, as reproduced in the PCIC Europe <span data-nofact>2026</span> tutorial and in Susilowati and Lestari (<span data-nofact>2023</span>), which match cell for cell. A “+” means “surrounded by”: Zone <span data-nofact>0</span> + Zone <span data-nofact>2</span> is a small Zone <span data-nofact>0</span> inside a larger Zone <span data-nofact>2</span> that covers the time when ventilation fails. NE marks a zone of negligible extent, which can be treated as non-hazardous only when the conditions the standard sets for it are met and recorded.
+
+In open air, availability also depends on gas density. For open-air releases, the PCIC tutorial takes availability as good for gases lighter than air (relative density below <span data-nofact>0.8</span>) and fair for heavier ones (relative density of <span data-nofact>1.2</span> or more). That is why the gas data in the next section matters before any zone is drawn.
+
+## Which gas properties decide the zone and the equipment?
+
+Four properties of the gas do most of the work. Relative density decides whether a release rises or collects in pits and trenches. The lower flammable limit sets how far it must dilute. The autoignition temperature sets the temperature class, and the gas group sets which equipment groups are allowed. The values below are from IEC <span data-nofact>60079-20-1</span>.
+
+| Gas | Relative density (air = <span data-nofact>1</span>) | Lower flammable limit, % by volume | Autoignition temperature | Temperature class | Gas group | Open-air availability (PCIC rule) |
+|---|---|---|---|---|---|---|
+| Methane | <span data-nofact>0.55</span> | <span data-nofact>4.4</span> | <span data-nofact>600 °C</span> | <span data-nofact>T1</span> | IIA | Good: lighter than air |
+| Ethylene | <span data-nofact>0.97</span> | <span data-nofact>2.3</span> | <span data-nofact>440 °C</span> | <span data-nofact>T2</span> | IIB | Between the two limits: assess |
+| Propane | <span data-nofact>1.56</span> | <span data-nofact>1.7</span> | <span data-nofact>450 °C</span> | <span data-nofact>T2</span> | IIA | Fair: heavier than air |
+| Hydrogen sulfide | <span data-nofact>1.19</span> | <span data-nofact>4.0</span> | <span data-nofact>260 °C</span> | <span data-nofact>T3</span> | IIB | Between the two limits: assess |
+| Hydrogen | <span data-nofact>0.07</span> | <span data-nofact>4.0</span> | <span data-nofact>560 °C</span> | <span data-nofact>T1</span> | IIC | Good: lighter than air |
+
+Sources: IS/IEC <span data-nofact>60079-20-1</span>:<span data-nofact>2010</span> data tables (methane’s relative density is printed on its firedamp entry, the same gas); last column, the PCIC tutorial’s open-air rule of below <span data-nofact>0.8</span> and <span data-nofact>1.2</span> or more.
+
+Three things in this table catch projects out:
+
+- **Propane is <span data-nofact>T2</span>, not <span data-nofact>T1</span>.** Class <span data-nofact>T1</span> needs an autoignition temperature above <span data-nofact>450 °C</span>, and the standard gives propane exactly <span data-nofact>450 °C</span>. Other publishers print slightly different figures for the same gas, so the classification report should name its data source.
+- **Hydrogen sulfide is the lowest here.** At <span data-nofact>260 °C</span> it needs <span data-nofact>T3</span> equipment, and its relative density of <span data-nofact>1.19</span> sits just below the heavier-than-air limit, so its open-air availability has to be argued, not assumed.
+- **Mixtures need a stated basis.** The PCIC tutorial’s worksheet rated a dehydration plant gas of <span data-nofact>60%</span> methane with <span data-nofact>13.5%</span> hydrogen sulfide as IIA and <span data-nofact>T1</span>, from a mole-weight average of ignition temperatures. That is an estimate, not a measured value. Rating the stream by its lowest-ignition component, here hydrogen sulfide at IIB and <span data-nofact>T3</span>, or by a test, is the cautious choice. Whichever basis is used belongs in the report.
+
+## What goes into and comes out of a hazardous area classification study?
+
+A hazardous area classification study takes in the process design, the gas data, the layout and the way the plant is run, and gives back a substance list, a source of release schedule and zone drawings. The site owner is responsible for having it done, by competent people, and the electrical and instrument teams design to its drawings.
+
+Inputs:
+
+- The P&IDs, with every potential release point identified.
+- Process data for each stream: composition, operating pressure and temperature, and whether it is gas, liquid above its flash point, or flashing.
+- Gas data: lower flammable limit, relative density, autoignition temperature and gas group, with the source named.
+- Layout, building drawings and the ventilation design for enclosed areas such as analyser houses and compressor shelters.
+- Operating and maintenance practice, such as routine sampling, draining and pig launching, which creates releases the P&IDs do not show.
+
+Outputs, in the form the PCIC tutorial’s IEC worksheets use:
+
+- **Flammable substance list:** each stream with its composition, flammable limits, ignition temperature, gas group and temperature class.
+- **Source of release schedule:** one row per source, with its grade, release rate, operating conditions, ventilation type, degree of dilution, availability, zone type and extent, and the code or clause used.
+- **Zone drawings:** plans, and elevations where zones extend upward, drawn to scale, with each zone’s dimensions from its source, the gas group and temperature class, pits and trenches where heavy vapour can collect, and a revision, date and the name of the person who classified it.
+
+IEC <span data-nofact>60079-10-1</span> requires the people doing the classification to be competent. IEC <span data-nofact>60079-14</span> then lists the classification documents, with the temperature class and equipment group, among the records an Ex installation must keep.
+
+## How do zones drive equipment selection?
+
+Each zone sets the minimum equipment protection level (EPL) for anything electrical installed there, under IEC <span data-nofact>60079-14</span>. The gas group, the temperature class and the certified ambient range then narrow the choice, so a zone drawing turns directly into the specification for every motor, light, junction box and instrument.
+
+| Zone | Gas atmosphere | Usual grade of release (medium dilution, good availability) | Equipment protection level |
+|---|---|---|---|
+| Zone <span data-nofact>0</span> | Present continuously, for long periods or frequently | Continuous | Ga |
+| Zone <span data-nofact>1</span> | Likely occasionally in normal operation | Primary | Gb or Ga |
+| Zone <span data-nofact>2</span> | Not likely in normal operation, short if it occurs | Secondary | Gc, Gb or Ga |
+
+IECEx’s overview of the <span data-nofact>2024</span> edition of IEC <span data-nofact>60079-14</span> lists the rest of the selection rules:
+
+- **Gas group.** A IIA area may use equipment marked II, IIA, IIB or IIC; a IIB area II, IIB or IIC; a IIC area only II or IIC. IIC covers the most easily ignited gases, such as hydrogen.
+- **Temperature class.** The equipment’s class must be the one the gas needs or a stricter one, so its hottest surface stays below the gas’s autoignition temperature.
+- **Ambient temperature.** Equipment with no ambient range in its marking is only intended for minus <span data-nofact>20 °C</span> to <span data-nofact>40 °C</span>. Where the site’s design ambient goes above <span data-nofact>40 °C</span>, every Ex item needs a marked range that covers it.
+
+| Temperature class the gas needs | Gas autoignition temperature (IEC <span data-nofact>60079-20-1</span> Table <span data-nofact>1</span>) | Equipment classes allowed | Maximum surface temperature of that class |
+|---|---|---|---|
+| <span data-nofact>T1</span> | Above <span data-nofact>450 °C</span> | <span data-nofact>T1</span> to <span data-nofact>T6</span> | <span data-nofact>450 °C</span> |
+| <span data-nofact>T2</span> | Above <span data-nofact>300 °C</span>, up to <span data-nofact>450 °C</span> | <span data-nofact>T2</span> to <span data-nofact>T6</span> | <span data-nofact>300 °C</span> |
+| <span data-nofact>T3</span> | Above <span data-nofact>200 °C</span>, up to <span data-nofact>300 °C</span> | <span data-nofact>T3</span> to <span data-nofact>T6</span> | <span data-nofact>200 °C</span> |
+| <span data-nofact>T4</span> | Above <span data-nofact>135 °C</span>, up to <span data-nofact>200 °C</span> | <span data-nofact>T4</span> to <span data-nofact>T6</span> | <span data-nofact>135 °C</span> |
+| <span data-nofact>T5</span> | Above <span data-nofact>100 °C</span>, up to <span data-nofact>135 °C</span> | <span data-nofact>T5</span> and <span data-nofact>T6</span> | <span data-nofact>100 °C</span> |
+| <span data-nofact>T6</span> | Above <span data-nofact>85 °C</span>, up to <span data-nofact>100 °C</span> | <span data-nofact>T6</span> only | <span data-nofact>85 °C</span> |
+
+Sources: IS/IEC <span data-nofact>60079-20-1</span> Table <span data-nofact>1</span> for the ranges; IECEx overview of IEC <span data-nofact>60079-14</span>:<span data-nofact>2024</span> for the classes allowed; TÜV SÜD for the maximum surface temperatures. Worked for hydrogen sulfide: its <span data-nofact>260 °C</span> is above <span data-nofact>200 °C</span> but not above <span data-nofact>300 °C</span>, so it needs <span data-nofact>T3</span>, and a <span data-nofact>T3</span> surface at its <span data-nofact>200 °C</span> limit is still <span data-nofact>60 °C</span> below the gas’s ignition point.
+
+Every Ex device bought, its certificate and its installation method then trace back to the zone drawing. A late change to a zone boundary after equipment is ordered can mean replacing motors, junction boxes, lighting and instruments, so classification is one of the earliest electrical deliverables on a project.
+
+## Where do projects commonly go wrong?
+
+Most classification errors come from shortcuts: zone extents copied from another plant, enclosed shelters treated like open areas, small sources such as drains and vents left off the list, heavy gases forgotten in pits, and drawings not updated after the design changes. Each one either leaves ignition sources where gas collects or buys protection nobody needed. The patterns:
+
+- **Classifying by habit.** Copying zone extents from a previous plant without checking release rates and ventilation either wastes money or misses hazards.
+- **Ignoring enclosed areas.** Analyser houses and compressor shelters often rely on forced ventilation, and the availability of that ventilation, including what happens when a fan stops, decides the zone.
+- **Forgetting drains, vents and low points.** Open drain hubs, tank vents and sample points are easy to leave off the source list, and propane or other heavier-than-air gases can flow into pits and trenches below grade.
+- **Wrong gas data.** A temperature class taken from the main component instead of the actual stream, or an autoignition temperature with no named source.
+- **No update after changes.** IEC <span data-nofact>60079-10-1</span> warns that a change to equipment or operating procedures made without those responsible for the classification can invalidate it. A new flange, a relocated vent or a ventilation change alters the zones, and the drawings must be revised before construction.
+
+Many operators also add their own company standards on top of IEC or API practice. Saudi Aramco’s own electrical area classification standard, for example, is written as a set of modifications to the API recommended practice. The project specification should name which document governs before the study starts.
+
+Brillante Engineers lists <span data-src="S2">Electrical</span> and <span data-src="S2">Instrumentation & Control</span> among its engineering disciplines; see [electrical engineering](/services/electrical-engineering/) and [instrumentation and control engineering](/services/instrumentation-control-engineering/). A classification started during [FEED](/news/feed-or-detailed-engineering/) gives procurement zone drawings before the first Ex order. Sour gas plants such as an [amine sweetening unit](/news/amine-sweetening-unit-design/) are where the hydrogen sulfide rows above decide real purchases. The method, the governing code, the gas data source and the ventilation assumptions belong in the kickoff minutes, because every Ex certificate bought later depends on them.
+
+## Frequently asked questions
+
+### What is the difference between Zone <span data-nofact>0</span>, Zone <span data-nofact>1</span> and Zone <span data-nofact>2</span>?
+
+Under IEC <span data-nofact>60079-10-1</span>, Zone <span data-nofact>0</span> has an explosive gas atmosphere continuously, for long periods or frequently, Zone <span data-nofact>1</span> is likely to have one occasionally in normal operation, and Zone <span data-nofact>2</span> is not likely to have one in normal operation and only briefly if it does.
+
+### How does ventilation change the zone?
+
+Table D.<span data-nofact>1</span> of IEC <span data-nofact>60079-10-1</span> combines the grade of release with the degree of dilution and the availability of ventilation. With medium dilution and good availability, continuous, primary and secondary sources give Zone <span data-nofact>0</span>, Zone <span data-nofact>1</span> and Zone <span data-nofact>2</span>. High dilution can lower the zone or make it negligible; low dilution makes it more severe.
+
+### Which standard covers hazardous area classification?
+
+IEC <span data-nofact>60079-10-1</span> is the international standard for gas atmospheres. API RP <span data-nofact>505</span> applies the same three-zone system to petroleum facilities in American practice, and IEC <span data-nofact>60079-10-1</span> lists API RP <span data-nofact>505</span>, NFPA <span data-nofact>497</span> and EI <span data-nofact>15</span> as industry codes that may be used where they fit. Many operators also add their own company standards on top.
+
+### What equipment can be used in Zone <span data-nofact>1</span>?
+
+Under IEC <span data-nofact>60079-14</span>, Zone <span data-nofact>1</span> needs equipment with protection level Gb or Ga. It must also suit the gas group and carry a temperature class whose maximum surface temperature stays below the gas’s autoignition temperature, and an ambient rating that covers the site.
+
+### What temperature class does hydrogen sulfide need?
+
+IEC <span data-nofact>60079-20-1</span> gives hydrogen sulfide an autoignition temperature of <span data-nofact>260 °C</span>, which places it in temperature class <span data-nofact>T3</span> and gas group IIB. Equipment marked <span data-nofact>T3</span>, <span data-nofact>T4</span>, <span data-nofact>T5</span> or <span data-nofact>T6</span> is suitable, because a <span data-nofact>T3</span> surface stays at <span data-nofact>200 °C</span> or below.
+
 ## What a good pressure vessel calculation package contains
 URL: https://www.brillante-engineers.com/news/pressure-vessel-calculation-package-pv-elite/
 Date: 2026-12-16
@@ -527,7 +754,7 @@ Under UCS-<span data-nofact>66</span>, whether a carbon steel part needs impact 
 
 Vessel design normally flows from the process data sheet to a mechanical data sheet, then to the calculation package and fabrication drawings. On EPC projects, the vendor may produce the final calculations, with the engineering contractor reviewing them. In both cases, nozzle loads, wind and seismic data and process conditions must be fixed early, or the calculations will be repeated.
 
-Brillante Engineers lists <span data-src="S2">pressure vessels</span> among the individual equipment it provides multidisciplinary engineering for, which includes [mechanical engineering](/services/mechanical-engineering/), and <span data-src="S2">PV Elite</span> among its software. A calculation package that states its design basis, names its controlling element and traces every input to a source gives the reviewer and the inspector what they need. Vessels for gas plants, such as the contactors in [TEG gas dehydration](/news/teg-gas-dehydration-design/), follow the same package.
+Brillante Engineers lists <span data-src="S2">pressure vessels</span> among the individual equipment it provides multidisciplinary engineering for, which includes [mechanical engineering](/services/mechanical-engineering/), and <span data-src="S2">PV Elite</span> among its software. A calculation package that states its design basis, names its controlling element and traces every input to a source gives the reviewer and the inspector what they need. Vessels for gas plants, such as the contactors in [TEG gas dehydration](/news/teg-gas-dehydration-design/), follow the same package. The instruments and junction boxes later mounted on them are chosen from the plant’s [hazardous area classification](/news/hazardous-area-classification-zones-explained/).
 
 ## Frequently asked questions
 
