@@ -323,6 +323,232 @@ URL: https://www.brillante-engineers.com/projects/
 - Wellheads and Flowlines: Engineering for wellheads and the flowlines that carry production to the processing facilities.
 - Oil Trunk Lines: Engineering for oil trunk lines connecting production areas.
 
+## Fired heater engineering basics for operators
+URL: https://www.brillante-engineers.com/news/fired-heater-engineering-basics/
+Date: 2026-12-18
+
+A fired heater burns fuel in a refractory-lined box to heat a process fluid flowing through tubes. Three topics decide whether it runs safely and efficiently: draft, flames, and tube metal temperature. Those three, the API standards behind them and a handful of operating numbers cover most of what an operator or engineer needs to judge a heater design or a heater in trouble.
+
+**Key points**
+
+- API <span data-nofact>560</span> covers the fired heater, API <span data-nofact>530</span> its tube thickness and API RP <span data-nofact>535</span> its burners.
+- Draft must stay slightly negative at the arch at maximum firing, about <span data-nofact>0.05 to 0.10 inches of water</span> in operation. Too little and too much are both dangerous.
+- Best practice for process furnaces on clean gas is <span data-nofact>2 to 3%</span> stack oxygen and a stack near <span data-nofact>150 °C</span>.
+- Each <span data-nofact>20 °C</span> off the stack temperature is worth about one point of efficiency on natural gas.
+- Flames must not touch tubes, refractory or each other, and tube life is set by metal temperature.
+
+## What are the main parts of a fired heater?
+
+A fired heater has a radiant section where burners fire and tubes line the walls, a shield bank above it, a convection section that recovers heat from the flue gas, and a stack with a damper. In Garg’s words, the heat released by burning fuel is transferred to fluids in tubular coils within an internally insulated enclosure.
+
+- **Radiant section (firebox).** Burners fire into it and tubes line its walls. Heat reaches the tubes mainly by radiation from the flame and hot gas.
+- **Shield or shock tubes.** The first rows above the radiant section, which take both radiant and convective heat and so see the highest flux in the convection bank.
+- **Convection section.** A bank of tubes, often finned or studded, that recovers heat from flue gas leaving the firebox.
+- **Stack, breeching and damper.** These carry flue gas away and, in natural draft heaters, create the draft.
+
+A common preliminary design figure is that roughly <span data-nofact>70%</span> of the absorbed duty goes to the radiant section, refined once the thermal rating is done. Radiant heat transfer depends on gas temperature to the fourth power minus tube wall temperature to the fourth power, so firebox temperature dominates. A coked tube runs a hotter wall, which is why it absorbs less heat while running hotter.
+
+## Which type of fired heater fits which duty?
+
+Small and medium duties, such as charge heaters, reboilers and hot oil heaters, typically use a vertical cylindrical heater because it needs little plot and simple steel. Larger crude and vacuum duties move to box or twin-cell heaters, and high-severity cracking and reforming use wall or down-fired boxes for an even flux.
+
+| Configuration | Layout | Strength | Limitation | Typical service |
+|---|---|---|---|---|
+| Vertical cylindrical | Vertical tubes in a circle, burners on the floor firing upward | Small plot, low cost, simple structure | Tubes heated from one side; height-to-diameter is limited | Charge heaters, reboilers, hot oil |
+| Cabin | Tubes on sloped hip walls, floor burners | Compact, flexible tube layout | Complex refractory shape, largely one-sided heating | Small process and packaged heaters |
+| Box or twin-cell | Rectangular cells, wall or floor burners | Large duty in one structure, more flux options | Large footprint, more steel, harder draft balance | Large charge heaters, crude and vacuum |
+| Terrace wall or down-fired | Burners on a ledge or roof firing along the wall | Very even flux for high severity | Complex, costly, sensitive to flame pattern | Steam cracking, reforming |
+
+Source: the IEPTC encyclopedia's configuration table, condensed. Two limits come up in every design review of a vertical cylindrical heater. IEPTC gives a height-to-inside-diameter ratio of <span data-nofact>2.75</span> as a commonly applied maximum, and a volumetric heat release ceiling of <span data-nofact>16,000 Btu/h per cubic foot</span> of firebox, about <span data-nofact>166 kW/m³</span>. The Esteem Projects worked examples check against the same <span data-nofact>16,000</span> figure.
+
+## Which standards apply to fired heater design?
+
+For refinery and similar service, three API documents do most of the work: API Standard <span data-nofact>560</span> for the heater itself, API Standard <span data-nofact>530</span> for tube wall thickness and remaining life, and API RP <span data-nofact>535</span> for burners. Smaller heaters in gas plants and pipelines need their design basis named in the project specification.
+
+- **API Standard <span data-nofact>560</span>** covers design, materials, fabrication, inspection, testing and erection of fired heaters, air preheaters, fans and burners for general refinery service. It does not cover steam reformers or pyrolysis furnaces.
+- **API Standard <span data-nofact>530</span>** gives the method for calculating the required wall thickness of heater tubes and fittings, for corrosive and non-corrosive service, including creep at high temperature. Its Annex A describes a way to estimate remaining tube life.
+- **API RP <span data-nofact>535</span>** guides burner selection and evaluation, where the heater design interacts with the burner.
+
+Gas plants, pipelines and production facilities often use smaller heaters, such as glycol reboilers, hot oil heaters and line heaters. Indirect fired line heaters were long built to API Specification <span data-nofact>12K</span>, which API's catalog now lists as a historical publication, so the project specification has to name the design basis. The principles below still apply.
+
+## Why does draft matter so much?
+
+Draft is the negative pressure inside the heater relative to outside. It pulls combustion air in through the burners and keeps hot gas from leaking out. The arch, at the top of the radiant section, has the highest pressure inside the heater, so draft is controlled there.
+
+<figure class="flow">
+<div class="flow__scroll" tabindex="0" role="region" aria-label="Fired heater draft profile diagram">
+<svg viewBox="0 0 680 450" width="100%" role="img" aria-labelledby="fh-draft-t fh-draft-d" font-family="inherit" font-size="13" fill="#0b1b33">
+<title id="fh-draft-t">Draft profile of a natural draft fired heater</title>
+<desc id="fh-draft-d">Side view of a natural draft heater: burners on the floor, the radiant section, the arch, the convection section, the stack damper and the stack. Beside it, a line shows the pressure inside the heater against atmospheric pressure. The floor has more draft than the arch. The arch has the highest pressure inside the heater and is the control point. Pressure falls again through the convection bank and across the damper, and the stack brings it back to atmospheric at the stack tip. The whole line stays below atmospheric.</desc>
+<defs>
+<marker id="fh-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#33415c"/></marker>
+</defs>
+<g stroke="#33415c" stroke-width="1" stroke-dasharray="3 5" fill="none">
+<path d="M166 30H476M192 150H476M222 210H476M222 390H476M166 108H476"/>
+</g>
+<path d="M470 28V418" stroke="#0b1b33" stroke-width="1.5"/>
+<g fill="#eaf2fa" stroke="#0054a2" stroke-width="2">
+<rect x="138" y="30" width="24" height="102"/>
+<path d="M70 150L138 130H162L190 150z"/>
+<rect x="70" y="150" width="120" height="60"/>
+<rect x="40" y="210" width="180" height="180"/>
+</g>
+<g stroke="#33415c" stroke-width="3">
+<path d="M52 222V378M60 222V378M200 222V378M208 222V378"/>
+</g>
+<g fill="none" stroke="#33415c" stroke-width="1.5">
+<circle cx="90" cy="192" r="6"/><circle cx="110" cy="192" r="6"/><circle cx="130" cy="192" r="6"/><circle cx="150" cy="192" r="6"/><circle cx="170" cy="192" r="6"/>
+</g>
+<g fill="#6f8f1c">
+<path d="M88 388C88 366 95 352 95 336C95 352 102 366 102 388z"/>
+<path d="M123 388C123 366 130 352 130 336C130 352 137 366 137 388z"/>
+<path d="M158 388C158 366 165 352 165 336C165 352 172 366 172 388z"/>
+</g>
+<path d="M140 112L160 104" stroke="#0b1b33" stroke-width="3"/>
+<path d="M320 390L450 210L390 150L380 114L340 104L470 30" fill="none" stroke="#0054a2" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="450" cy="210" r="5" fill="#0054a2"/>
+<circle cx="320" cy="390" r="5" fill="#0054a2"/>
+<text x="130" y="172" text-anchor="middle" font-size="12" font-weight="650">Convection</text>
+<text x="130" y="290" text-anchor="middle" font-weight="650">Radiant</text>
+<text x="130" y="306" text-anchor="middle" font-weight="650">section</text>
+<text x="130" y="410" text-anchor="middle">Burners</text>
+<text x="132" y="60" text-anchor="end">Stack</text>
+<text x="132" y="112" text-anchor="end">Damper</text>
+<text x="226" y="204">Arch</text>
+<text x="226" y="406">Floor</text>
+<text x="470" y="20" text-anchor="middle" font-weight="650">Atmospheric</text>
+<text x="482" y="44">Stack tip: back</text>
+<text x="482" y="60">to atmospheric</text>
+<text x="482" y="104">Damper: sets</text>
+<text x="482" y="120">the arch draft</text>
+<text x="482" y="146">Convection bank:</text>
+<text x="482" y="162">friction loss</text>
+<text x="482" y="206" font-weight="650">Arch: highest pressure,</text>
+<text x="482" y="222" font-weight="650">the control point</text>
+<text x="482" y="386">Floor: more draft,</text>
+<text x="482" y="402">burners draw air in</text>
+<path d="M462 428H300" stroke="#33415c" stroke-width="1.5" marker-end="url(#fh-ar)"/>
+<text x="381" y="446" text-anchor="middle" font-size="12">More draft (further below atmospheric)</text>
+<path d="M520 432H548" stroke="#0054a2" stroke-width="3"/>
+<text x="554" y="436" font-size="12">Pressure inside</text>
+</svg>
+</div>
+<figcaption>Draft profile of a natural draft fired heater, drawn after the typical profiles published by Furnace Improvements. It shows the shape only: real values come from the heater's own draft calculation at design and maximum firing.</figcaption>
+</figure>
+
+API <span data-nofact>560</span> describes four draft arrangements:
+
+| Draft type | How air and flue gas move | Typical note |
+|---|---|---|
+| Natural draft | Stack alone pulls air in and flue gas out | No fans; draft depends on stack height and flue gas temperature |
+| Forced draft | Fan pushes combustion air to the burners | Better air control; the firebox must still stay below atmospheric |
+| Induced draft | Fan pulls flue gas out of the heater | Used where the stack alone cannot give enough draft |
+| Balanced draft | Both fans, usually with an air preheater | Finest control of air and draft; the air preheater brings the efficiency; most equipment to maintain |
+
+The IEPTC summary of design practice notes that the stack is sized to hold a slightly negative pressure, about <span data-nofact>0.10 inches of water</span>, at the arch at <span data-nofact>120%</span> of burner release, design excess air and maximum ambient temperature. The firebox gains draft with height, about <span data-nofact>0.1 inches of water per 10 feet</span> of box height according to Garg, so the floor of a tall vertical cylindrical heater reads <span data-nofact>0.3 to 0.7 inches</span>. Both failure directions are dangerous:
+
+- **Too little draft or positive pressure:** hot gas escapes through peepholes and casing joints, overheating steel and risking burns to people nearby. A fouled convection bank can push the arch positive.
+- **Too much draft:** extra air leaks in, wasting fuel and raising NOx.
+
+In a natural draft heater the stack damper and the burner air registers are set together: closing the damper reduces draft, while closing the registers cuts air but raises draft. Operators should see draft at the floor and the arch, and excess oxygen, on their control screen. Draft and oxygen trips are part of the [instrumentation and control](/services/instrumentation-control-engineering/) design.
+
+## What numbers should a fired heater run at?
+
+A process fired heater on clean fuel gas should hold a slightly negative arch draft, about <span data-nofact>2 to 3%</span> stack oxygen, and a stack temperature as low as the fuel's acid dew point allows. Best practice published for Singapore's regulator puts the stack near <span data-nofact>150 °C</span> and efficiency at <span data-nofact>92%</span>. The table gathers the figures engineers look up most.
+
+| Parameter | Typical value | Metric equivalent | Source |
+|---|---|---|---|
+| Draft at the arch, in operation | <span data-nofact>0.05 to 0.10 in</span> water column, negative | About <span data-nofact>1.3 to 2.5 mm</span> water column | API RP <span data-nofact>535</span> wording, reproduced in the Furnace Improvements sheet; Garg (<span data-nofact>2004</span>) |
+| Stack sizing case | <span data-nofact>0.10 in</span> negative at the arch at <span data-nofact>120%</span> burner release, design excess air, maximum ambient | About <span data-nofact>2.5 mm</span> | IEPTC; Esteem Projects |
+| Draft gain in the radiant box | About <span data-nofact>0.1 in per 10 ft</span> of height | About <span data-nofact>2.5 mm per 3 m</span> | Garg (<span data-nofact>2004</span>); Digital Refining |
+| Draft at the floor, tall vertical cylindrical heater | <span data-nofact>0.3 to 0.7 in</span> | About <span data-nofact>7.6 to 17.8 mm</span> | Garg (<span data-nofact>2004</span>) |
+| Excess air, fuel gas | <span data-nofact>10%</span> target (NEA); <span data-nofact>15%</span> for gas fired process furnaces (Digital Refining, after API RP <span data-nofact>535</span>) | Not applicable | NEA guide; Digital Refining |
+| Excess air, fuel oil | <span data-nofact>15%</span> for oil or mixed firing (NEA); <span data-nofact>20 to 25%</span> for liquid fuels (Digital Refining) | Not applicable | NEA guide; Digital Refining |
+| Stack oxygen, process furnaces | <span data-nofact>2.0 to 3.0%</span> best practice | Not applicable | NEA guide |
+| Stack temperature, best practice, clean gas | About <span data-nofact>150 °C</span> | About <span data-nofact>300 °F</span> | NEA guide |
+| Thermal efficiency, best practice, clean gas | <span data-nofact>92%</span> | Not applicable | NEA guide |
+| Volumetric heat release, commonly applied ceiling | <span data-nofact>16,000 Btu/h ft³</span> of firebox | About <span data-nofact>166 kW/m³</span> | IEPTC; Esteem Projects |
+| Average radiant flux, design target in a published worked example | <span data-nofact>10,000 to 12,000 Btu/h ft²</span> | About <span data-nofact>31.5 to 37.9 kW/m²</span> | Esteem Projects |
+
+Conversions: one inch of water is <span data-nofact>25.4 mm</span> of water, so <span data-nofact>0.05 and 0.10 in</span> are <span data-nofact>1.27 and 2.54 mm</span>, and <span data-nofact>0.3 and 0.7 in</span> are <span data-nofact>7.62 and 17.78 mm</span>. Ten feet is <span data-nofact>3.05 m</span>. One Btu/h ft² is <span data-nofact>3.155 W/m²</span> and one Btu/h ft³ is <span data-nofact>10.35 W/m³</span>. The NEA figures assume natural gas or clean fuel gas, and where fuel contains sulphur the guide keeps tube metal above the flue gas acid dew point, with a margin of typically up to <span data-nofact>20 °C</span>. That dew point, not the table, sets the real floor on stack temperature.
+
+## How much fuel do oxygen and stack temperature cost?
+
+On natural gas, a quick estimate published by Digital Refining is efficiency in percent equals <span data-nofact>100</span>, minus stack temperature in °C divided by <span data-nofact>20</span>, minus stack oxygen in percent divided by <span data-nofact>2</span>. It holds for oxygen below <span data-nofact>5%</span>. So every <span data-nofact>20 °C</span> of stack temperature, or every <span data-nofact>2%</span> of oxygen, costs about one point.
+
+A worked case for a gas fired heater with a stack at <span data-nofact>300 °C</span> and <span data-nofact>4%</span> oxygen:
+
+1. Excess air from oxygen, using the same source's conversion (excess air equals <span data-nofact>92</span> times oxygen, divided by <span data-nofact>21</span> minus oxygen): <span data-nofact>92 × 4 / 17 = 21.6%</span>. At <span data-nofact>2%</span> oxygen it is <span data-nofact>92 × 2 / 19 = 9.7%</span>.
+2. Efficiency today: <span data-nofact>100 − 300/20 − 4/2 = 100 − 15 − 2 = 83%</span>.
+3. Trim oxygen to <span data-nofact>2%</span> with the damper and registers: <span data-nofact>100 − 15 − 1 = 84%</span>. For the same duty, fuel falls by <span data-nofact>1 − 83/84</span>, about <span data-nofact>1.2%</span>.
+4. Add convection surface or an air preheater to reach a <span data-nofact>150 °C</span> stack: <span data-nofact>100 − 7.5 − 1 = 91.5%</span>. Against today, fuel falls by <span data-nofact>1 − 83/91.5</span>, about <span data-nofact>9.3%</span>.
+
+As a check against a real case, Ipieca reports an air preheater study that took a stack from <span data-nofact>260 °C</span> to <span data-nofact>140 °C</span> and fuel efficiency from <span data-nofact>83.8%</span> to <span data-nofact>89.4%</span>. The shortcut predicts <span data-nofact>120 / 20 = 6</span> points for that change; the study found <span data-nofact>5.6</span>. Treat the rule as a screening number and confirm any change with the heater's own rating.
+
+## What goes wrong with burners and flames?
+
+Flames go wrong when they grow too long, lean onto tubes or touch each other, usually because of damaged tips, closed air registers or too little draft. A typical process burner has an air register, a windbox, a refractory tile that shapes the flame, fuel tips and a pilot. The Singapore NEA guide notes that intersecting flames cause incomplete combustion.
+
+The same guide notes that flames touching refractory deposit combustion products that attack it. Flame impingement on a tube raises local metal temperature and, as IEPTC notes, speeds external oxidation, so it shortens tube life. IEPTC lists its usual causes as a flame too long or misaligned, a closed register, a damaged tip, or draft too low. The design-stage defence is adequate burner-to-tube clearance and flame length checked against vendor data at maximum firing. The operating defence is regular inspection through the peepholes.
+
+## How is tube metal temperature monitored?
+
+Tube life depends on metal temperature, so it is watched with tube skin thermocouples on the radiant tubes and with infrared surveys of the radiant section. Creep damage grows quickly once tubes run above their design metal temperature, and API <span data-nofact>530</span>'s design for long life assumes the temperature stays at or below that figure.
+
+Garg’s operating checklist is to check all tube skin temperatures frequently. Thermocouples give a trend per pass, but IEPTC notes that infrared monitoring of the whole radiant section beats a few thermocouples, because a hot spot can sit between them. A rising tube temperature at steady firing points to coking inside the tubes (see the table below).
+
+## What do the instruments show when a heater is in trouble?
+
+Most fired heater failures show up first as a trend on the control screen: tube temperature climbing at steady firing, draft drifting toward zero, or stack temperature rising at the same duty. Reading those trends early is cheaper than any repair. The IEPTC encyclopedia's failure table pairs each one with its usual cause and first response.
+
+| What the operator sees | Likely cause | First response |
+|---|---|---|
+| Tube metal temperature and pass pressure drop rising at steady firing | Coke building inside the tubes | Reduce firing and severity, rebalance passes, plan decoking |
+| Bright patch or hot spot on a tube | Flame impingement: long or misaligned flame, closed register, damaged tip, low draft | Adjust registers and draft, inspect the tips |
+| Draft at or above zero, hot casing, leaking peepholes | Damper or fan fault, blocked flue path, overfiring | Reduce firing, restore draft, trip if draft cannot be restored |
+| Stack temperature and convection draft loss rising at the same duty | Soot, ash or salts fouling the convection tubes | Soot blowing, water washing or steam lancing |
+| Low flow alarm on a pass with a fast tube temperature rise | Loss of process flow | Trip the burners on low flow; never restore flow into an overheated coil |
+| Tube bulging, bowing, growing diameter or heavy scale | Creep from running above design metal temperature | Trip and isolate, depressurise, review the temperature history |
+| Rumbling, a pressure pulse, flame out of a burner opening | Afterburning or puff-back: unburnt fuel lighting late after a flame failure or rich light-off | Trip, purge, find the cause before relighting |
+| Corrosion or leaks at the cold end of an air preheater | Flue gas cooled below its acid dew point | Raise the cold-end temperature, manage fuel sulphur, inspect and repair |
+
+The low flow trip deserves the same standing as flame failure. A tube is cooled only by the fluid inside it, so a pass held on reduced flow while the heater keeps firing can overheat in a very short time.
+
+## What should a fired heater design package include?
+
+A fired heater design package should let the owner check duty, heat flux, tube temperature, draft and safeguarding before anything is fabricated. For a new or revamped heater, ask for the data sheet, the thermal rating, the tube calculations, the draft profile, burner data and the trip philosophy, each traceable to the design case.
+
+- The API <span data-nofact>560</span> data sheet with duty, process conditions per pass, and design efficiency.
+- The thermal rating showing radiant and convection duties, average and peak heat flux, and maximum tube metal temperature per section.
+- Tube thickness calculations to API <span data-nofact>530</span> with the design life and corrosion allowance used.
+- The draft profile at design and maximum firing, with the stack sized for the arch draft case above.
+- Burner data sheets with flame dimensions, excess air and turndown.
+- The safeguarding philosophy: low flow trips per pass, flame failure, high stack temperature, and fuel gas pressure limits.
+
+Brillante Engineers lists <span data-src="S2">fired heaters</span> among the individual equipment it provides engineering services for, alongside the [process engineering](/services/process-engineering/) that sets the duty and the [mechanical engineering](/services/mechanical-engineering/) behind the equipment. The heater coil is a pressure part too; the same checking habit is described in [what a pressure vessel calculation package should contain](/news/pressure-vessel-calculation-package-pv-elite/).
+
+## Frequently asked questions
+
+### Which API standard covers fired heater design?
+
+API Standard <span data-nofact>560</span> covers design, materials, fabrication, inspection, testing and erection of fired heaters for general refinery service. API Standard <span data-nofact>530</span> covers heater tube thickness, and API RP <span data-nofact>535</span> covers burners.
+
+### What draft should a fired heater have at the arch?
+
+Slightly negative. The stack is sized to hold about <span data-nofact>0.10 inches of water (about 2.5 mm)</span> below atmospheric at the arch at <span data-nofact>120%</span> of burner release, design excess air and maximum ambient temperature. In operation, API RP <span data-nofact>535</span> gives <span data-nofact>0.05 to 0.10 inches of water (about 1.3 to 2.5 mm)</span> at the radiant arch as the desired reading.
+
+### What excess oxygen should a fired heater run at?
+
+The Singapore NEA guide, prepared by KBR, gives <span data-nofact>2.0% to 3.0%</span> stack oxygen as best practice for process furnaces, with natural draft targets of <span data-nofact>10%</span> excess air on fuel gas and <span data-nofact>15%</span> on fuel oil or mixed firing. Digital Refining cites <span data-nofact>15%</span> for gas fired process furnaces, after API <span data-nofact>535</span>, and <span data-nofact>20% to 25%</span> for liquid fuels.
+
+### What causes flame impingement on heater tubes?
+
+IEPTC lists a flame too long or misaligned, a closed air register, a damaged burner tip, or draft too low. Impingement raises local tube metal temperature and speeds oxidation, which shortens tube life; the design-stage defence is enough burner-to-tube clearance.
+
+### How is heater tube metal temperature monitored?
+
+With tube skin thermocouples on the radiant tubes, checked often and trended per pass, plus infrared surveys of the whole radiant section, which IEPTC notes catch hot spots that a few thermocouples can miss.
+
 ## Hazardous area classification: how zones are set and what they decide
 URL: https://www.brillante-engineers.com/news/hazardous-area-classification-zones-explained/
 Date: 2026-12-17
@@ -909,7 +1135,7 @@ Two more triggers sit outside any size and temperature chart. The owner’s spec
 
 Two scoping traps are worth knowing. One stress system may cover several line numbers, so counting lines misjudges the effort. And a hot common header feeding one running pump and one idle spare behaves differently from a model where every branch is at the same temperature, so the operating modes belong in the stress basis.
 
-The list is a process and piping deliverable, and on most projects it is first drafted when the line list matures, which ties it to the split between [FEED and detailed engineering](/news/feed-or-detailed-engineering/). It should be issued before routing starts, because a stress engineer who first sees a line after the model is frozen can only add loops and supports into whatever space is left.
+The list is a process and piping deliverable, and on most projects it is first drafted when the line list matures, which ties it to the split between FEED and detailed engineering. It should be issued before routing starts, because a stress engineer who first sees a line after the model is frozen can only add loops and supports into whatever space is left.
 
 ## How far does a hot carbon steel line grow?
 
@@ -959,7 +1185,7 @@ Passing code stress is only half the job. The other half is the loads the pipe p
 
 Equipment nozzles drive much of the redesign because the allowable loads on pumps, compressors, turbines and air coolers are set by their own standards and are low, whatever the pipe itself could carry. A line that passes code stress can still overload a pump nozzle, so the nozzle check is a separate test, not a by-product.
 
-This equipment is usually specified by the [mechanical engineering](/services/mechanical-engineering/) team, and each type’s nozzle limits come from its own standard and are checked separately from the piping code. CAESAR II’s equipment checks cover API <span data-nofact>610</span> for centrifugal pumps, API <span data-nofact>617</span> for compressors, NEMA SM <span data-nofact>23</span> for steam turbines, API <span data-nofact>661</span> for air coolers, API <span data-nofact>560</span> for fired heaters and HEI for feedwater heaters.
+This equipment is usually specified by the [mechanical engineering](/services/mechanical-engineering/) team, and each type’s nozzle limits come from its own standard and are checked separately from the piping code. CAESAR II’s equipment checks cover API <span data-nofact>610</span> for centrifugal pumps, API <span data-nofact>617</span> for compressors, NEMA SM <span data-nofact>23</span> for steam turbines, API <span data-nofact>661</span> for air coolers, API <span data-nofact>560</span> for [fired heaters](/news/fired-heater-engineering-basics/) and HEI for feedwater heaters.
 
 A low code stress ratio says nothing about the load on the pump, and Formación Industrial lists accepting pump nozzle loads against the piping criterion instead of the API <span data-nofact>610</span> one as a common mistake. Typical fixes are an extra bend for flexibility, a guide that carries the load without stopping the growth, or a spring support that holds the weight through the thermal movement. Each fix needs space, and space is cheapest to reserve at the start of layout. That is the strongest argument for agreeing the critical line list and nozzle loads with vendors before routing. The same loads go to the vessel designer, because a [pressure vessel calculation package](/news/pressure-vessel-calculation-package-pv-elite/) checks each nozzle against the shell with them.
 
