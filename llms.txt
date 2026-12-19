@@ -33,6 +33,7 @@ Contact: info@brillante-engineers.com, Lahore Office +92 42 35313338, Karachi Of
 ## News
 
 - [News and engineering notes](https://www.brillante-engineers.com/news/): Technical notes from the design office.
+- [Well manifolds and flowlines for multi-well pads](https://www.brillante-engineers.com/news/well-manifolds-flowlines-multi-well-pads/): How to size flowlines and lay out a well manifold on a multi-well pad: erosional velocity, pressure ratings, chokes, test headers and spare slots.
 - [Fired heater engineering basics for operators](https://www.brillante-engineers.com/news/fired-heater-engineering-basics/): Draft, excess air, burners, tube temperature and the API standards behind them, with the operating numbers engineers check on a fired heater.
 - [Hazardous area classification: how zones are set and what they decide](https://www.brillante-engineers.com/news/hazardous-area-classification-zones-explained/): How release grades, ventilation and gas properties set the three gas zones under IEC and API practice, and how the zones drive electrical equipment selection.
 - [What a good pressure vessel calculation package contains](https://www.brillante-engineers.com/news/pressure-vessel-calculation-package-pv-elite/): The loads, checks and reports a pressure vessel design package to ASME Section VIII should include, and what to look for when reviewing PV Elite output.
