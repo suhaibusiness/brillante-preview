@@ -323,6 +323,268 @@ URL: https://www.brillante-engineers.com/projects/
 - Wellheads and Flowlines: Engineering for wellheads and the flowlines that carry production to the processing facilities.
 - Oil Trunk Lines: Engineering for oil trunk lines connecting production areas.
 
+## Oil trunk line engineering: pressure, surge, pigging and leak detection
+URL: https://www.brillante-engineers.com/news/oil-trunk-line-engineering-asme-b31-4/
+Date: 2026-12-20
+
+An oil trunk line carries crude from a gathering point or processing facility to a terminal, refinery or export point, often across long distances and difficult ground. Oil trunk line engineering comes down to four things: setting the design pressure and wall thickness along the route, keeping surge inside the code limit, making the line piggable, and finding leaks quickly. A widely used governing code is ASME <span data-nofact>B31.4</span>, though some countries and operators specify others.
+
+**Key points**
+
+- Design pressure follows the hydraulic profile, so wall thickness can change along the route.
+- ASME <span data-nofact>B31.4</span> uses a design factor of <span data-nofact>0.72</span> on yield strength and lets surge exceed the internal design pressure by no more than <span data-nofact>10%</span>.
+- On a long crude line, a fast valve closure can produce a surge larger than that whole allowance, so closure times and pump trips are set by a transient study.
+- A crude line should be piggable for inspection tools from day one: full-bore valves, long-radius bends, barred tees.
+- The hydrotest is at least <span data-nofact>1.25</span> times design pressure for four hours, plus four more at <span data-nofact>1.10</span> times on buried pipe.
+- Leak detection is only as good as the meters and instruments designed into the line.
+
+Typical order of work on a new trunk line:
+
+1. Fix the design basis: crude properties, flows, delivery pressure and code.
+2. Select the route and survey it.
+3. Run the steady-state hydraulics and set pump stations, diameter and wall thickness along the profile.
+4. Run the surge study with vendor valve and pump data, and add protection where needed.
+5. Place block valves from the release hazard analysis.
+6. Lay out pig launchers and receivers and check every fitting for tool passage.
+7. Specify metering, instruments and SCADA to suit the leak detection method.
+8. Write the hydrotest plan section by section from the elevation profile.
+
+## How is design pressure set along an oil trunk line?
+
+Design pressure is set point by point from the hydraulic profile: static head from elevation, friction loss still to be overcome downstream, and back pressure at the delivery end. The line just downstream of a pump station and the deep valleys see the most, so wall thickness or pressure rating can change along the route instead of being the same everywhere.
+
+<figure class="flow">
+<div class="flow__scroll" tabindex="0" role="region" aria-label="Oil trunk line pressure profile diagram">
+<svg viewBox="0 0 680 450" width="100%" role="img" aria-labelledby="otl-prof-t otl-prof-d" font-family="inherit" font-size="13" fill="#0b1b33">
+<title id="otl-prof-t">Pressure profile along an oil trunk line</title>
+<desc id="otl-prof-d">A side view of a trunk line route from a pump station on the left to a terminal on the right. The ground profile rises to a ridge, drops into a river valley and climbs again to the terminal. Above it, the hydraulic gradient line falls steadily from the pump station discharge to the terminal back pressure. The pressure in the pipe at any point is the gap between the gradient line and the ground. The gap is largest just after the pump station and in the valley, where thicker wall goes, and smallest at the ridge, the critical high point. Block valves sit either side of the river crossing. A pig launcher and a meter sit at the pump station, and a pig receiver and a meter at the terminal; leak detection compares the two meters.</desc>
+<defs>
+<marker id="otl-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#33415c"/></marker>
+</defs>
+<path d="M100 300C170 290 230 250 300 215S360 190 390 196S440 300 470 330S520 330 560 300S600 272 620 270" fill="none" stroke="#6f8f1c" stroke-width="3"/>
+<path d="M100 300C170 290 230 250 300 215S360 190 390 196S440 300 470 330S520 330 560 300S600 272 620 270V350H100z" fill="#eaf2fa"/>
+<path d="M100 70L620 240" fill="none" stroke="#0054a2" stroke-width="3" stroke-dasharray="10 6"/>
+<g fill="none" stroke="#33415c" stroke-width="1.5">
+<path d="M150 90V289" marker-start="url(#otl-ar)" marker-end="url(#otl-ar)"/>
+<path d="M470 195V324" marker-start="url(#otl-ar)" marker-end="url(#otl-ar)"/>
+<path d="M372 222V202" marker-end="url(#otl-ar)"/>
+</g>
+<rect x="24" y="268" width="76" height="64" rx="4" fill="#eaf2fa" stroke="#0054a2" stroke-width="2"/>
+<rect x="616" y="238" width="58" height="64" rx="4" fill="#eaf2fa" stroke="#0054a2" stroke-width="2"/>
+<g text-anchor="middle">
+<text x="62" y="296">Pump</text>
+<text x="62" y="314">station</text>
+<text x="645" y="274" font-size="12">Terminal</text>
+</g>
+<g fill="#ffffff" stroke="#0054a2" stroke-width="2">
+<path d="M436 285L436 303L452 294z"/>
+<path d="M452 285L452 303L436 294z"/>
+<path d="M494 316L494 334L510 325z"/>
+<path d="M510 316L510 334L494 325z"/>
+</g>
+<path d="M458 333H486" stroke="#0054a2" stroke-width="5"/>
+<g fill="#0054a2">
+<circle cx="62" cy="252" r="8"/>
+<circle cx="645" cy="222" r="8"/>
+</g>
+<g font-size="12">
+<text x="160" y="160">Highest pressure:</text>
+<text x="160" y="176">thickest wall</text>
+<text x="318" y="236">Ridge: critical</text>
+<text x="318" y="252">high point</text>
+<text x="482" y="236">Valley: static</text>
+<text x="482" y="252">head adds</text>
+<text x="400" y="370">Block valves either side of river</text>
+<text x="24" y="236">Meter, pig launcher</text>
+<text x="528" y="192">Meter, pig receiver</text>
+</g>
+<text x="210" y="74" font-weight="600" fill="#0054a2">Hydraulic gradient line</text>
+<path d="M24 402H64" stroke="#0054a2" stroke-width="3" stroke-dasharray="10 6"/>
+<text x="74" y="406" font-size="12">Operating pressure head along the line</text>
+<path d="M24 428H64" stroke="#6f8f1c" stroke-width="3"/>
+<text x="74" y="432" font-size="12">Ground and pipe profile</text>
+<path d="M360 395L360 413L376 404z M376 395L376 413L360 404z" fill="#ffffff" stroke="#0054a2" stroke-width="2"/>
+<text x="386" y="408" font-size="12">Block valve</text>
+<circle cx="368" cy="428" r="6" fill="#0054a2"/>
+<text x="386" y="432" font-size="12">Meter for leak detection</text>
+</svg>
+</div>
+<figcaption>Simplified pressure profile of a single pump station trunk line. The pressure in the pipe is the gap between the hydraulic gradient line and the ground: large after the pump and in the valley, small at the ridge. Wall thickness follows that gap. Leak detection compares the meters at both ends.</figcaption>
+</figure>
+
+ASME <span data-nofact>B31.4</span> (para. <span data-nofact>401.2.2</span>, as quoted by Waterhammer.com) requires the internal design pressure at any point to be at least the maximum steady-state operating pressure at that point, and at least the static head pressure there with the line shut in. On hilly routes the shut-in case often governs the low points. The operating pressure is the sum of three parts:
+
+- **Static head** from elevation differences along the route. Each <span data-nofact>100 m</span> of drop adds about <span data-nofact>0.83 MPa (8.3 bar)</span> for a crude of <span data-nofact>850 kg/m³</span>, from <span data-nofact>850 × 9.81 × 100 = 833,850 Pa</span>.
+- **Friction head** still to be overcome downstream, which falls steadily from pump station to delivery point.
+- **Back pressure** at the delivery end, from the receiving tank, terminal or downstream facility.
+
+The ridge is the opposite problem. If the gradient line comes too close to the ground at a high point, the pressure there can fall towards the crude's vapour pressure and the column can separate, so the hydraulic study checks the high points as carefully as the low ones.
+
+The same study decides pump station spacing, pipe diameter and whether drag-reducing agents or heating are worth considering for viscous crude. These choices interact with capital and operating cost and are best settled in [FEED](/news/feed-or-detailed-engineering/). Where the trunk line starts at a field, its inlet pressure comes from the gathering system described in [well manifolds and flowlines](/news/well-manifolds-flowlines-multi-well-pads/).
+
+## How is the wall thickness of an oil trunk line calculated?
+
+ASME <span data-nofact>B31.4</span> uses the thin-wall formula: pressure design thickness equals design pressure times outside diameter, divided by twice the allowable stress. The allowable stress is <span data-nofact>0.72</span> times the weld joint factor times the specified minimum yield strength. Corrosion allowance is added, then the next standard wall is chosen.
+
+The formula, in consistent units:
+
+<span data-nofact>t = Pi × D / (2 × S)</span>, with <span data-nofact>S = F × E × Sy</span>
+
+Here t is the pressure design wall thickness, Pi the internal design pressure, D the outside diameter, F the design factor, E the weld joint factor and Sy the specified minimum yield strength. Unlike the gas code, <span data-nofact>B31.4</span> has no location classes: one design factor of <span data-nofact>0.72</span> applies onshore, and an owner may choose a lower one. The US federal rule gives seamless, electric resistance welded and submerged arc welded API <span data-nofact>5L</span> pipe a joint factor of <span data-nofact>1.00</span>.
+
+A worked case, using the inputs from EPCM Holdings' published example for a crude line from a pump station to a tank farm:
+
+| Step | Working | Result |
+|---|---|---|
+| Inputs | <span data-nofact>16 inch</span> seamless pipe, outside diameter <span data-nofact>406.4 mm</span>; API <span data-nofact>5L</span> X<span data-nofact>52</span>, Sy <span data-nofact>360 MPa</span>; design pressure <span data-nofact>102 barg = 10.2 MPa</span>; corrosion allowance <span data-nofact>3.0 mm</span> | |
+| Allowable stress | <span data-nofact>0.72 × 1.00 × 360</span> | <span data-nofact>259.2 MPa</span> |
+| Pressure design thickness | <span data-nofact>10.2 × 406.4 / (2 × 259.2) = 4,145.28 / 518.4</span> | <span data-nofact>8.00 mm</span> |
+| Add corrosion allowance | <span data-nofact>8.00 + 3.0</span> | <span data-nofact>11.0 mm</span> minimum |
+| Choose wall | Next standard wall in ASME <span data-nofact>B36.10M</span> at or above the minimum; EPCM notes any listed wall of at least <span data-nofact>10.996 mm</span> will do; its example takes <span data-nofact>12.7 mm</span> | Then check external loads, crossings and handling |
+| Hoop stress at design pressure | <span data-nofact>10.2 × 406.4 / (2 × 12.7) = 4,145.28 / 25.4</span> | <span data-nofact>163.2 MPa</span>, <span data-nofact>45%</span> of yield |
+| Hydrotest pressure | <span data-nofact>1.25 × 10.2</span> | <span data-nofact>12.75 MPa (127.5 barg)</span> at the high point of each test section |
+| Surge ceiling | <span data-nofact>1.10 × 10.2</span> | <span data-nofact>11.22 MPa (112.2 barg)</span> |
+| Hydrotest at a low point <span data-nofact>100 m</span> below the high point | <span data-nofact>12.75 + (1000 × 9.81 × 100) / 1,000,000 = 12.75 + 0.98</span> | <span data-nofact>13.73 MPa</span>; hoop stress <span data-nofact>13.73 × 406.4 / 25.4 = 219.7 MPa</span>, <span data-nofact>61%</span> of yield |
+| Same check at minimum wall | <span data-nofact>49 CFR 195.106(d)</span> lets minimum wall fall to <span data-nofact>87.5%</span> of nominal: <span data-nofact>0.875 × 12.7 = 11.11 mm</span>; <span data-nofact>13.73 × 406.4 / (2 × 11.11)</span> | <span data-nofact>251.1 MPa</span>, <span data-nofact>70%</span> of yield |
+
+The test pressure must be reached at every point, so the high point of each test section decides whether the minimum is met and the low point sets the highest pressure the pipe and fittings see. On a hilly route, test sections are split by elevation so the low points stay within the project's test stress limit.
+
+The calculation is the easy part. The judgement is in the design pressure that goes into it, which changes along the route, and in the external loads at road, rail and river crossings, where the wall is often thicker than pressure alone requires. Buried pipe is also checked as restrained: <span data-nofact>B31.4</span> limits its net longitudinal and combined stress to <span data-nofact>0.90</span> times yield, and it is usually the thermal term, not the pressure term, that uses up that margin. Station piping, which is free to move, is checked the way [pipe stress analysis](/news/pipe-stress-analysis-caesar-ii-which-lines/) describes.
+
+## Why does surge get so much attention on an oil trunk line?
+
+Surge is the pressure wave that follows a fast valve closure or a pump trip, and on a long crude line it can push pressure above the design value. A transient study checks every credible event against the code limit and sizes the protection, such as slower valve closure or surge relief, before equipment is bought.
+
+When a valve closes quickly or a pump trips, the moving liquid column stops suddenly and a pressure wave travels up and down the line. The Joukowsky equation gives the size of the first rise: <span data-nofact>Δp = ρ × a × Δv</span>, the liquid density times the wave speed times the change in velocity. KSB's surge guide puts the wave speed at roughly <span data-nofact>1000 m/s</span> in steel pipe.
+
+A rough check shows why the limit is tight. For crude at <span data-nofact>850 kg/m³</span> stopped from <span data-nofact>1.5 m/s</span>, with a wave speed of <span data-nofact>1000 m/s</span>, the Joukowsky rise is <span data-nofact>850 × 1000 × 1.5 = 1,275,000 Pa</span>, about <span data-nofact>1.28 MPa</span>. On the line in the worked case, the whole surge allowance above design pressure is <span data-nofact>11.22 − 10.2 = 1.02 MPa</span>. Where the line already runs near design pressure, a sudden stop can use more than all of it.
+
+Two effects make long crude lines worse:
+
+- **Reflection time.** The full Joukowsky rise appears whenever the flow stops in less than the pipe's reflection time, <span data-nofact>2L / a</span>. On a <span data-nofact>40 km</span> line that is <span data-nofact>2 × 40,000 / 1000 = 80 s</span>, so a valve that closes in half a minute is still a fast valve.
+- **Line packing.** On very long or viscous lines, KSB shows the pressure keeps climbing after the first wave as the line packs. In its example at the outlet of a <span data-nofact>20 km</span> crude oil pipeline, the first wave raised the pressure by about <span data-nofact>20 bar</span>, to about <span data-nofact>55 bar</span>, and line packing then raised it to almost <span data-nofact>110 bar</span>, a total rise several times the Joukowsky estimate.
+
+<span data-nofact>B31.4</span> sets the limit in para. <span data-nofact>403.3.4</span>, as quoted by AFT: pressure rise from surges and other variations from normal operation must not exceed the internal design pressure at any point by more than <span data-nofact>10%</span>. In the United States, <span data-nofact>49 CFR 195.406</span> states the same <span data-nofact>110%</span> ceiling against the maximum operating pressure limit, and Argonne National Laboratory's overview of US liquid pipelines describes operators running a surge analysis to stay within <span data-nofact>110%</span> of maximum operating pressure. Check which basis the project applies.
+
+A surge study, usually with a transient simulation, checks every credible event: emergency shutdown valve closure at the terminal, pump trips, power failure at a station and check valve slam. Where surge exceeds the limit, the usual remedies are slower valve closure, surge relief valves discharging to a tank, or changes to pump trip logic. The study needs real valve closure times and pump inertia, so vendor data must be in hand.
+
+## What numbers do engineers look up for an oil trunk line?
+
+The figures engineers check most often are the design factor, joint factors, surge ceiling, hydrotest pressures and times, valve spacing, and the pigging rules. They come from ASME <span data-nofact>B31.4</span>, the US federal rule <span data-nofact>49 CFR Part 195</span> that adds to it, and SPE's pigging guidance. The project specification decides which apply.
+
+| Item | Value | Metric equivalent | Source |
+|---|---|---|---|
+| Design factor on yield, onshore | <span data-nofact>0.72</span>, no location classes; lower may be used | Same | Atlantis NDT and EPCM Holdings, on <span data-nofact>B31.4</span>; <span data-nofact>49 CFR 195.106</span> |
+| Design factor, pipe on an offshore platform (US rule) | <span data-nofact>0.60</span> | Same | <span data-nofact>49 CFR 195.106</span> |
+| Weld joint factor, API <span data-nofact>5L</span> seamless, ERW, SAW | <span data-nofact>1.00</span> | Same | <span data-nofact>49 CFR 195.106</span> |
+| Restrained pipe, net longitudinal and combined stress | Up to <span data-nofact>0.90</span> × yield | Same | Atlantis NDT, on <span data-nofact>B31.4</span> |
+| Metal temperature range | <span data-nofact>−20 to 250 °F</span> | <span data-nofact>−29 to 121 °C</span> | Atlantis NDT, on <span data-nofact>B31.4</span> |
+| Surge ceiling | Design pressure plus <span data-nofact>10%</span> at any point | Same | AFT, quoting <span data-nofact>B31.4</span> para. <span data-nofact>403.3.4</span>; <span data-nofact>49 CFR 195.406</span> against the operating limit |
+| Hydrotest, strength | At least <span data-nofact>1.25</span> × design pressure at every point, <span data-nofact>4 h</span> | Same | Atlantis NDT, on <span data-nofact>B31.4</span> |
+| Hydrotest, leak hold where not visually inspected | A further <span data-nofact>4 h</span> at <span data-nofact>1.10</span> × design pressure | Same | Atlantis NDT, on <span data-nofact>B31.4</span>; <span data-nofact>49 CFR 195.304</span> on operating pressure |
+| Maximum operating pressure (US rule) | No more than <span data-nofact>80%</span> of test pressure | Same | <span data-nofact>49 CFR 195.406</span> |
+| Mainline valve spacing, new onshore lines (US rule, after <span data-nofact>10 April 2023</span>) | <span data-nofact>15 miles</span> where a release could affect a high consequence area; <span data-nofact>20 miles</span> elsewhere | <span data-nofact>24.1 km</span>; <span data-nofact>32.2 km</span> | <span data-nofact>49 CFR 195.260</span> |
+| Valves at water crossings (US rule) | Each side of crossings over <span data-nofact>100 ft</span> wide | <span data-nofact>30 m</span> | <span data-nofact>49 CFR 195.260</span> |
+| Bend radius for pigs | At least <span data-nofact>3D</span>; intelligent pigs may need more | Same | SPE, pipeline pigging |
+| Barred tees | Branches with outlets of <span data-nofact>75%</span> of the main line bore | Same | SPE, pipeline pigging |
+| Pig run length | <span data-nofact>50 to 100 miles</span> normal; avoid over <span data-nofact>200 miles</span> | <span data-nofact>80 to 161 km</span>; <span data-nofact>322 km</span> | SPE, pipeline pigging |
+| Velocity below which pigging is especially needed | Below <span data-nofact>3 ft/s</span> | About <span data-nofact>0.91 m/s</span> | SPE, pipeline pigging |
+| Surge wave speed in steel pipe | Roughly <span data-nofact>1000 m/s</span> | Same | KSB surge guide |
+
+Conversions: one mile is <span data-nofact>1.609 km</span>, so <span data-nofact>15, 20, 50, 100 and 200 miles</span> are <span data-nofact>24.1, 32.2, 80.5, 160.9 and 321.9 km</span>. <span data-nofact>100 ft × 0.3048 = 30.5 m</span>, which the rule rounds to <span data-nofact>30 m</span>. <span data-nofact>3 ft/s × 0.3048 = 0.91 m/s</span>. For temperature, <span data-nofact>(−20 − 32) / 1.8 = −28.9 °C</span> and <span data-nofact>(250 − 32) / 1.8 = 121.1 °C</span>.
+
+The US rule is law only in the United States. Outside it, operators often use it as a reference alongside <span data-nofact>B31.4</span>, and some national codes and company standards set their own valve spacing and test rules.
+
+## How are corrosion, cover and crossings handled on an oil trunk line?
+
+A buried crude line is protected outside by a coating backed by cathodic protection, and inside by keeping water moving, pigging and inhibitors. It is buried deep enough to avoid damage, and road, rail and river crossings get extra cover, often a thicker wall, and their own design.
+
+<span data-nofact>B31.4</span> requires external coating plus cathodic protection meeting the criteria of AMPP/NACE SP<span data-nofact>0169</span>, and Atlantis NDT notes that compliance needs a polarised potential corrected for IR drop, not a raw on-potential reading. Insulating joints separate the pipeline from the stations and plants it connects, so the cathodic protection current stays on the line.
+
+Piping World's design overview gives typical values used on international projects:
+
+| Item | Typical value | Source |
+|---|---|---|
+| Line pipe grades | API <span data-nofact>5L</span> X<span data-nofact>42</span>, X<span data-nofact>52</span> and X<span data-nofact>65</span> most common for carbon steel | Piping World |
+| Carbon steel suitable | Expected corrosion rate below <span data-nofact>0.5 mm</span> per year, sweet service | Piping World |
+| Cover at public road and railway crossings | <span data-nofact>1.5 m</span> in normal ground, <span data-nofact>1.2 m</span> in rock | Piping World |
+| Separation from other buried pipes, cables and foundations | At least <span data-nofact>0.3 m</span> vertical | Piping World |
+| Road and railway crossing design | API RP <span data-nofact>1102</span> | Piping World |
+| Long river crossings | Horizontal directional drilling, for deep burial clear of currents and traffic | Piping World |
+
+These are starting points: the governing code, the country's rules and the operator's specification set the values on a real project, and a river crossing is often tested separately before it is tied in.
+
+## What does pigging do for an oil trunk line?
+
+Pigging keeps a crude line clean and lets it be inspected. Pigs pushed by the flow remove wax and deposits, sweep water and solids out of low points where corrosion starts, and carry intelligent tools that measure wall loss and dents. A line has to be designed for this from the start.
+
+SPE's overview of pipeline pigging notes that crude lines are pigged to keep water and solids from collecting in low spots and forming corrosion cells, especially when flow velocities are below about <span data-nofact>3 feet per second</span>. The same overview notes that pig runs of <span data-nofact>50</span> to <span data-nofact>100 miles</span> are normal and runs over <span data-nofact>200 miles</span> are best avoided, which affects where launchers and receivers go. In the United States, each new line must be designed to pass instrumented inspection tools (<span data-nofact>49 CFR 195.120</span>), with exceptions such as station and tank farm piping.
+
+Designing for pigging means:
+
+- Launchers and receivers sized for intelligent inspection tools, not just cleaning pigs, isolated by full-port valves.
+- Bends of at least three pipe diameters radius, and more where the inspection tool vendor asks for it.
+- Full-bore mainline valves and barred tees at large branches.
+- No changes in internal diameter that a tool cannot handle.
+- Pigs at the start of life too: filling for the hydrotest without trapped air, then removing the test water.
+
+Making a line piggable after it is built is expensive. Making it piggable at design is mostly a matter of specifying the right fittings.
+
+## How are block valves and leak detection handled?
+
+Block valves limit how much oil can escape after a rupture, and leak detection limits how long it takes to notice. Valve locations come from an analysis of release hazards along the route, and the leak detection method, from patrols to computer monitoring, depends on the metering and instruments built into the line.
+
+Piping World's overview of the codes puts mainline block valves on the upstream side of large river crossings and public water supply reservoirs, with block or check valves on the downstream side. The US federal rule <span data-nofact>49 CFR 195.260</span> requires valves wherever they will minimise safety risks, property damage or environmental harm from a release, and also requires valves at pump station suction and discharge, at tank areas and on every lateral, and for onshore lines installed after April <span data-nofact>2023</span> a maximum spacing, shown in the data table above.
+
+For leak detection, the operator chooses the method, from right of way patrols to continuous computer monitoring. In the United States, <span data-nofact>49 CFR 195.444</span> requires an effective leak detection system on every single-phase hazardous liquid line, chosen after weighing the line's length and size, the product, how fast a leak must be found, where response staff are and the leak history. Any computational pipeline monitoring (CPM) system must comply with API RP <span data-nofact>1130</span>.
+
+| Method | What it watches | What the design must provide |
+|---|---|---|
+| Mass or volume balance | Metered flow in against flow out, corrected for line pack | Custody-grade meters at each end, temperature and pressure for line pack |
+| Real-time transient model | Measured pressure and flow against a running hydraulic model | Pressure and temperature transmitters along the route, fast SCADA data |
+| Pressure point analysis | The pressure drop a sudden leak causes | Sensitive pressure transmitters, fast sampling |
+| Patrols and inspection | Visible signs on the right of way | Access along the route, markers |
+
+Each method's sensitivity depends on the quality of the metering, the instruments along the line and the SCADA system that brings the data back. A leak detection system bolted onto a line designed without enough instruments rarely performs well.
+
+## What should an oil trunk line design basis cover?
+
+The design basis should fix the crude, the flows, the delivery conditions, the code, corrosion control, the route constraints and the pigging, surge, test and leak detection philosophies before route selection and hydraulics start. Settling these early avoids redesign once the route survey comes back.
+
+| Item | What it decides |
+|---|---|
+| Crude properties over field life: density, viscosity, pour point, wax content, water cut | Pumping power, heating or drag reducer, pigging frequency, corrosion |
+| Design flow rates, turndown and future expansion | Diameter, pump stations, low-flow water dropout |
+| Delivery pressure and terminal conditions | Back pressure and the end of the hydraulic gradient |
+| Code, design factor and operator or country rules | Wall thickness, valve spacing, test pressures |
+| Corrosion allowance; coating and cathodic protection | Wall thickness, external corrosion control |
+| Route constraints: rivers, roads, other pipelines, terrain, access | Crossing design, valve sites, construction method |
+| Pigging, surge, test and leak detection philosophies | Trap locations, valve closure times, test sections, meters and instruments |
+
+Brillante Engineers lists <span data-src="S2">Oil Trunk Lines</span> among its major projects. The project details are not published here; this is general design guidance. Hydraulics, surge and route work sit with Brillante's [pipeline engineering](/services/pipeline-engineering/) team.
+
+## Frequently asked questions
+
+### Which code governs oil trunk line design?
+
+ASME <span data-nofact>B31.4</span> is a widely used code for liquid hydrocarbon pipelines, including crude oil trunk lines. In the United States, the federal rule <span data-nofact>49 CFR Part 195</span> adds its own requirements on top. Some countries and operators specify other codes, so the project specification should name the governing one.
+
+### How is the wall thickness of a crude oil pipeline calculated?
+
+<span data-nofact>B31.4</span> uses the thin-wall formula <span data-nofact>t = P D / (2 S)</span>, where the allowable stress S is the design factor of <span data-nofact>0.72</span> times the weld joint factor times the pipe's specified minimum yield strength. Corrosion and other allowances are then added, and the next standard wall thickness at or above the total is chosen.
+
+### How much surge pressure does ASME <span data-nofact>B31.4</span> allow?
+
+<span data-nofact>B31.4</span> limits the pressure rise from surges and other variations from normal operation to no more than <span data-nofact>10%</span> above the internal design pressure at any point. A transient study checks every credible valve closure and pump trip against that limit.
+
+### What test pressure does a crude oil trunk line need?
+
+<span data-nofact>B31.4</span> requires at least <span data-nofact>1.25</span> times the internal design pressure at every point for at least four hours, plus a further four hours at not less than <span data-nofact>1.10</span> times design pressure where the line cannot be visually inspected for leaks during the test, as with buried pipe.
+
+### How are leaks detected on a crude oil trunk line?
+
+Under the US rule <span data-nofact>49 CFR 195.444</span>, every single-phase hazardous liquid line needs an effective leak detection system, and any computer-based (CPM) system must comply with API RP <span data-nofact>1130</span>. Common methods are mass or volume balance, real-time transient models and pressure point analysis. Each is only as good as the meters and instruments designed into the line.
+
 ## Well manifolds and flowlines for multi-well pads
 URL: https://www.brillante-engineers.com/news/well-manifolds-flowlines-multi-well-pads/
 Date: 2026-12-19
@@ -500,7 +762,7 @@ Practical points that save trouble later:
 - **Access.** Valve handwheels and actuators need to be reachable without climbing over other branches. A <span data-nofact>3D</span> model review with operators catches most problems.
 - **Thermal and slug loads.** Headers that switch between hot and cold wells, or take slugs, need [pipe stress analysis](/news/pipe-stress-analysis-caesar-ii-which-lines/) and supports designed for dynamic loads.
 - **Isolation and shutdown.** Place isolation valves so one well, one header or one flowline can be shut in and depressurised without stopping the whole pad, and agree with the safety team which valves the emergency shutdown system closes, at the well, the manifold or both.
-- **Pigging.** Decide early whether flowlines will be pigged. ADNOC's onshore pipeline specification, for example, requires gas pipelines, including gas production flowlines, to be designed piggable, with provision for portable pig traps at both ends.
+- **Pigging.** Decide early whether flowlines will be [pigged](/news/oil-trunk-line-engineering-asme-b31-4/). ADNOC's onshore pipeline specification, for example, requires gas pipelines, including gas production flowlines, to be designed piggable, with provision for portable pig traps at both ends.
 
 ## What flow assurance problems hit flowlines?
 
@@ -541,7 +803,7 @@ The design basis should fix the numbers every sizing and rating decision depends
 | Arrival temperature and fluid behaviour | Hydrate and wax measures, insulation, pigging |
 | Test frequency and test duration | Test header and test separator size, valve arrangement |
 
-With those agreed, the sizing and rating are straightforward. Without them, the manifold gets designed twice. Flowlines and gathering lines sit with Brillante's [pipeline engineering](/services/pipeline-engineering/) team and manifold piping with its [piping engineering](/services/piping-engineering/) team; where the gas goes next, see [TEG gas dehydration design](/news/teg-gas-dehydration-design/).
+With those agreed, the sizing and rating are straightforward. Without them, the manifold gets designed twice. Flowlines and gathering lines sit with Brillante's pipeline engineering team and manifold piping with its [piping engineering](/services/piping-engineering/) team; where the gas goes next, see [TEG gas dehydration design](/news/teg-gas-dehydration-design/).
 
 ## Frequently asked questions
 
