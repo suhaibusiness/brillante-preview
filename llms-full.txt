@@ -323,6 +323,227 @@ URL: https://www.brillante-engineers.com/projects/
 - Wellheads and Flowlines: Engineering for wellheads and the flowlines that carry production to the processing facilities.
 - Oil Trunk Lines: Engineering for oil trunk lines connecting production areas.
 
+## From point cloud to 3D model: laser scanning for brownfield revamps
+URL: https://www.brillante-engineers.com/news/point-cloud-to-3d-model-brownfield-revamps/
+Date: 2026-12-21
+
+Turning a point cloud into a 3D model is how a brownfield revamp gets designed against the plant as it really is, because the drawings almost never match the plant. Lines were rerouted, supports added and equipment swapped over years of operation, and nobody updated the isometrics. Laser scanning captures the plant as it stands, as millions of measured points, so new piping can be designed against reality instead of against old paper.
+
+**Key points**
+
+- Scanner specifications are single-setup figures at a lower confidence level than contracts use; name a USIBD Level of Accuracy instead, stated at the <span data-nofact>95%</span> confidence level.
+- Specify two accuracies: measured, for the registered cloud, and represented, for the model drawn from it.
+- E3D and Smart 3D read point clouds for tie-ins and clash checks.
+- Model only what the new work touches; keep the rest as a cloud.
+- Blind spots in the scan look like free space, so plan scan positions carefully.
+- Tie-ins are still confirmed on site and spools keep a field fit allowance.
+
+## How is a point cloud turned into a 3D model for a revamp?
+
+A point cloud becomes a usable 3D model in a fixed order: plan the scan around the tie-ins, scan and register to plant control, check the registration against the specified accuracy, load the cloud into the design tool, model only what the new work touches, clash check, then confirm tie-ins on site before fabrication.
+
+1. Plan scan positions with someone who knows the tie-ins and new routes.
+2. Scan, register the scans and tie them to the plant survey control.
+3. Check the registration report against the specified accuracy; rescan where it falls short.
+4. Load the point cloud into the design tool.
+5. Model only what the new work touches as intelligent objects.
+6. Design the new piping and clash check it against the model and the cloud.
+7. Check the new route for blind spots in the scan; rescan any it crosses.
+8. Confirm tie-in points on site and fabricate with a field fit allowance.
+
+<figure class="flow">
+<div class="flow__scroll" tabindex="0" role="region" aria-label="Point cloud to 3D model workflow diagram">
+<svg viewBox="0 0 680 750" width="100%" role="img" aria-labelledby="pc-flow-t pc-flow-d" font-family="inherit" font-size="13" fill="#0b1b33">
+<title id="pc-flow-t">Point cloud to 3D model workflow for a brownfield revamp</title>
+<desc id="pc-flow-d">A top to bottom flow chart. Plan scan positions with the tie-in owner, then scan and register to the plant survey control. A decision asks whether the registration meets the specified level of accuracy; if not, rescan or add scan positions and register again. If it does, load the cloud into the design tool. A second decision asks whether each item is touched by the new work: if yes, model it as intelligent objects; if no, keep it as point cloud background. Both feed the design and clash check against the model and the cloud. A third decision asks whether the new route crosses a blind spot in the scan; if yes, rescan. If no, confirm tie-ins on site and fabricate with a field fit allowance.</desc>
+<defs>
+<marker id="pc-flow-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#33415c"/></marker>
+</defs>
+<g fill="#eaf2fa" stroke="#0054a2" stroke-width="2">
+<rect x="80" y="20" width="240" height="44" rx="6"/>
+<rect x="80" y="94" width="240" height="44" rx="6"/>
+<rect x="80" y="268" width="240" height="44" rx="6"/>
+<rect x="80" y="442" width="240" height="44" rx="6"/>
+<rect x="80" y="516" width="240" height="44" rx="6"/>
+<rect x="440" y="178" width="200" height="44" rx="6"/>
+<rect x="440" y="352" width="200" height="44" rx="6"/>
+</g>
+<rect x="80" y="690" width="240" height="44" rx="6" fill="#0054a2" stroke="#0054a2" stroke-width="2"/>
+<g fill="#ffffff" stroke="#6f8f1c" stroke-width="2">
+<path d="M200 162L310 200L200 238L90 200z"/>
+<path d="M200 336L310 374L200 412L90 374z"/>
+<path d="M200 584L310 622L200 660L90 622z"/>
+</g>
+<g fill="none" stroke="#33415c" stroke-width="1.5" marker-end="url(#pc-flow-ar)">
+<path d="M200 64V92"/>
+<path d="M200 138V160"/>
+<path d="M200 238V266"/>
+<path d="M200 312V334"/>
+<path d="M200 412V440"/>
+<path d="M200 486V514"/>
+<path d="M200 560V582"/>
+<path d="M200 660V688"/>
+<path d="M310 200H438"/>
+<path d="M540 178V116H322"/>
+<path d="M310 374H438"/>
+<path d="M540 396V538H322"/>
+<path d="M310 622H660V200H642"/>
+</g>
+<g text-anchor="middle">
+<text x="200" y="38">Plan scan positions</text>
+<text x="200" y="56">with the tie-in owner</text>
+<text x="200" y="112">Scan and register</text>
+<text x="200" y="130">to plant survey control</text>
+<text x="200" y="196">Registration meets</text>
+<text x="200" y="212">the specified LOA?</text>
+<text x="200" y="286">Load the cloud into</text>
+<text x="200" y="304">the design tool</text>
+<text x="200" y="370">Touched by the</text>
+<text x="200" y="386">new work?</text>
+<text x="200" y="460">Model as intelligent</text>
+<text x="200" y="478">objects</text>
+<text x="200" y="534">Design and clash check</text>
+<text x="200" y="552">against model and cloud</text>
+<text x="200" y="618">Blind spot on</text>
+<text x="200" y="634">the new route?</text>
+<text x="200" y="708" fill="#ffffff">Confirm tie-ins on site,</text>
+<text x="200" y="726" fill="#ffffff">fabricate with field fit</text>
+<text x="540" y="196">Rescan or add</text>
+<text x="540" y="214">scan positions</text>
+<text x="540" y="370">Keep as point cloud</text>
+<text x="540" y="388">background</text>
+</g>
+<g font-size="12" fill="#33415c">
+<text x="320" y="192">No</text>
+<text x="208" y="256">Yes</text>
+<text x="320" y="366">No</text>
+<text x="208" y="430">Yes</text>
+<text x="320" y="614">Yes</text>
+<text x="208" y="678">No</text>
+</g>
+</svg>
+</div>
+<figcaption>Scan to model workflow on a revamp. Three checks steer the work: registration against the specified Level of Accuracy, what the new work touches, and blind spots on the new route. A failed registration or a blind spot sends the team back to scan, never forward on a guess.</figcaption>
+</figure>
+
+## What does a laser scan actually give you?
+
+A laser scan gives a point cloud: millions of measured points on every surface the scanner could see, registered into plant coordinates, with an accuracy that should be specified, not assumed. It records geometry only, so it shows where a pipe is but not its size, material or line number. Those come from modelling.
+
+A terrestrial laser scanner sweeps a beam across everything in its line of sight and records the distance to each surface. Leica rates its RTC<span data-nofact>360</span> scanner at up to <span data-nofact>2,000,000</span> points per second, with a full dome scan in under <span data-nofact>2</span> minutes and a range of <span data-nofact>0.5 m to 130 m</span>. Dozens or hundreds of scan positions are then registered together into a single point cloud, usually tied to a survey control network so it sits in plant coordinates.
+
+What a scan does not give you is intelligence. A point cloud knows where surfaces are, not that a surface is a <span data-nofact>6 inch</span> carbon steel line with a gate valve. That is the job of modelling.
+
+## How accurate is a point cloud, and what accuracy should be specified?
+
+A single scanner setup is accurate to a few millimetres, but that figure is quoted at about one standard deviation and before registration. Contracts should instead name a USIBD Level of Accuracy, stated at the <span data-nofact>95%</span> confidence level, separately for the registered cloud (measured accuracy) and the model drawn from it (represented accuracy).
+
+The figures engineers look up most often:
+
+| Item | Value | Metric equivalent | Source |
+|---|---|---|---|
+| USIBD LOA<span data-nofact>10</span> | <span data-nofact>5 cm</span> or worse; upper limit set by the specifier | Same | USIBD guide C<span data-nofact>120</span> |
+| USIBD LOA<span data-nofact>20</span> | <span data-nofact>15 mm to 5 cm</span> | Same | USIBD guide C<span data-nofact>120</span> |
+| USIBD LOA<span data-nofact>30</span> | <span data-nofact>5 mm to 15 mm</span> | Same | USIBD guide C<span data-nofact>120</span> |
+| USIBD LOA<span data-nofact>40</span> | <span data-nofact>1 mm to 5 mm</span> | Same | USIBD guide C<span data-nofact>120</span> |
+| USIBD LOA<span data-nofact>50</span> | <span data-nofact>0 to 1 mm</span> | Same | USIBD guide C<span data-nofact>120</span> |
+| Confidence level for all LOA bands | <span data-nofact>2</span> sigma, <span data-nofact>95%</span> | Same | USIBD guide C<span data-nofact>120</span> |
+| Leica RTC<span data-nofact>360</span> 3D point accuracy, one setup | <span data-nofact>1.9 mm</span> at <span data-nofact>10 m</span>, <span data-nofact>2.9 mm</span> at <span data-nofact>20 m</span>, <span data-nofact>5.3 mm</span> at <span data-nofact>40 m</span>, at <span data-nofact>68%</span> confidence, on a highly reflective target (<span data-nofact>89%</span> albedo) | Same | Leica RTC<span data-nofact>360</span> datasheet |
+| Leica RTC<span data-nofact>360</span> range accuracy | <span data-nofact>1.0 mm + 10 ppm</span>, at <span data-nofact>68%</span> confidence | Same | Leica RTC<span data-nofact>360</span> datasheet |
+| Leica RTC<span data-nofact>360</span> point spacing settings | <span data-nofact>3, 6 or 12 mm</span> at <span data-nofact>10 m</span> | Same | Leica RTC<span data-nofact>360</span> table |
+| Static laser scanning, typical | About <span data-nofact>2 mm</span> | Same | SolidComp |
+| Mobile laser scanning, typical | About <span data-nofact>5 mm</span> | Same | SolidComp |
+| PFI ES-<span data-nofact>3</span> fabricating tolerance, pipe <span data-nofact>10 in</span> and under | <span data-nofact>±1/8 in</span> | <span data-nofact>±3.2 mm</span> | Atlantis NDT, on PFI ES-<span data-nofact>3</span> (its printed <span data-nofact>3.0 mm</span> corrected) |
+| PFI ES-<span data-nofact>3</span>, pipe <span data-nofact>12 in to 24 in</span> | <span data-nofact>±3/16 in</span> | <span data-nofact>±4.8 mm</span> | Atlantis NDT, on PFI ES-<span data-nofact>3</span> |
+| PFI ES-<span data-nofact>3</span>, pipe over <span data-nofact>24 in to 36 in</span> | <span data-nofact>±1/4 in</span> | <span data-nofact>±6.4 mm</span> | Atlantis NDT, on PFI ES-<span data-nofact>3</span> |
+| Open exchange format for scan data | E<span data-nofact>57</span>, defined by ASTM E<span data-nofact>2807</span> | Not applicable | Library of Congress format description |
+
+Conversions: one inch is <span data-nofact>25.4 mm</span>, so <span data-nofact>1/8 in = 3.175 mm</span>, <span data-nofact>3/16 in = 4.7625 mm</span> and <span data-nofact>1/4 in = 6.35 mm</span>, rounded to <span data-nofact>3.2, 4.8 and 6.4 mm</span>. The LOA ranges come from the publicly posted <span data-nofact>2016</span> guide; USIBD’s current release is version <span data-nofact>3.1</span>, in force since January <span data-nofact>2025</span> according to Atlantis NDT, so check the bands against the version the contract cites.
+
+The two confidence levels are the trap. Leica states its figures at <span data-nofact>68%</span>, roughly one standard deviation, while every LOA band is stated at <span data-nofact>2</span> sigma. Roughly doubling the scanner figures, as the USIBD guide does to move from one sigma to two, gives about <span data-nofact>3.8 mm</span> at <span data-nofact>10 m</span>, <span data-nofact>5.8 mm</span> at <span data-nofact>20 m</span> and <span data-nofact>10.6 mm</span> at <span data-nofact>40 m</span>. So one setup sits in the LOA<span data-nofact>40</span> band only out to about <span data-nofact>15 m</span>; at <span data-nofact>20 m</span> it is already LOA<span data-nofact>30</span>, before any registration error is added. Doubling is slightly conservative for a 3D point error, but the conclusion holds. Atlantis NDT calls the instrument figures the least important part for this reason: a unit as-built is hundreds of setups, and what matters is the accuracy that survives registration.
+
+The USIBD specification separates measured accuracy, of the captured data, from represented accuracy, of the model or drawings made from it, because processing always adds error. Atlantis NDT places industrial as-built scopes most often at LOA<span data-nofact>20</span> or LOA<span data-nofact>30</span>. The guide also gives a short notation: <span data-nofact>30Brel-20Arel</span> asks for a measured accuracy of <span data-nofact>5 mm to 15 mm</span> checked by overlapping data sets, and a represented accuracy of <span data-nofact>15 mm to 50 mm</span> with no check of the final model. Ask for the registration residuals as a deliverable.
+
+Set those bands against the PFI ES-<span data-nofact>3</span> fabricating tolerance of about <span data-nofact>±3.2 mm</span> on pipe up to <span data-nofact>10 in</span>. Even a well registered LOA<span data-nofact>30</span> cloud is looser than that, which is why tie-in dimensions are confirmed on site and closing spools keep a field fit allowance.
+
+## How does a point cloud get into E3D or Smart 3D?
+
+Modern plant design tools read point clouds directly. The cloud is imported, tie-in points are taken from it, and new design is clash checked against both the cloud and any objects modelled from it. Parts being demolished can be removed from the cloud so the model stays current.
+
+AVEVA’s E3D Design datasheet says it can import data from any laser scanner, including FARO, Leica, Riegl, Trimble and Z+F, and use it to:
+
+- Align new design tie-in points with existing plant.
+- Check new design for clashes against the as-built point cloud, classed as hard or soft.
+- Demolish parts of the point cloud and add updated scans, so equipment being removed does not stay in the way.
+
+The same datasheet describes AI classification of scan data through AVEVA Point Cloud Manager and its CONNECT cloud platform. Classification helps find objects in the cloud; line numbers, sizes and specifications still have to be checked against site tags and line lists.
+
+Hexagon’s case study with Technip Energies shows the Smart <span data-nofact>3D</span> side on a refinery revamp. A subcontractor scanned the existing plant and cleaned the cloud. The cloud was captured in E<span data-nofact>57</span> format, converted for Hexagon’s point cloud tools, and cross-checked against the plot plan. The design team then remodelled the existing equipment and the lines connecting new to old, and used the cloud inside Smart <span data-nofact>3D</span> to get accurate tie-in locations and avoid clashes with existing items.
+
+E<span data-nofact>57</span> is the vendor-neutral exchange format defined by ASTM E<span data-nofact>2807</span>. It stores the points, their colour and intensity, and the scanner’s photographs, so agree it, the coordinate system and the registration report in the scope before capture starts.
+
+Teams then choose how much of the existing plant to model as intelligent objects. A common approach is to model only what the new work touches: the lines being tied into, the steel being modified and the equipment being replaced, and keep the rest as a point cloud background for clash checking. Modelling the whole plant is rarely worth the hours unless the operator wants a full digital twin.
+
+## Where do scan-based clash checks mislead?
+
+Scan-based clash checks mislead in three ways: areas the scanner never saw look like empty space, modelled objects are less precise than the points behind them, and clearance breaches are easy to miss when only hard clashes are checked. Good scan planning and checks against the cloud itself are the defence.
+
+SolidComp and Atlantis NDT highlight the three traps:
+
+- **Blind spots look like free space.** Areas the scanner could not see, behind equipment, under insulation, above cable trays, have no points. The software reads that as empty, so a new line routed there may hit something that was never scanned. SolidComp’s rule is that space that cannot be seen should not be accepted as free installation space.
+- **Model tolerance is coarser than scan tolerance.** Points may be accurate to a few millimetres, but modelled objects are often placed to centimetre accuracy, so tight routing should be checked against the cloud itself.
+- **Hard and soft clashes differ.** A hard clash is two objects occupying the same space. A soft clash is a breach of required clearance: no room to weld, insulate, turn a valve handwheel or reach the pump behind. Both need checking, and soft clashes are the ones a legacy drawing cannot reveal.
+
+The defence is scan planning. Agree scan positions with someone who knows where the tie-ins and new routes will go, and scan the congested areas from more positions. A short return visit to rescan a missed corner costs far less than a field rework.
+
+## What should a point cloud to 3D model package include?
+
+A brownfield scan and model package should prove the scan is accurate, hand over the data in formats the design tools can use, and close out every tie-in and clash before fabrication. Without those records, nobody can show later why a spool was cut to a given length. For a revamp, ask for:
+
+- The specified Level of Accuracy, measured and represented, with how each is checked.
+- A registration report showing the control network, scan positions and registration residuals.
+- The point cloud in an open format such as E<span data-nofact>57</span>, plus the native format for the design tool in use.
+- A list of tie-in points with coordinates taken from the scan and confirmed on site.
+- The as-built model of affected lines, with line numbers and specifications checked against site tags.
+- Clash reports for new design against both the model and the cloud, with each clash closed out.
+- A demolition list, cross-checked against the cloud.
+
+Field verification still matters. Scans show geometry, not wall thickness, internal condition or what is behind lagging. Tie-in spools are often fabricated with a field fit allowance on one end, so the welder can trim to the measured gap on site.
+
+Scanning normally happens while the plant is running. A laser scanner is electrical equipment, so in [hazardous areas](/news/hazardous-area-classification-zones-explained/) it needs either a rating for the zone or the site’s permit to work with gas testing, and the scan schedule has to fit around those permits and around operations.
+
+On a running unit, set up the survey control first, so scans taken weeks apart in different access windows still register into the same coordinates. Then scan in phases by access: open areas while the plant runs, and a separate list for what can only be reached at shutdown, such as surfaces inside insulation, confined spaces and high points that need scaffold. Those are scanned or measured when the unit is down, and the model is updated before the tie-in spools are released for fabrication.
+
+## Is scanning worth it on small revamps?
+
+For a single tie-in on an open pipe rack, a tape measure and good photographs may do. Once a revamp involves several tie-ins in a congested area, new equipment in an existing module, or work during a short shutdown window, scanning usually pays back through fewer site queries and fewer spools that do not fit.
+
+Poor plant information has a measured cost. A NIST study put the cost of inadequate interoperability in the US capital facilities industry at <span data-nofact>$15.8 billion</span> in <span data-nofact>2002</span>, across design, engineering and facility management software and redundant paper records. Owners and operators bore about two thirds of it, mostly during operation and maintenance.
+
+Brillante Engineers lists <span data-src="S2">E3D, SP3D, CADWorx and AutoCAD Plant 3D</span> among the software it uses for [3D modelling](/services/3d-modelling/). Scanning also closes one of the common gaps in [FEED or detailed engineering](/news/feed-or-detailed-engineering/): tie-ins nobody walked. The best results on brownfield work come when the scan plan, modelling scope, accuracy level and tie-in list are agreed before the scanner goes to site. Hot lines routed around existing plant then go through [pipe stress analysis](/news/pipe-stress-analysis-caesar-ii-which-lines/) like any new line.
+
+## Frequently asked questions
+
+### How accurate is laser scanning for plant revamps?
+
+Leica publishes the RTC<span data-nofact>360</span> at <span data-nofact>1.9 mm</span> 3D point accuracy at <span data-nofact>10 m</span>, <span data-nofact>2.9 mm</span> at <span data-nofact>20 m</span> and <span data-nofact>5.3 mm</span> at <span data-nofact>40 m</span>, at a <span data-nofact>68%</span> confidence level. SolidComp puts static scanning at about <span data-nofact>2 mm</span> and mobile scanning at about <span data-nofact>5 mm</span> as typical values. The Leica figures are for a single setup; the registered cloud and the model should each be specified to a USIBD Level of Accuracy.
+
+### What is the USIBD Level of Accuracy (LOA)?
+
+It is a specification that sets five accuracy bands, LOA<span data-nofact>10</span> to LOA<span data-nofact>50</span>, stated at the <span data-nofact>95%</span> confidence level. LOA<span data-nofact>20</span> is <span data-nofact>15 mm to 5 cm</span>, LOA<span data-nofact>30</span> is <span data-nofact>5 mm to 15 mm</span> and LOA<span data-nofact>40</span> is <span data-nofact>1 mm to 5 mm</span>. It separates measured accuracy, of the scan data, from represented accuracy, of the model or drawings made from it.
+
+### Can E3D and Smart 3D use point clouds?
+
+Yes. AVEVA E3D Design imports scans from the main scanner makers, places tie-in points against them and clash checks new design against the cloud. Hexagon’s Technip Energies case study describes a cloud captured in E<span data-nofact>57</span> format and displayed inside Smart <span data-nofact>3D</span> to get tie-in locations and avoid clashes with existing items.
+
+### Does the whole plant need to be modelled from the scan?
+
+Rarely. A common approach models only what the new work touches, such as tie-in lines, modified steel and replaced equipment, and keeps the rest as a point cloud background for clash checking.
+
+### Is laser scanning worth it on a small revamp?
+
+For a single tie-in on an open rack, tape and photographs may do. With several tie-ins in a congested area or a short shutdown window, scanning usually pays back through fewer site queries and fewer spools that do not fit.
+
 ## Oil trunk line engineering: pressure, surge, pigging and leak detection
 URL: https://www.brillante-engineers.com/news/oil-trunk-line-engineering-asme-b31-4/
 Date: 2026-12-20
@@ -2155,7 +2376,7 @@ Three gaps are common: vendor data that was assumed rather than confirmed, brown
 
 **Vendor data assumed, not confirmed.** A FEED that sizes foundations or nozzle loads on guessed vendor data will be redone once real data arrives. Long-lead items such as compressors and fired heaters should have at least budget quotes with dimensions and weights.
 
-**Brownfield tie-ins not walked.** Tie-in lists drawn from old drawings can be wrong. Where the existing plant has changed since its last as-built, a site survey or a laser scan turned into a [3D model](/services/3d-modelling/) during FEED costs far less than a mismatch found during the shutdown.
+**Brownfield tie-ins not walked.** Tie-in lists drawn from old drawings can be wrong. Where the existing plant has changed since its last as-built, a site survey or a [laser scan turned into a 3D model](/news/point-cloud-to-3d-model-brownfield-revamps/) during FEED costs far less than a mismatch found during the shutdown.
 
 **Safety studies at the wrong time.** A HAZOP run on preliminary P&IDs is too early: IPA found outcomes about as poor as with no HAZOP in FEED at all. Where the first HAZOP is left until detailed engineering, its actions land as changes. On IPA’s evidence the place for it is the end of FEED, on complete P&IDs.
 
