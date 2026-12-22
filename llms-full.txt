@@ -29,6 +29,33 @@ Process design services:
 - Pipelines and Piping Network Analysis
 - Field Engineering
 
+What you receive (typical deliverables; the agreed scope decides what is included):
+- Heat and material balance: Flow, pressure, temperature and composition of each main stream, for every case the plant must run.
+- Process flow diagrams and P&IDs: The whole process on a few sheets first, then every line, valve, instrument and trip.
+- Process data sheets: Duties and design conditions for vessels, exchangers, pumps and compressors, ready for mechanical design or a vendor quote.
+- Hydraulic calculations: Line sizes and pressure drops, with the pump and control valve conditions that follow from them.
+- Flare network analysis: Back pressure at each relief device when the governing relief cases are flowing.
+
+What we need from you:
+- Feed analysis, including water, hydrogen sulphide and carbon dioxide
+- Normal, maximum and turndown flow rates
+- Product or export specification
+- Pressures and temperatures at the battery limits
+- Site conditions and the utilities available
+- For a revamp, the current P&IDs and operating data
+
+Codes often named for this work:
+- API Standard 521: Pressure relief and depressuring systems
+- API Standard 520: Sizing and selection of relief devices
+- ANSI/ISA-5.1: Instrument symbols and tag letters on P&IDs
+- NFPA 15 and NFPA 20: Fixed water spray systems and fire pumps
+
+Points a check covers:
+- The simulation balance closes, and its property method suits the fluid.
+- Start-up, turndown and relief cases are covered as well as normal running.
+- P&IDs, data sheets and hydraulic calculations carry the same figures.
+- The HAZOP is held on complete P&IDs, and each action is closed on the drawing.
+
 Q: What process design services does Brillante Engineers offer?
 A: We provide end to end process engineering including concept selection, FEED preparation, process simulation, heat and material balances, PFDs, P&IDs and equipment sizing.
 
@@ -61,12 +88,38 @@ Piping services:
 - Information Drawings
 - Mechanical Analysis
 - Pipe Supports
-- 3D Modeling
+- 3D Modelling
 - Pipeline Design
 - Vendor Document Review
 - Piping Material Specification
 - Field Engineering
 - As-Built Drawings
+
+What you receive (typical deliverables; the agreed scope decides what is included):
+- Plot plan and piping plans: Equipment, racks and lines in position, with room for operation, lifting and maintenance.
+- Isometrics: Each line drawn for the fabricator, with dimensions, components and a material list.
+- Stress analysis: Results for the critical lines, with support loads for the civil design and nozzle loads for the equipment.
+- Material specification and take off: Pipe, fittings and valves by class, then the quantities to buy.
+- Line index: Size, class, design conditions and insulation for every numbered line.
+
+What we need from you:
+- P&IDs and process line data, with their issue status
+- Vendor drawings that show nozzle positions
+- Piping classes or the client’s material specification
+- Plot limits, tie-in points and prevailing wind
+- Stress criteria and allowable nozzle loads
+
+Codes often named for this work:
+- ASME B31.3: Process piping
+- ASME B31.1: Power piping
+- ASME B16.5: Flange dimensions and pressure ratings
+- API Standard 610: Centrifugal pumps, including the loads their nozzles must accept
+
+Points a check covers:
+- Each isometric matches its P&ID in size, class, valves and instrument connections.
+- The stress model carries the routing and supports shown on the final drawings.
+- Clash checks include insulation, valve handles and access space.
+- Quantities agree between the model, the isometrics and the take off.
 
 Q: What piping engineering services does Brillante Engineers provide?
 A: We offer complete piping engineering including plot plans, layouts, isometrics, stress analysis, pipe supports, 3D modelling and as-built documentation.
@@ -95,6 +148,32 @@ Static equipment services:
 - Field Engineering
 - As-Built
 
+What you receive (typical deliverables; the agreed scope decides what is included):
+- Pressure vessel, drum and column design: Shell, head, nozzle and support thicknesses, with the part that limits the rating named.
+- Heat exchanger design: TEMA type and arrangement, with the mechanical data a fabricator needs to quote.
+- Storage tank design: Shell courses, bottom, and cone or dome roof, with stability in wind and earthquake.
+- Technical specifications: Materials, welding, testing and inspection requirements for the purchase order.
+- As-built documents: Drawings and records brought into line with what was fabricated and installed.
+
+What we need from you:
+- Process data sheets with contents, operating and design conditions
+- Corrosion allowance and material limits, including sour service
+- Nozzle list, with the loads from piping
+- Wind, seismic and transport conditions
+- The construction code, and whether a code stamp is required
+
+Codes often named for this work:
+- ASME Section VIII, Division 1: Pressure vessels
+- TEMA Standards: Shell and tube heat exchangers
+- API Standard 650: Welded storage tanks close to atmospheric pressure
+- API Standard 560: Fired heaters
+
+Points a check covers:
+- Design data in the calculation match the current process data sheet.
+- Pressure, vacuum, wind, seismic, lifting and test loads are each run.
+- Every software warning has a written answer.
+- Vendor drawings are compared with the calculation and the specification before fabrication starts.
+
 Q: What static equipment engineering services does Brillante Engineers provide?
 A: We provide complete solutions for pressure vessels, storage tanks, columns, drums, heat exchangers and other critical static equipment, from design to field engineering and as-built documentation.
 
@@ -120,6 +199,32 @@ Pipeline services:
 - Hydraulic Calculations
 - Wellheads and Flowlines
 - Field Engineering
+
+What you receive (typical deliverables; the agreed scope decides what is included):
+- Hydraulic calculations: Line size, inlet and arrival pressure, and the effect of terrain and changing flow over field life.
+- Network analysis: How wells, flowlines and headers share flow and pressure when one part changes.
+- Pipeline design: Route, wall thickness and material specification, with the crossings and valves the route calls for.
+- Wellhead and flowline design: Connections from each well to the manifold, with room left for well work.
+- Field engineering: Answers to site queries while the line is built, then as-built documents.
+
+What we need from you:
+- Fluid composition, water cut and gas to oil ratio
+- Flow rates by year, and the arrival pressure required
+- Route survey, ground levels and soil data
+- Crossings, land limits and lines owned by others
+- Pigging, inspection and leak detection requirements
+
+Codes often named for this work:
+- ASME B31.4: Pipelines for liquids and slurries
+- ASME B31.8: Gas transmission, gathering and distribution lines
+- API Specification 5L: Line pipe
+- API Specification 6A: Wellhead and tree equipment
+
+Points a check covers:
+- Wall thickness allows for location, corrosion and construction loads as well as pressure.
+- Surge and shut-in pressures stay inside the limit the code allows.
+- The elevation profile in the hydraulic model matches the route survey.
+- The test pressure suits both the highest and the lowest point of each test section.
 
 Q: Does Brillante Engineers design pipelines?
 A: Yes. Pipeline is one of the engineering disciplines Brillante Engineers covers, alongside process, piping, mechanical, electrical, instrumentation and control, and civil and structure.
@@ -156,6 +261,32 @@ Electrical services:
 - Cathodic Protection Design
 - Electrical Heat Tracing Systems
 
+What you receive (typical deliverables; the agreed scope decides what is included):
+- Single line diagrams: Supply, transformers, switchboards and protection on one drawing.
+- Load analysis and schedules: Running, standby and starting loads, which set transformer, generator and cable sizes.
+- Hazardous area classification: Zones drawn in plan and section, with the gas group and temperature class equipment must meet.
+- Cable, lighting and earthing layouts: Routes, fittings and the earth grid, with schedules for the installer.
+- Specifications and requisitions: The technical requirements vendors quote against, then a review of what they offer.
+
+What we need from you:
+- Equipment list with motor ratings and duty
+- Supply voltage, frequency and fault level from the utility
+- P&IDs and plot plan, for the hazardous area drawings
+- Soil resistivity, ambient temperature and site altitude
+- Which loads must keep running when the supply fails
+
+Codes often named for this work:
+- IEC 60079-10-1: Classification of areas with explosive gas
+- IEC 60079-14: Electrical installations in explosive atmospheres
+- IEC 60909-0: Calculation of short-circuit currents
+- IEC 62305: Protection against lightning
+
+Points a check covers:
+- The load list agrees with the latest mechanical equipment list.
+- Each cable passes on current, voltage drop and short circuit; the hardest of the three sets the size.
+- Protection is graded so that the breaker nearest the fault trips first.
+- Each item in a zone has a certificate that fits the zone, gas group and temperature class.
+
 Q: What electrical engineering services does Brillante Engineers provide?
 A: We deliver complete electrical engineering including power distribution, substation design, hazardous area classification, lighting, grounding, protection systems and specialised industrial installations.
 
@@ -182,7 +313,7 @@ Instrumentation services:
 - FGS System Design
 - Field Instrumentation Design
 - Control Valves
-- Analyzers and Field Devices
+- Analysers and Field Devices
 - Instrumentation Construction Design
 - Cable and Cable Tray Design
 - Control Room and Rack Room Design
@@ -191,7 +322,7 @@ Instrumentation services:
 - Control Philosophy and Control Narratives
 - Logic and Loop Diagrams
 - Cause and Effect Diagrams
-- Instrument Datasheets
+- Instrument Data Sheets
 - Material Requisition, Vendor Documents Review
 - Hook-up Drawings
 - Instrument Location Plans
@@ -199,6 +330,31 @@ Instrumentation services:
 - Control Room Design Layouts
 - Wiring Termination Drawings
 - Material Take Off and Bill of Quantities
+
+What you receive (typical deliverables; the agreed scope decides what is included):
+- Control philosophy and narratives: How the plant starts, runs and stops, in words, before any logic is drawn.
+- Cause and effect diagrams: Which signal trips which valve or motor, on a chart operators can read.
+- Instrument data sheets: Range, materials, connections and certification for each tag, control valves included.
+- Logic, loop and hook-up drawings: Each signal from field device to control system, and how the device is installed.
+- Room and cable layouts: Control room, rack room, cable tray and wiring termination drawings.
+
+What we need from you:
+- P&IDs, with process data for each instrument and valve
+- HAZOP actions and the safety integrity level of each trip
+- Control system make, or the rules for choosing one
+- Hazardous area drawings
+- Signal, alarm and tag numbering standards
+
+Codes often named for this work:
+- IEC 61511: Safety instrumented systems for the process industry
+- ANSI/ISA-5.1: Instrument symbols and identification
+- IEC 60534-2-1: Control valve sizing equations
+
+Points a check covers:
+- Every tag on the P&ID has one data sheet and one place on the location plan.
+- Cause and effect charts agree with the logic diagrams and the HAZOP actions.
+- Control valves are sized for minimum and maximum flow as well as normal flow.
+- The FAT proves the system at the vendor’s works; the SAT proves it again once wired on site.
 
 Q: What instrumentation engineering services does Brillante Engineers provide?
 A: We deliver complete instrumentation solutions including process control systems, PLC and SCADA, ESD, FGS, field instrumentation and control room design, from concept to commissioning.
@@ -237,6 +393,32 @@ Civil and structure services:
 - Perimeter Fencing and Gate Systems
 - Culvert Design and Installation
 
+What you receive (typical deliverables; the agreed scope decides what is included):
+- Grading, roads and drainage: Finished levels, paving and sewers, so that rain and spills leave by a planned route.
+- Foundation design: Shallow or deep foundations, with reinforcement, anchor bolts and top of concrete levels.
+- Steel and concrete structures: Pipe racks, equipment supports and plant buildings, with member sizes and connections.
+- Dynamic foundation analysis: Natural frequency and vibration limits checked for rotary equipment.
+- Tank dikes and containment: Walls and floors sized for the spill volume the project must hold.
+
+What we need from you:
+- Soil investigation report and groundwater level
+- Topographic survey and site datum
+- Equipment weights: empty, operating and under test
+- Pipe support loads from the stress analysis
+- Wind, seismic and live load requirements
+
+Codes often named for this work:
+- ASCE/SEI 7: Design loads for buildings and other structures
+- ACI 318: Structural concrete
+- ANSI/AISC 360: Structural steel buildings
+- ACI 351.3R: Foundations for dynamic equipment
+
+Points a check covers:
+- Loads in the structural model match the latest vendor and piping figures.
+- Foundations are checked for bearing, settlement, sliding, overturning and uplift.
+- Anchor bolt positions are compared with the vendor’s certified drawing before concrete is poured.
+- Foundations, trenches, drains and cables are checked together for clashes below ground.
+
 Q: What civil and structural engineering services does Brillante Engineers offer?
 A: We provide complete civil and structural design including site development, foundations, steel and concrete structures, industrial buildings, tanks, pipe racks and equipment supports.
 
@@ -269,6 +451,30 @@ Software we use:
 - PV Elite (Pressure Vessel Design)
 - E-Tank (Storage Tank Design)
 - AutoCAD (Design and Drafting)
+
+What you receive (typical deliverables; the agreed scope decides what is included):
+- Multi-discipline 3D model: Equipment, piping, structure, cable tray and instruments in one coordinate system.
+- Model from a point cloud: The existing plant modelled where new work will touch it, with tie-ins located.
+- Piping plans and isometrics: Drawings taken from the model, so that a change is made in one place.
+- Layouts: Plan and elevation views for reviews of access, lifting and maintenance.
+
+What we need from you:
+- P&IDs, equipment data and the plot plan
+- For existing plant, the point cloud with its survey control
+- The modelling software and version your team uses
+- Piping classes and the component catalogue
+- Tag, layer and file naming rules
+- Model review stages and who attends them
+
+Codes often named for this work:
+- USIBD Level of Accuracy: How closely a scan, and the model made from it, must match the plant
+- ASTM E2807: The E57 file format, for moving point clouds between programs
+
+Points a check covers:
+- The clash report covers insulation and access space as well as solid parts.
+- Each clash is closed, or accepted with a name against it.
+- Line numbers, sizes and classes in the model agree with the P&IDs.
+- Tie-in points are compared with the scan or with a measurement on site.
 
 Q: Which 3D modelling software does Brillante Engineers use?
 A: Brillante Engineers performs 3D modelling in E3D, SP3D, CADWorx and AutoCAD Plant 3D.
@@ -303,6 +509,30 @@ From tender documents to a compiled bid:
 - Procedures and specifications
 - Cost estimates
 - Proposal compilation
+
+What you receive (typical deliverables; the agreed scope decides what is included):
+- Tender review: A project synopsis, the scope of work and a list of queries for the client.
+- Pre-bid engineering: PFDs, P&IDs, layouts and data sheets, taken as far as the price needs.
+- Evaluated vendor quotes: A technical and commercial comparison of the offers, with deviations listed.
+- Take off and bill of quantities: Quantities by discipline, tied to the drawings they came from.
+- Cost estimate and compiled proposal: The price build-up and the documents the tender asks for.
+
+What we need from you:
+- The complete ITB, with every addendum and clarification
+- Submission date and your internal review dates
+- Your preferred vendors and the client’s approved list
+- Construction rates and past cost data, or who will supply them
+- Commercial terms: currency, taxes, bonds and escalation
+
+Codes often named for this work:
+- AACE 18R-97: Estimate classes for the process industries, by level of project definition
+- AACE 34R-05: What a basis of estimate should record
+
+Points a check covers:
+- Every ITB clause has an answer: comply, clarify or deviate.
+- Vendor offers cover the same scope before their prices are compared.
+- Large quantities are compared with a second source, such as a similar plant.
+- Assumptions and exclusions in the estimate also appear in the proposal.
 
 Q: What proposal support services does Brillante Engineers provide?
 A: We offer end to end proposal support including ITB review, scope definition, engineering inputs, vendor coordination, cost estimation and final proposal compilation.
@@ -522,11 +752,15 @@ Yes, if the contract names every company standard with its revision and order of
 
 Through named leads on both sides, a numbered query register with owners and dates, written replies to every review comment, and a short weekly call in the shared working hours.
 
+***
+
+To see whether a Lahore office fits your project, read through [our nine disciplines](/services/) and [put your first question to us](/contact/#enquiry).
+
 ## From point cloud to 3D model: laser scanning for brownfield revamps
 URL: https://www.brillante-engineers.com/news/point-cloud-to-3d-model-brownfield-revamps/
 Date: 2026-12-21
 
-Turning a point cloud into a 3D model is how a brownfield revamp gets designed against the plant as it really is, because the drawings almost never match the plant. Lines were rerouted, supports added and equipment swapped over years of operation, and nobody updated the isometrics. Laser scanning captures the plant as it stands, as millions of measured points, so new piping can be designed against reality instead of against old paper.
+Turning a point cloud into a 3D model is how a brownfield revamp gets designed against the plant as it really is, because the drawings often no longer match the plant. Lines were rerouted, supports added and equipment swapped over years of operation, and the isometrics were not always updated. Laser scanning captures the plant as it stands, as millions of measured points, so new piping can be designed against reality instead of against old paper.
 
 **Key points**
 
@@ -742,6 +976,10 @@ Rarely. A common approach models only what the new work touches, such as tie-in 
 ### Is laser scanning worth it on a small revamp?
 
 For a single tie-in on an open rack, tape and photographs may do. With several tie-ins in a congested area or a short shutdown window, scanning usually pays back through fewer site queries and fewer spools that do not fit.
+
+***
+
+With a scan in hand, or a revamp that needs one, look at our [3D modelling](/services/3d-modelling/) page and [describe the area and its tie-ins](/contact/?discipline=3d-modelling#enquiry).
 
 ## Oil trunk line engineering: pressure, surge, pigging and leak detection
 URL: https://www.brillante-engineers.com/news/oil-trunk-line-engineering-asme-b31-4/
@@ -981,7 +1219,7 @@ The design basis should fix the crude, the flows, the delivery conditions, the c
 | Route constraints: rivers, roads, other pipelines, terrain, access | Crossing design, valve sites, construction method |
 | Pigging, surge, test and leak detection philosophies | Trap locations, valve closure times, test sections, meters and instruments |
 
-Brillante Engineers lists <span data-src="S2">Oil Trunk Lines</span> among its major projects. The project details are not published here; this is general design guidance. Hydraulics, surge and route work sit with Brillante's [pipeline engineering](/services/pipeline-engineering/) team.
+Brillante Engineers lists [<span data-src="S2">Oil Trunk Lines</span>](/projects/#oil-trunk-lines) among its major projects. The project details are not published here; this is general design guidance. Hydraulics, surge and route work sit with Brillante's [pipeline engineering](/services/pipeline-engineering/) team.
 
 ## Frequently asked questions
 
@@ -1005,6 +1243,10 @@ ASME <span data-nofact>B31.4</span> is a widely used code for liquid hydrocarbon
 
 Under the US rule <span data-nofact>49 CFR 195.444</span>, every single-phase hazardous liquid line needs an effective leak detection system, and any computer-based (CPM) system must comply with API RP <span data-nofact>1130</span>. Common methods are mass or volume balance, real-time transient models and pressure point analysis. Each is only as good as the meters and instruments designed into the line.
 
+***
+
+Planning a crude line, or pushing more through an old one? See what our [pipeline engineering](/services/pipeline-engineering/) covers, then [send the route and the flow rates](/contact/?discipline=pipeline-engineering#enquiry).
+
 ## Well manifolds and flowlines for multi-well pads
 URL: https://www.brillante-engineers.com/news/well-manifolds-flowlines-multi-well-pads/
 Date: 2026-12-19
@@ -1019,7 +1261,7 @@ On a multi-well pad, the well manifold and flowlines decide how flexibly the fie
 - A test header with clean isolation, separate high and low pressure headers, and spare slots give the operator control of the field.
 - Erosion and corrosion monitoring points are cheap at design and awkward to retrofit.
 
-Brillante's major projects include <span data-src="S2">2 x 100 Slot Well Manifolds</span> and <span data-src="S2">Wellheads and Flowlines</span>. The project details are not published here; this is general design guidance.
+Brillante's major projects include [<span data-src="S2">2 x 100 Slot Well Manifolds</span>](/projects/#well-manifolds) and [<span data-src="S2">Wellheads and Flowlines</span>](/projects/#wellheads-flowlines). The project details are not published here; this is general design guidance.
 
 ## What does a well manifold do on a multi-well pad?
 
@@ -1108,7 +1350,7 @@ A well manifold collects the flowlines from each well and routes every well to a
 <figcaption>Simplified routing of a pad well manifold with one production header and one test header. Each well can go to production or test through its own block valves; the spare slot is blinded until the well is drilled. Larger pads add high and low pressure headers in the same way.</figcaption>
 </figure>
 
-Every flowline has a branch and a block valve on each header. Moving a well to test means closing its production valve and opening its test valve, with nothing to unbolt. The test separator then measures that well's oil, gas and water, and those periodic tests are how the pad's total metered production is allocated back to each well. Multiphase meters can do the same job without a separator, at a price, so the test header and test separator remain the measuring tool on many pads and deserve the same care as the production line.
+Every flowline has a branch and a block valve on each header. Moving a well to test means opening its test valve first, then closing its production valve, so the flowing well is never blocked in. Nothing is unbolted. Follow the site's written procedure. The test separator then measures that well's oil, gas and water, and those periodic tests are how the pad's total metered production is allocated back to each well. Multiphase meters can do the same job without a separator, at a price, so the test header and test separator remain the measuring tool on many pads and deserve the same care as the production line.
 
 Three routing points matter most. The IEPTC encyclopedia entry on gathering systems makes the same three, and they are easy to get wrong:
 
@@ -1247,6 +1489,10 @@ The production header carries the combined flow of most wells to the production 
 
 Enough for every well the drilling plan might add. Leave slots, valves or at least blind tees, because adding a branch to a live header is far harder than opening a blind.
 
+***
+
+Adding wells to a pad touches the header, the flowlines and the test line together. Our [pipeline engineering](/services/pipeline-engineering/) page sets out that work; [contact us](/contact/?discipline=pipeline-engineering#enquiry) with the well count and pressures.
+
 ## Fired heater engineering basics for operators
 URL: https://www.brillante-engineers.com/news/fired-heater-engineering-basics/
 Date: 2026-12-18
@@ -1278,10 +1524,10 @@ Small and medium duties, such as charge heaters, reboilers and hot oil heaters, 
 
 | Configuration | Layout | Strength | Limitation | Typical service |
 |---|---|---|---|---|
-| Vertical cylindrical | Vertical tubes in a circle, burners on the floor firing upward | Small plot, low cost, simple structure | Tubes heated from one side; height-to-diameter is limited | Charge heaters, reboilers, hot oil |
-| Cabin | Tubes on sloped hip walls, floor burners | Compact, flexible tube layout | Complex refractory shape, largely one-sided heating | Small process and packaged heaters |
-| Box or twin-cell | Rectangular cells, wall or floor burners | Large duty in one structure, more flux options | Large footprint, more steel, harder draft balance | Large charge heaters, crude and vacuum |
-| Terrace wall or down-fired | Burners on a ledge or roof firing along the wall | Very even flux for high severity | Complex, costly, sensitive to flame pattern | Steam cracking, reforming |
+| Vertical cylindrical | A ring of upright tubes around floor burners that fire up the middle | Takes little ground and is the cheapest to build | Flame reaches one face of each tube, and the shell can only be so tall for its width | Reboilers, hot oil, smaller charge heaters |
+| Cabin | Tubes along sloping side walls above floor burners | Fits many tube arrangements in little space | Refractory is awkward to build; tubes are heated mostly from one side | Smaller process and packaged units |
+| Box or twin-cell | One or two rectangular chambers, fired from the floor or the walls | Handles a big duty in a single unit and lets the designer choose how heat is spread | Needs more ground and steel, and draft is harder to keep even between cells | Crude and vacuum units, big charge heaters |
+| Terrace wall or down-fired | Burners on wall ledges or in the roof, with the flame running along the refractory | Spreads heat evenly enough for severe duties | Costs more, has more parts, and a poor flame shape shows at once | Reformers and cracking furnaces |
 
 Source: the IEPTC encyclopedia's configuration table, condensed. Two limits come up in every design review of a vertical cylindrical heater. IEPTC gives a height-to-inside-diameter ratio of <span data-nofact>2.75</span> as a commonly applied maximum, and a volumetric heat release ceiling of <span data-nofact>16,000 Btu/h per cubic foot</span> of firebox, about <span data-nofact>166 kW/m³</span>. The Esteem Projects worked examples check against the same <span data-nofact>16,000</span> figure.
 
@@ -1404,7 +1650,7 @@ A worked case for a gas fired heater with a stack at <span data-nofact>300 °C</
 
 1. Excess air from oxygen, using the same source's conversion (excess air equals <span data-nofact>92</span> times oxygen, divided by <span data-nofact>21</span> minus oxygen): <span data-nofact>92 × 4 / 17 = 21.6%</span>. At <span data-nofact>2%</span> oxygen it is <span data-nofact>92 × 2 / 19 = 9.7%</span>.
 2. Efficiency today: <span data-nofact>100 − 300/20 − 4/2 = 100 − 15 − 2 = 83%</span>.
-3. Trim oxygen to <span data-nofact>2%</span> with the damper and registers: <span data-nofact>100 − 15 − 1 = 84%</span>. For the same duty, fuel falls by <span data-nofact>1 − 83/84</span>, about <span data-nofact>1.2%</span>.
+3. Trim oxygen to <span data-nofact>2%</span> with the damper and registers: <span data-nofact>100 − 15 − 1 = 84%</span>. For the same duty, fuel falls by <span data-nofact>1 − 83/84</span>, about <span data-nofact>1.2%</span>. Trim only with working oxygen and carbon monoxide readings, and stop before carbon monoxide rises. If the firebox is short of air, cut fuel first; do not add air suddenly.
 4. Add convection surface or an air preheater to reach a <span data-nofact>150 °C</span> stack: <span data-nofact>100 − 7.5 − 1 = 91.5%</span>. Against today, fuel falls by <span data-nofact>1 − 83/91.5</span>, about <span data-nofact>9.3%</span>.
 
 As a check against a real case, Ipieca reports an air preheater study that took a stack from <span data-nofact>260 °C</span> to <span data-nofact>140 °C</span> and fuel efficiency from <span data-nofact>83.8%</span> to <span data-nofact>89.4%</span>. The shortcut predicts <span data-nofact>120 / 20 = 6</span> points for that change; the study found <span data-nofact>5.6</span>. Treat the rule as a screening number and confirm any change with the heater's own rating.
@@ -1427,12 +1673,12 @@ Most fired heater failures show up first as a trend on the control screen: tube 
 
 | What the operator sees | Likely cause | First response |
 |---|---|---|
-| Tube metal temperature and pass pressure drop rising at steady firing | Coke building inside the tubes | Reduce firing and severity, rebalance passes, plan decoking |
-| Bright patch or hot spot on a tube | Flame impingement: long or misaligned flame, closed register, damaged tip, low draft | Adjust registers and draft, inspect the tips |
+| Tube skin temperature and pass pressure drop both creep up while firing is unchanged | Coke is lining the tubes | Fire less, even out the pass flows and plan a decoking |
+| One part of a tube glows brighter than the rest | A flame is touching it, because of a poor register setting, a damaged tip or too little draft | Correct registers and draft, then check the burner tips |
 | Draft at or above zero, hot casing, leaking peepholes | Damper or fan fault, blocked flue path, overfiring | Reduce firing, restore draft, trip if draft cannot be restored |
-| Stack temperature and convection draft loss rising at the same duty | Soot, ash or salts fouling the convection tubes | Soot blowing, water washing or steam lancing |
+| Hotter stack and more draft lost across the convection section, duty unchanged | Convection tubes are coated with soot, ash or salts | Clean them: soot blowers, steam lances or a water wash |
 | Low flow alarm on a pass with a fast tube temperature rise | Loss of process flow | Trip the burners on low flow; never restore flow into an overheated coil |
-| Tube bulging, bowing, growing diameter or heavy scale | Creep from running above design metal temperature | Trip and isolate, depressurise, review the temperature history |
+| A tube has swollen, bowed or scaled heavily | The metal has run hotter than its design allows and is creeping | Trip, isolate and depressurise, then go through the temperature records |
 | Rumbling, a pressure pulse, flame out of a burner opening | Afterburning or puff-back: unburnt fuel lighting late after a flame failure or rich light-off | Trip, purge, find the cause before relighting |
 | Corrosion or leaks at the cold end of an air preheater | Flue gas cooled below its acid dew point | Raise the cold-end temperature, manage fuel sulphur, inspect and repair |
 
@@ -1472,6 +1718,10 @@ IEPTC lists a flame too long or misaligned, a closed air register, a damaged bur
 ### How is heater tube metal temperature monitored?
 
 With tube skin thermocouples on the radiant tubes, checked often and trended per pass, plus infrared surveys of the whole radiant section, which IEPTC notes catch hot spots that a few thermocouples can miss.
+
+***
+
+Fired heaters are part of our [mechanical and static equipment](/services/mechanical-engineering/) work. For a new one, or a change of duty on an old one, [write to us](/contact/?discipline=mechanical-engineering#enquiry) with the duty and the fuel.
 
 ## Hazardous area classification: how zones are set and what they decide
 URL: https://www.brillante-engineers.com/news/hazardous-area-classification-zones-explained/
@@ -1604,16 +1854,16 @@ Four properties of the gas do most of the work. Relative density decides whether
 | Methane | <span data-nofact>0.55</span> | <span data-nofact>4.4</span> | <span data-nofact>600 °C</span> | <span data-nofact>T1</span> | IIA | Good: lighter than air |
 | Ethylene | <span data-nofact>0.97</span> | <span data-nofact>2.3</span> | <span data-nofact>440 °C</span> | <span data-nofact>T2</span> | IIB | Between the two limits: assess |
 | Propane | <span data-nofact>1.56</span> | <span data-nofact>1.7</span> | <span data-nofact>450 °C</span> | <span data-nofact>T2</span> | IIA | Fair: heavier than air |
-| Hydrogen sulfide | <span data-nofact>1.19</span> | <span data-nofact>4.0</span> | <span data-nofact>260 °C</span> | <span data-nofact>T3</span> | IIB | Between the two limits: assess |
+| Hydrogen sulphide | <span data-nofact>1.19</span> | <span data-nofact>4.0</span> | <span data-nofact>260 °C</span> | <span data-nofact>T3</span> | IIB | Between the two limits: assess |
 | Hydrogen | <span data-nofact>0.07</span> | <span data-nofact>4.0</span> | <span data-nofact>560 °C</span> | <span data-nofact>T1</span> | IIC | Good: lighter than air |
 
-Sources: IS/IEC <span data-nofact>60079-20-1</span>:<span data-nofact>2010</span> data tables (methane’s relative density is printed on its firedamp entry, the same gas); last column, the PCIC tutorial’s open-air rule of below <span data-nofact>0.8</span> and <span data-nofact>1.2</span> or more.
+Sources: IS/IEC <span data-nofact>60079-20-1</span>:<span data-nofact>2010</span> data tables (methane’s relative density is printed on its firedamp entry, the same gas); last column, the PCIC tutorial’s open-air rule of below <span data-nofact>0.8</span> and <span data-nofact>1.2</span> or more. ISO/IEC <span data-nofact>80079-20-1</span>:<span data-nofact>2017</span> has replaced the <span data-nofact>2010</span> edition, so check values against it before design. Zones cover ignition only: hydrogen sulphide also needs a toxic gas assessment.
 
 Three things in this table catch projects out:
 
 - **Propane is <span data-nofact>T2</span>, not <span data-nofact>T1</span>.** Class <span data-nofact>T1</span> needs an autoignition temperature above <span data-nofact>450 °C</span>, and the standard gives propane exactly <span data-nofact>450 °C</span>. Other publishers print slightly different figures for the same gas, so the classification report should name its data source.
-- **Hydrogen sulfide is the lowest here.** At <span data-nofact>260 °C</span> it needs <span data-nofact>T3</span> equipment, and its relative density of <span data-nofact>1.19</span> sits just below the heavier-than-air limit, so its open-air availability has to be argued, not assumed.
-- **Mixtures need a stated basis.** The PCIC tutorial’s worksheet rated a dehydration plant gas of <span data-nofact>60%</span> methane with <span data-nofact>13.5%</span> hydrogen sulfide as IIA and <span data-nofact>T1</span>, from a mole-weight average of ignition temperatures. That is an estimate, not a measured value. Rating the stream by its lowest-ignition component, here hydrogen sulfide at IIB and <span data-nofact>T3</span>, or by a test, is the cautious choice. Whichever basis is used belongs in the report.
+- **Hydrogen sulphide is the lowest here.** At <span data-nofact>260 °C</span> it needs <span data-nofact>T3</span> equipment, and its relative density of <span data-nofact>1.19</span> sits just below the heavier-than-air limit, so its open-air availability has to be argued, not assumed.
+- **Mixtures need a stated basis.** The PCIC tutorial’s worksheet rated a dehydration plant gas of <span data-nofact>60%</span> methane with <span data-nofact>13.5%</span> hydrogen sulphide as IIA and <span data-nofact>T1</span>, from a mole-weight average of ignition temperatures. That is an estimate, not a measured value. Rating the stream by its lowest-ignition component, here hydrogen sulphide at IIB and <span data-nofact>T3</span>, or by a test, is the cautious choice. Whichever basis is used belongs in the report.
 
 ## What goes into and comes out of a hazardous area classification study?
 
@@ -1660,7 +1910,7 @@ IECEx’s overview of the <span data-nofact>2024</span> edition of IEC <span dat
 | <span data-nofact>T5</span> | Above <span data-nofact>100 °C</span>, up to <span data-nofact>135 °C</span> | <span data-nofact>T5</span> and <span data-nofact>T6</span> | <span data-nofact>100 °C</span> |
 | <span data-nofact>T6</span> | Above <span data-nofact>85 °C</span>, up to <span data-nofact>100 °C</span> | <span data-nofact>T6</span> only | <span data-nofact>85 °C</span> |
 
-Sources: IS/IEC <span data-nofact>60079-20-1</span> Table <span data-nofact>1</span> for the ranges; IECEx overview of IEC <span data-nofact>60079-14</span>:<span data-nofact>2024</span> for the classes allowed; TÜV SÜD for the maximum surface temperatures. Worked for hydrogen sulfide: its <span data-nofact>260 °C</span> is above <span data-nofact>200 °C</span> but not above <span data-nofact>300 °C</span>, so it needs <span data-nofact>T3</span>, and a <span data-nofact>T3</span> surface at its <span data-nofact>200 °C</span> limit is still <span data-nofact>60 °C</span> below the gas’s ignition point.
+Sources: IS/IEC <span data-nofact>60079-20-1</span> Table <span data-nofact>1</span> for the ranges; IECEx overview of IEC <span data-nofact>60079-14</span>:<span data-nofact>2024</span> for the classes allowed; TÜV SÜD for the maximum surface temperatures. Worked for hydrogen sulphide: its <span data-nofact>260 °C</span> is above <span data-nofact>200 °C</span> but not above <span data-nofact>300 °C</span>, so it needs <span data-nofact>T3</span>, and a <span data-nofact>T3</span> surface at its <span data-nofact>200 °C</span> limit is still <span data-nofact>60 °C</span> below the gas’s ignition point.
 
 Every Ex device bought, its certificate and its installation method then trace back to the zone drawing. A late change to a zone boundary after equipment is ordered can mean replacing motors, junction boxes, lighting and instruments, so classification is one of the earliest electrical deliverables on a project.
 
@@ -1676,7 +1926,7 @@ Most classification errors come from shortcuts: zone extents copied from another
 
 Many operators also add their own [company standards](/news/working-with-lahore-design-office-from-gulf/) on top of IEC or API practice. Saudi Aramco’s own electrical area classification standard, for example, is written as a set of modifications to the API recommended practice. The project specification should name which document governs before the study starts.
 
-Brillante Engineers lists <span data-src="S2">Electrical</span> and <span data-src="S2">Instrumentation & Control</span> among its engineering disciplines; see [electrical engineering](/services/electrical-engineering/) and instrumentation and control engineering. A classification started during [FEED](/news/feed-or-detailed-engineering/) gives procurement zone drawings before the first Ex order. Sour gas plants such as an [amine sweetening unit](/news/amine-sweetening-unit-design/) are where the hydrogen sulfide rows above decide real purchases. The method, the governing code, the gas data source and the ventilation assumptions belong in the kickoff minutes, because every Ex certificate bought later depends on them.
+Brillante Engineers lists <span data-src="S2">Electrical</span> and <span data-src="S2">Instrumentation & Control</span> among its engineering disciplines; see [electrical engineering](/services/electrical-engineering/) and instrumentation and control engineering. A classification started during [FEED](/news/feed-or-detailed-engineering/) gives procurement zone drawings before the first Ex order. Sour gas plants such as an [amine sweetening unit](/news/amine-sweetening-unit-design/) are where the hydrogen sulphide rows above decide real purchases. The method, the governing code, the gas data source and the ventilation assumptions belong in the kickoff minutes, because every Ex certificate bought later depends on them.
 
 ## Frequently asked questions
 
@@ -1696,9 +1946,13 @@ IEC <span data-nofact>60079-10-1</span> is the international standard for gas at
 
 Under IEC <span data-nofact>60079-14</span>, Zone <span data-nofact>1</span> needs equipment with protection level Gb or Ga. It must also suit the gas group and carry a temperature class whose maximum surface temperature stays below the gas’s autoignition temperature, and an ambient rating that covers the site.
 
-### What temperature class does hydrogen sulfide need?
+### What temperature class does hydrogen sulphide need?
 
-IEC <span data-nofact>60079-20-1</span> gives hydrogen sulfide an autoignition temperature of <span data-nofact>260 °C</span>, which places it in temperature class <span data-nofact>T3</span> and gas group IIB. Equipment marked <span data-nofact>T3</span>, <span data-nofact>T4</span>, <span data-nofact>T5</span> or <span data-nofact>T6</span> is suitable, because a <span data-nofact>T3</span> surface stays at <span data-nofact>200 °C</span> or below.
+IEC <span data-nofact>60079-20-1</span> gives hydrogen sulphide an autoignition temperature of <span data-nofact>260 °C</span>, which places it in temperature class <span data-nofact>T3</span> and gas group IIB. Equipment marked <span data-nofact>T3</span>, <span data-nofact>T4</span>, <span data-nofact>T5</span> or <span data-nofact>T6</span> is suitable, because a <span data-nofact>T3</span> surface stays at <span data-nofact>200 °C</span> or below.
+
+***
+
+Are your zone drawings older than the plant they describe? Hazardous area classification is part of our [electrical engineering](/services/electrical-engineering/) work, and you can [ask about a review here](/contact/?discipline=electrical-engineering#enquiry).
 
 ## What a good pressure vessel calculation package contains
 URL: https://www.brillante-engineers.com/news/pressure-vessel-calculation-package-pv-elite/
@@ -1857,7 +2111,7 @@ Two review points follow. The E in the calculation must match the radiography on
 
 The hydrotest pressure for a Division <span data-nofact>1</span> vessel is set from the MAWP, raised by a code factor and adjusted for how much stronger the materials are at test temperature than at design temperature. The package should state the basis used and the pressure at both the top and the bottom of the vessel in its test position.
 
-UG-<span data-nofact>99</span> sets the standard hydrostatic test at <span data-nofact>1.3</span> times the MAWP, multiplied by the lowest ratio of allowable stress at test temperature to allowable stress at design temperature among the vessel’s materials. UG-<span data-nofact>100</span> covers pneumatic testing at <span data-nofact>1.1</span> times that basis where a hydrotest is not practical. The NRC course notes add that, after reaching test pressure, the pressure is lowered for the visual examination of the joints, to the test pressure divided by <span data-nofact>1.3</span>.
+UG-<span data-nofact>99</span> sets the standard hydrostatic test at <span data-nofact>1.3</span> times the MAWP, multiplied by the lowest ratio of allowable stress at test temperature to allowable stress at design temperature among the vessel’s materials. UG-<span data-nofact>100</span> covers pneumatic testing at <span data-nofact>1.1</span> times that basis where a hydrotest is not practical. A pneumatic test stores far more energy than a water test, so it needs its own hazard assessment and exclusion zone. The NRC course notes add that, after reaching test pressure, the pressure is lowered for the visual examination of the joints, to the test pressure divided by <span data-nofact>1.3</span>.
 
 PV Elite’s quick start guide lists the bases a user can choose, including UG-<span data-nofact>99</span>(b), UG-<span data-nofact>99</span>(c), the design pressure variant in footnote <span data-nofact>35</span>, UG-<span data-nofact>100</span> and the European PED rule, and it asks for the test position because that sets the static head. It notes that most vessels are tested horizontal. Water adds about <span data-nofact>0.0981 bar</span> per metre of height, as Ahrom Labs sets out, so the position changes the pressure at the bottom. The table uses the design pressure as the basis, the footnote <span data-nofact>35</span> option, so its figures differ from a test on the shell’s calculated MAWP:
 
@@ -1927,6 +2181,10 @@ The component with the lowest maximum allowable working pressure, which sets the
 ### Why does MDMT matter for carbon steel vessels?
 
 Under UCS-<span data-nofact>66</span>, whether a carbon steel part needs impact testing depends on its material group, governing thickness and the MDMT. A thick flange can need testing when the shell does not, and blowdown, upsets or autorefrigeration can chill the wall far below normal.
+
+***
+
+We design vessels, columns and drums in PV Elite; the scope is on the [mechanical and static equipment](/services/mechanical-engineering/) page. The main design conditions, sent through the [enquiry form](/contact/?discipline=mechanical-engineering#enquiry), are enough to start the conversation.
 
 ## Pipe stress analysis with CAESAR II: which lines need it and why
 URL: https://www.brillante-engineers.com/news/pipe-stress-analysis-caesar-ii-which-lines/
@@ -2150,6 +2408,10 @@ Sustained (weight plus pressure), expansion (thermal displacement stress range),
 
 Equipment standards such as API <span data-nofact>610</span> set their own nozzle allowables, which are low and are checked separately from code stress. Extra bends, guides or spring supports are the usual fixes, and each needs space reserved early in layout.
 
+***
+
+Stress analysis in CAESAR II is one part of our [piping engineering](/services/piping-engineering/). When you want a critical line list drawn up or checked, [get in touch](/contact/?discipline=piping-engineering#enquiry) and say how many lines there are.
+
 ## How EPC contractors use proposal engineering to win bids
 URL: https://www.brillante-engineers.com/news/epc-proposal-engineering-win-bids/
 Date: 2026-12-14
@@ -2257,7 +2519,7 @@ A bid estimate needs to be tighter than the estimate the client approved. AACE I
 
 The three classes a tender team works between, from Table <span data-nofact>1</span> of the recommended practice in its revision of <span data-nofact>7 August 2020</span>:
 
-| | Class <span data-nofact>3</span> | Class <span data-nofact>2</span> | Class <span data-nofact>1</span> |
+| Measure | Class <span data-nofact>3</span> | Class <span data-nofact>2</span> | Class <span data-nofact>1</span> |
 |---|---|---|---|
 | Project definition | <span data-nofact>10% to 40%</span> | <span data-nofact>30% to 75%</span> | <span data-nofact>65% to 100%</span> |
 | Typical use (AACE) | Budget authorisation or control | Control or bid/tender | Check estimate or bid/tender |
@@ -2387,6 +2649,10 @@ It is the document that explains the price: scope, pricing basis, allowances, as
 
 Raising questions early, in writing, turns gaps in the ITB into shared assumptions instead of priced risk, and the question log gives the estimate a clear audit trail.
 
+***
+
+If a tender is on your desk now, [EPC proposal support](/services/epc-proposal-support/) shows how a bid runs through our office; [tell us the scope and the closing date](/contact/?enquiry=epc#enquiry).
+
 ## FEED or detailed engineering: what an operator should get at each stage
 URL: https://www.brillante-engineers.com/news/feed-or-detailed-engineering/
 Date: 2026-12-13
@@ -2408,7 +2674,7 @@ FEED or detailed engineering: the two stages answer different questions. FEED (f
 | Status of deliverables | Issued for design | Issued for construction |
 | P&IDs | Complete, reviewed in the first HAZOP | Updated with vendor data, changes controlled |
 | Piping | Plot plan, general arrangement, line list; the 3D model may be started | 3D model, isometrics for every line, stress analysis, supports |
-| Equipment | Datasheets good enough for a purchase enquiry | Final datasheets, vendor drawings reviewed |
+| Equipment | Data sheets good enough for a purchase enquiry | Final data sheets, vendor drawings reviewed |
 | Quantities | Semi-detailed: assembly level items, bulk materials largely from factors | Taken off the model, line by line |
 | Safety studies | HAZID, relief study, first HAZOP on complete P&IDs (IPA) | Full HAZOP and SIL work where the firm runs them after design freeze; all studies closed out against the final design |
 | Cost estimate (AACE) | Normally Class <span data-nofact>3</span> | Class <span data-nofact>2</span>, then Class <span data-nofact>1</span> |
@@ -2487,7 +2753,7 @@ Names differ between companies. FEED is also called basic engineering, the defin
 
 ## What should a FEED package contain?
 
-A FEED package should contain everything the owner needs to approve the money and tender the EPC contract: the process design developed to issued for design, equipment datasheets good enough for enquiries, the layout, the key safety studies, a Class <span data-nofact>3</span> estimate and an execution plan. Lists vary by operator, but the core is consistent.
+A FEED package should contain everything the owner needs to approve the money and tender the EPC contract: the process design developed to issued for design, equipment data sheets good enough for enquiries, the layout, the key safety studies, a Class <span data-nofact>3</span> estimate and an execution plan. Lists vary by operator, but the core is consistent.
 
 IPA lists the deliverables it expects at issued for design. Used as a checklist, they are:
 
@@ -2501,7 +2767,7 @@ IPA lists the deliverables it expects at issued for design. Used as a checklist,
 8. Emissions report.
 9. Tie-in list to existing facilities, for piping, electrical and instrumentation, on a brownfield site.
 
-Behind those sit the process documents: the design basis, process flow diagrams with heat and material balances for every operating case, the hydraulic and line sizing checks, and process datasheets for each vessel, exchanger and pump. The Chemical Engineer’s guide to FEED adds the trip and alarm schedule and the cause and effect matrix, which it calls key items for a successful HAZOP.
+Behind those sit the process documents: the design basis, process flow diagrams with heat and material balances for every operating case, the hydraulic and line sizing checks, and process data sheets for each vessel, exchanger and pump. The Chemical Engineer’s guide to FEED adds the trip and alarm schedule and the cause and effect matrix, which it calls key items for a successful HAZOP.
 
 Studies belong here too: a HAZID, the flare and relief load study, and a first HAZOP once the P&IDs are complete. Practice differs on how far the safety studies go. IPA says the first HAZOP must happen in FEED. FEEC puts the HAZID in FEED and says the full HAZOP and the safety integrity level work largely follow once the design is frozen in detailed engineering. Either way, a finding is cheap on paper and expensive once steel is ordered.
 
@@ -2545,7 +2811,7 @@ The sources used here give no single duration for FEED; it follows the size of t
 
 Detailed engineering turns every FEED document into something a fabricator or a construction crew can use without asking a question. It adds the full model, the drawings and calculations for every line, vessel, cable and foundation, and vendor data checked against the design, which is why quantities and cost firm up at this stage.
 
-For piping, that means the 3D model taken through its staged reviews (IPA refers to <span data-nofact>30-60-90</span> 3D models), clash checks, isometrics for every line, the stress analysis of critical lines and the support design. For mechanical, it means final datasheets, vendor document review and the code calculations for every vessel. For electrical and instrumentation, cable schedules, loop diagrams, final cause and effect charts and the control system configuration data. For civil, foundation and steel drawings checked against final vendor loads.
+For piping, that means the 3D model taken through its staged reviews (IPA refers to <span data-nofact>30-60-90</span> 3D models), clash checks, isometrics for every line, the stress analysis of critical lines and the support design. For mechanical, it means final data sheets, vendor document review and the code calculations for every vessel. For electrical and instrumentation, cable schedules, loop diagrams, final cause and effect charts and the control system configuration data. For civil, foundation and steel drawings checked against final vendor loads.
 
 The material take-off also firms up. In FEED, bulk quantities come largely from factors and typical layouts. In detailed engineering they come from the model, line by line, which is why the cost picture narrows.
 
@@ -2611,13 +2877,17 @@ IPA’s project data say yes. A first HAZOP on the FEED P&IDs, once they are com
 
 Yes. Some operators give both stages to one firm for continuity; others tender the EPC contract on the FEED. Either works if the FEED deliverables have a clear status and the owner reviews them before the gate.
 
+***
+
+Most projects start with [process engineering](/services/process-engineering/), at either stage. [Tell us which documents you already hold](/contact/?discipline=process-engineering#enquiry) and what decision comes next.
+
 ## Designing an amine sweetening unit: the choices that decide performance
 URL: https://www.brillante-engineers.com/news/amine-sweetening-unit-design/
 Date: 2026-12-12
 
 An amine sweetening unit meets its treated gas specification only if the lean amine reaching the top of the contactor is lean enough and cool enough. Almost every other design choice, from solvent to reboiler duty to metallurgy, follows from protecting those two conditions while keeping the plant free of foam and corrosion. This note sets out those choices as general design guidance.
 
-Brillante's list of major projects includes a <span data-src="S2">70 MMSCFD Amine Sweetening Unit</span>. The project details are not published here; what follows draws on the public design literature, not on that project.
+Brillante's list of major projects includes a [<span data-src="S2">70 MMSCFD Amine Sweetening Unit</span>](/projects/#amine-sweetening-unit). The project details are not published here; what follows draws on the public design literature, not on that project.
 
 **Key points**
 
@@ -2831,13 +3101,17 @@ GPA Canada gives a maximum total rich loading of roughly <span data-nofact>0.45 
 
 Most causes arrive with the feed: condensed hydrocarbons, well treatment chemicals, corrosion inhibitors, fine solids and degradation products. Inlet separation, a rich amine flash drum and solvent filtration are the design answers.
 
+***
+
+Choosing a solvent, or reworking a unit that foams? Our [process engineering](/services/process-engineering/) page lists the work we do on it, and the [contact form](/contact/?discipline=process-engineering#enquiry) is the place to give us the feed analysis and the sales gas specification.
+
 ## TEG gas dehydration for large trains: design choices that matter
 URL: https://www.brillante-engineers.com/news/teg-gas-dehydration-design/
 Date: 2026-12-11
 
 TEG gas dehydration meets its water dew point through one number above all: the purity of the lean triethylene glycol. Circulation rate and contactor trays help, but if the glycol is not dry enough, no amount of extra flow will get the gas to spec. Sizing a large dehydration train is mostly about getting that purity reliably, at the lowest fuel and emissions cost.
 
-Brillante's major projects include <span data-src="S2">20 x 100 MMSCFD Gas Dehydration Units</span>. This article is general design guidance from public sources and does not describe that project's details.
+Brillante's major projects include [<span data-src="S2">20 x 100 MMSCFD Gas Dehydration Units</span>](/projects/#gas-dehydration-units). This article is general design guidance from public sources and does not describe that project's details. For the steps before the dryer, see [well manifolds and flowlines](/news/well-manifolds-flowlines-multi-well-pads/) and, for sour gas, [amine sweetening unit design](/news/amine-sweetening-unit-design/).
 
 **Key points**
 
@@ -2966,7 +3240,7 @@ How far lean TEG purity can pull the dew point down is read from published equil
 |---|---|---|---|---|
 | <span data-nofact>About 98.5 wt%</span> | <span data-nofact>38°C (100°F)</span> | <span data-nofact>-4°C (24°F)</span> | <span data-nofact>42°C (76°F)</span> | GPSA Data Book (Worley data) example, in Colorado School of Mines course notes |
 | <span data-nofact>98.7 wt%</span> | <span data-nofact>38°C (100°F)</span> | <span data-nofact>-8°C (18°F)</span> | <span data-nofact>46°C (82°F)</span> | John M. Campbell |
-| <span data-nofact>99.7 wt%</span> | <span data-nofact>27°C (81°F)</span> | <span data-nofact>-38°C (-36°F) (Worley data) or -26°C (-15°F) (Parrish data)</span> | <span data-nofact>65°C (117°F) or 53°C (95°F)</span> | Collins and Breu, GPA Europe |
+| <span data-nofact>99.7 wt%</span> | <span data-nofact>27°C (81°F)</span> | <span data-nofact>-38°C (-36°F) (Worley data) or -26°C (-15°F) (Parrish data)</span> | <span data-nofact>65°C (117°F) or 53°C (about 95°F, from the Celsius values)</span> | Collins and Breu, GPA Europe |
 | <span data-nofact>99.9 wt%</span> | <span data-nofact>38°C (100°F)</span> | <span data-nofact>-40°C (-40°F)</span> | <span data-nofact>78°C (140°F)</span> | GPSA Data Book (Worley data) figure, in Colorado School of Mines course notes |
 
 The two published equilibrium data sets disagree at high purity, by <span data-nofact>12°C</span> in the row above, so the design basis should name which one it uses. Collins and Breu recommend the more conservative Parrish data above <span data-nofact>99.7 wt%</span> and the Worley data, used in the GPSA Data Book, below <span data-nofact>99.3 wt%</span>. On Parrish data the <span data-nofact>99.9 wt%</span> row would sit warmer than <span data-nofact>-40°C</span>.
@@ -3052,208 +3326,476 @@ For very low dew point specifications, check both. Standard water content charts
 
 TEG starts to degrade above about <span data-nofact>204 to 206°C (400 to 404°F)</span>, so most reboilers run at about <span data-nofact>175 to 204°C</span>. Running hotter turns the glycol acidic and fouls the system.
 
-## Expert Industrial Engineering for Manufacturing & Industrial Optimization
-URL: https://www.brillante-engineers.com/news/expert-industrial-engineering-for-manufacturing-industrial-optimization/
-Date: 2026-01-19
+***
 
-You know what really drives efficiency in modern energy facilities? Industrial engineering. Here at Brillante Engineers, we've spent years applying industrial engineering principles to make oil and gas operations run better. Our expertise has helped petrochemical plants operate more smoothly, faster, and way safer than they used to.
+Our [process engineering](/services/process-engineering/) covers simulation, sizing and data sheets for dehydration trains. To discuss yours, [share the gas rate, pressure and dew point](/contact/?discipline=process-engineering#enquiry).
 
-Here's something I've noticed, every industrial facility out there deals with pretty much the same headaches. Resources aren't cheap. Time is always running out. And quality? That can't slip even a little bit. Industrial engineering tackles all these challenges head-on through systematic analysis and solutions that actually make sense.
-
-## Understanding Industrial Engineering in Energy Sectors
-
-Industrial engineering is all about making systems work better, plain and simple. It examines people, materials, equipment, and information. We analyze everything. Waste gets kicked to the curb. Efficiency shoots up.
-
-In oil and gas facilities, this stuff matters more than you might think. Small improvements end up creating massive savings. Better layouts mean people aren't walking miles every shift. Smarter scheduling pushes throughput higher. Proper quality control stops you from having to redo expensive work.
-
-Our approach always starts with just watching how things actually happen. We observe real operations, not what some manual says should be happening. Because honestly, real operations are where you find the real opportunities for improvement.
-
-## Process Optimization for Peak Performance
-
-Every process I've ever seen has bottlenecks somewhere. These slow spots put a cap on your overall capacity. Finding them takes genuine expertise. Fixing them? That requires planning that's been thought through carefully.
-
-We let data do the talking when we make decisions. Flow rates get measured meticulously. Cycle times get recorded precisely. Downtime gets tracked religiously. The numbers don't lie, they tell you the truth about how you're performing.
-
-## Quality Engineering and Control Systems
-
-Here's a truth bomb, quality costs way less than having to rework stuff. Prevention wins over correction every single time. Our QA and QC services rely on techniques that have proven themselves to maintain your standards.
-
-Statistical process control keeps tabs on operations around the clock. Problems get caught while they're still small. Trends get spotted before they snowball into failures. Your product quality stays consistent day in and day out.
-
-## Workflow and Layout Optimization
-
-Facility layout impacts literally everything else. Poor arrangements force unnecessary movement all over the place. Good layouts let things flow smoothly without friction. Strategic placement saves both time and money in ways that compound over the years.
-
-We dig deep into analyzing material flow patterns. Raw materials enter the facility. Finished products exist. Everything happening in between needs to move efficiently, period. Our designs cut down on the distance traveled and how often materials are handled.
-
-## Project Management Excellence
-
-Time and budget carry weight on every single project. Delays drain money faster than you'd believe. Overruns hurt profits in ways that sting. Strong project controls act as insurance against both nightmares.
-
-We plan things thoroughly before anyone even thinks about starting. Tasks get sequenced in ways that make logical sense. Resources get allocated where they'll do the most good. Contingencies get built in at appropriate levels, not too much, not too little.
-
-Progress tracking happens continuously, not just when someone remembers to check. Milestones get monitored closely so nothing slips through cracks. Issues get escalated quickly before they become disasters. Course corrections happen exactly when they're needed.
-
-Key performance indicators we keep our eyes on include:
-
-- Schedule adherence percentages
-- Budget variance analysis
-- Quality metrics achievement
-
-Communication is what keeps everyone pulling in the same direction. Regular updates mean surprises don't blindside anybody. Clear reporting shows the real status without sugar-coating. Stakeholders always know exactly where things stand right now.
-
-## Resource Management and Planning
-
-Labor represents some major costs in any operation. Material prices jump around unpredictably. Equipment ends up sitting idle between uses way too often. Industrial engineering finds ways to optimize all these resources intelligently.
-
-Workforce planning makes sure you've got the right-sized teams. Too many workers and you're hemorrhaging money on payroll. Too few workers and delays start piling up fast. Proper analysis reveals the optimal number that hits the sweet spot.
-
-Inventory management has to balance competing needs that pull in different directions. Critical spares absolutely must be available when emergencies hit. Excess stock wastes valuable space and ties up capital that could work harder elsewhere. We help you determine ideal levels that make practical sense.
-
-## Technology Integration for Efficiency
-
-Modern tools open doors to better decisions across the board. Software can model complex systems with impressive accuracy. Simulations let you test scenarios safely without real-world risks. Data analytics uncover hidden patterns you'd never spot manually.
-
-We use technology appropriately, not just because it's shiny and new. Not every solution needs high-tech answers, sometimes simple changes work best. Experience guides our recommendations instead of following whatever trend is hot this month.
-
-Automation gets applied where it genuinely makes sense. Repetitive tasks are perfect for machines, they don't get bored or tired. Human judgment remains essential for complex decisions that need nuance. Getting the right mix is what maximizes overall efficiency.
-
-## Continuous Improvement Culture
-
-Optimization never really ends, that's just the nature of this business. Markets shift constantly. Technology advances at breakneck speed
-
-## From Design to Execution: Electrical Engineering Excellence by Brillante Engineers
+## Electrical engineering for a process plant: from load list to energisation
 URL: https://www.brillante-engineers.com/news/from-design-to-execution-electrical-engineering-excellence-by-brillante-engineers/
 Date: 2026-01-19
 
-You know what keeps industrial projects running? It's electrical engineering. Here at Brillante Engineers, we've spent more than thirty years perfecting our craft. We've worked on oil and gas facilities around the world, and honestly, there's nothing quite like seeing a project come to life. The energy sector doesn't mess around when it comes to precision.
+Electrical engineering for a process plant starts with a list of loads and ends with a tested system that is safe to energise. In between, the load list sizes the transformers and switchgear, and the system studies test those sizes. The question to ask at every review is simple: which version of the load list is this drawing based on?
 
-Think about it, one faulty wire, one circuit that's not up to par, one power system failure, and everything grinds to a halt. That's exactly why we're obsessed with three things: safety, efficiency, and rock-solid reliability. We've built our electrical engineering services around these principles because we've seen firsthand what happens when corners get cut.
+**Key points**
 
-## What Makes Electrical Engineering Critical in Oil & Gas Projects
+- Use absorbed power, not nameplate power, and give every load a duty.
+- A transformer can carry the running load and still be too small to start the largest motor.
+- Short circuit results set the switchgear rating, so they are needed before the order is placed.
+- Relay settings on site must match the latest coordination study.
+- Vendor data arrives late: plan to run the load list and the studies more than once.
 
-Here's the thing, power systems are literally the heart of any modern facility. When your electrical infrastructure fails, well, everything else fails too. Operations stop dead. Safety becomes a real concern. Production numbers take a nosedive.
+## What does electrical engineering for a process plant have to settle?
 
-Our electrical engineering crew knows how to design systems that can take a beating. We're talking high temperatures that would melt most equipment, explosive atmospheres where one spark could spell disaster, and operations that run 24/7 without a break. Yeah, it takes special know-how, and that's exactly what we bring to the table.
+Electrical engineering for a process plant has to settle four things in order: how much power is needed, what equipment can supply it, whether that equipment survives motor starts and faults, and how the finished installation will be proved safe. Each answer feeds the next, so an early error travels.
 
-We always kick things off by really getting to know what you need. Your power requirements get analyzed down to the last detail. Environmental factors? We dig into those. This upfront planning isn't just bureaucracy, it's saved our clients from some seriously expensive headaches down the line.
+<figure class="flow" id="load-to-power">
+<div class="flow__scroll" tabindex="0" role="region" aria-label="How a load list becomes an energised electrical system">
+<svg viewBox="0 0 760 300" width="100%" role="img" aria-labelledby="load-to-power-t load-to-power-d" font-family="inherit" font-size="13" fill="#0b1b33">
+<title id="load-to-power-t">How a load list becomes an energised electrical system</title>
+<desc id="load-to-power-d">Top row, left to right: the load list with duty and absorbed power; the load totals for operating, peak and design cases; the single line diagram with transformers and switchgear; and the system studies of load flow, motor starting and short circuit. If a study fails, the path returns from the ratings check to the single line diagram. If it passes, the path goes on to purchase and vendor data, then to relay settings, and ends with tests and energisation. A bar along the bottom says every drawing quotes the load list revision it was based on.</desc>
+<defs>
+<marker id="load-to-power-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0054a2"/></marker>
+</defs>
+<text x="10" y="24" font-weight="650">From the load list to power on</text>
+<g fill="none" stroke="#0054a2" stroke-width="2.5" stroke-linejoin="round">
+<path d="M170 85H198" marker-end="url(#load-to-power-ar)"/>
+<path d="M360 85H388" marker-end="url(#load-to-power-ar)"/>
+<path d="M550 85H578" marker-end="url(#load-to-power-ar)"/>
+<path d="M700 120V168" marker-end="url(#load-to-power-ar)"/>
+<path d="M580 205H552" marker-end="url(#load-to-power-ar)"/>
+<path d="M390 205H362" marker-end="url(#load-to-power-ar)"/>
+<path d="M200 205H172" marker-end="url(#load-to-power-ar)"/>
+<path d="M620 170V145H470V122" marker-end="url(#load-to-power-ar)"/>
+</g>
+<g fill="#eaf2fa" stroke="#0054a2" stroke-width="2">
+<rect x="10" y="50" width="160" height="70" rx="8"/>
+<rect x="200" y="50" width="160" height="70" rx="8"/>
+<rect x="390" y="50" width="160" height="70" rx="8"/>
+<rect x="580" y="50" width="160" height="70" rx="8"/>
+<rect x="580" y="170" width="160" height="70" rx="8"/>
+<rect x="390" y="170" width="160" height="70" rx="8"/>
+<rect x="200" y="170" width="160" height="70" rx="8"/>
+</g>
+<rect x="10" y="170" width="160" height="70" rx="8" fill="#ffffff" stroke="#0054a2" stroke-width="2"/>
+<rect x="10" y="258" width="730" height="32" rx="8" fill="#ffffff" stroke="#6f8f1c" stroke-width="2" stroke-dasharray="6 4"/>
+<g text-anchor="middle" font-weight="650">
+<text x="90" y="78">Load list</text>
+<text x="280" y="78">Load totals</text>
+<text x="470" y="78">Single line diagram</text>
+<text x="660" y="78">System studies</text>
+<text x="660" y="198">Ratings pass?</text>
+<text x="470" y="198">Order and update</text>
+<text x="280" y="198">Relay settings</text>
+<text x="90" y="198">Test and energise</text>
+<text x="375" y="279">Every drawing quotes the load list revision it was based on</text>
+</g>
+<g text-anchor="middle" font-size="12" fill="#33415c">
+<text x="90" y="98">Duty and absorbed</text>
+<text x="90" y="112">power of each load</text>
+<text x="280" y="98">Operating, peak</text>
+<text x="280" y="112">and design cases</text>
+<text x="470" y="98">Transformers, buses</text>
+<text x="470" y="112">and switchgear</text>
+<text x="660" y="98">Load flow, starting</text>
+<text x="660" y="112">and short circuit</text>
+<text x="660" y="218">If not, change size,</text>
+<text x="660" y="232">starter or impedance</text>
+<text x="470" y="218">Vendor data goes back</text>
+<text x="470" y="232">into the load list</text>
+<text x="280" y="218">From the coordination</text>
+<text x="280" y="232">study</text>
+<text x="90" y="218">Inspect, test, compare</text>
+<text x="90" y="232">settings, then power on</text>
+</g>
+</svg>
+</div>
+<figcaption>The order of plant electrical design. A failed study sends the work back to the single line diagram before anything is bought.</figcaption>
+</figure>
 
-## Our Electrical Engineering Design Process
+## How does the load list size the transformer?
 
-## Initial Planning and Assessment
+The load list adds up what each consumer really draws, sorted by duty. Continuous loads count in full, intermittent loads in part, and the largest standby load is added for changeover. A growth margin turns the result into the design load, which is the figure the transformer has to carry.
 
-Look, great projects don't just happen by accident. They start with serious planning. Our engineers actually show up at your site, not just to tick a box, but to really understand what's going on. They'll measure everything.
+Open Electrical publishes a worked schedule for a small gas facility: two vapour recovery compressors, one running and one on standby, with pumps, ventilation, lighting and a UPS. It counts half of the intermittent load, and its design load adds <span data-nofact>10%</span> to the operating load plus the largest standby load. The last column is worked here from its totals, which are rounded.
 
-Then comes the math. We put together these detailed load calculations that tell us exactly how much juice you're going to need. But here's where experience really counts, we spot potential problems way before they become actual problems. Catching stuff early? That's how you save both time and money.
+| Load case | Active power | Reactive power | Apparent power (worked) |
+|---|---|---|---|
+| Operating load | <span data-nofact>942 kW</span> | <span data-nofact>546 kvar</span> | <span data-nofact>1,089 kVA</span> |
+| Peak load, both compressors running | <span data-nofact>1,732 kW</span> | <span data-nofact>993 kvar</span> | <span data-nofact>1,996 kVA</span> |
+| Design load, with growth margin | <span data-nofact>1,826 kW</span> | <span data-nofact>1,048 kvar</span> | <span data-nofact>2,105 kVA</span> |
 
-## Detailed Engineering Solutions
+Two entries decide this result. One is the standby compressor, which nearly doubles the operating load. If the operator confirms that the two machines will never overlap, the transformer can be smaller, and that is an operating decision to record, not an assumption for the electrical team to make. The other is absorbed power. Where the vendor has not supplied it, Open Electrical applies a load factor of <span data-nofact>0.8</span> to <span data-nofact>0.9</span> to the rated power, so those lines should be marked as estimates and replaced later.
 
-Once planning's done, we roll up our sleeves and get into the actual design work. Our team uses some pretty incredible software, the kind of industry-leading stuff that lets us create drawings and specs that leave nothing to chance. And we don't just whip something up and call it done. Every single component goes through multiple rounds of review.
+## Why can a transformer that carries the load still be too small?
 
-When we put together electrical engineering plans, you're getting:
+A motor started directly draws several times its rated current for a short time, and that current pulls the voltage down for everything on the same supply. A transformer chosen only for running load can pass the load list and fail this check, so motor starting has to be tested before the size is frozen.
 
-- Power distribution layouts that make sense
-- Equipment specifications that are spot-on
-- Safety system designs that actually work
+Siemens gives a quick check: divide the motor’s starting power by the transformer’s short circuit power. Take one of the compressor motors in that schedule: <span data-nofact>800 kW</span>, with a power factor of <span data-nofact>0.87</span> and an efficiency of <span data-nofact>0.95</span>, so <span data-nofact>968 kVA</span>. Feed it from a <span data-nofact>2,500 kVA</span> transformer, the next step above the design load. The <span data-nofact>6%</span> impedance is our assumption for the example.
 
-We're sticklers for following international standards. API, IEC, NFPA, our designs check every box. Because in energy sector projects, quality isn't negotiable. Period.
+| Starting method | Starting current (Siemens) | Voltage drop (worked) |
+|---|---|---|
+| Direct on line | <span data-nofact>5</span> to <span data-nofact>7</span> times rated | <span data-nofact>11.6%</span> to <span data-nofact>16.3%</span> |
+| Soft starter | up to <span data-nofact>3</span> times rated | up to <span data-nofact>7.0%</span> |
+| Frequency converter | about rated current | about <span data-nofact>2.3%</span> |
 
-## Implementation and Testing
+Siemens asks whether starting can cause a drop of more than <span data-nofact>10%</span>. The direct start fails that test on a transformer with spare capacity. At six times rated current, passing would take nearly <span data-nofact>3,500 kVA</span> at the same impedance. The choice is then a larger transformer, a different starter or a separate supply for the motor. A soft starter also cuts the starting torque, because torque follows the square of the voltage, so the compressor supplier has to confirm that the machine will still accelerate.
 
-A brilliant design is worthless if the execution falls flat. That's why we stick around to support your installation teams every step of the way. Our electrical engineering experts are right there on-site, ready to answer questions the moment they come up.
+The quick check ignores the grid, the cables and the load already running. The full study includes them, and often sets a tighter limit at the busbar: Siemens quotes <span data-nofact>5%</span> as a typical maximum. For preliminary work, the IEEE Houston course assumes at least <span data-nofact>80%</span> voltage at the motor terminals during starting, and advises confirming that the motors are specified that way.
 
-Before anything goes live, we test it. And I mean really test it. Every connection gets verified. Every safety feature gets checked. Because systems don't just need to work, they need to work perfectly from day one.
+## What do the system studies check?
 
-## Safety Standards in Electrical Engineering
+System studies test the single line diagram against the conditions that hurt equipment: full load, the largest motor start and the worst fault. Each study answers a different question, and each one can change something that is about to be bought.
 
-Safety isn't just important to us, it drives literally everything we do. When you're dealing with electrical systems in hazardous areas, there's zero room for error. One mistake, and you could be looking at a catastrophe.
+| Study | Question it answers | What it can change |
+|---|---|---|
+| Load flow | Are ratings and voltages acceptable in every operating case? | Transformer size, busbar rating, tap setting |
+| Motor starting | How far does the voltage fall when the largest motor starts? | Starter type, transformer size or impedance |
+| Short circuit | Can the switchgear carry and interrupt the worst fault? | Switchgear rating, transformer impedance |
+| Protection coordination | Does the device nearest the fault trip first? | Relay settings, fuse and breaker selection |
 
-We specialize in explosion-proof systems because we have to. Our electrical engineering solutions don't rely on a single safety measure, they use multiple layers working together. Grounding, bonding, and protection systems, they all work as one integrated unit.
+These pull against each other. A lower transformer impedance helps the motor start and raises the fault current. For the switchgear, Siemens asks for a breaking current rating at or above the calculated initial short circuit current, and a making current rating of at least <span data-nofact>2.5</span> times it. That factor is for <span data-nofact>50 Hz</span>. On <span data-nofact>60 Hz</span> systems, such as Saudi Arabia’s, it is <span data-nofact>2.6</span>. FM’s data sheet calls for load flow, short circuit and coordination studies on new installations and again when a system is expanded or modified, which matters on a revamp with older switchgear.
 
-Throughout construction, we're constantly inspecting. Why? Because we'd rather catch an issue when it's still small than deal with a major problem later. Your workers deserve to go home safe. Your facility deserves to stay protected.
+## What should be checked before energisation?
 
-## Advanced Technologies We Use
+Before energisation, the installation is inspected and tested against the design, and the protection settings are compared with the coordination study. The records from this stage are the baseline for every later fault investigation, so they belong in the handover file with the final drawings. Energise only under a permit, with isolation points locked and the arc flash study issued.
 
-Technology moves at lightning speed these days. We make it our business to stay ahead of the curve. Our electrical engineering team doesn't just use the latest tools, we've mastered them.
+1. **Inspect first.** Compare ratings, cable sizes and connections with the drawings issued for construction.
+2. **Test low voltage circuits in order.** IEC <span data-nofact>60364</span>-<span data-nofact>6</span> prefers continuity, then insulation resistance, polarity, automatic disconnection of supply, phase sequence and functional tests.
+3. **Test the main equipment.** ANSI/NETA ATS is written for judging whether power equipment is suitable for first energisation.
+4. **Check the relay settings.** FM asks that each setting match the most recent coordination study. A study revised after the settings were loaded is an easy thing to miss.
 
-Smart automation has changed the game when it comes to efficiency. We hook up control systems with power distribution in ways that make monitoring almost effortless. And here's a cool benefit, maintenance can be scheduled before things actually break down.
+## What should the design package contain?
 
-Energy efficiency is another big focus area. We design systems that cut waste significantly. Less power consumption translates directly to lower costs for running your facility. Your operation ends up leaner and a whole lot greener.
+An electrical design package should let another engineer trace any rating back to a load, a study and a revision. Ask for the load list, single line diagrams, study reports with their input data, equipment specifications, cable schedule, layouts, protection settings and the area classification, all quoting the same load list revision.
 
-## Quality Assurance in Electrical Projects
+Brillante Engineers lists <span data-src="S1">electrical load analysis and schedules, single line diagrams, electrical system studies and equipment sizing</span> among its [electrical engineering services](/services/electrical-engineering/). Equipment in areas where gas may be present also has to suit the [hazardous area classification](/news/hazardous-area-classification-zones-explained/), and [what FEED and detailed engineering each deliver](/news/feed-or-detailed-engineering/) shows when these documents are due.
 
-Quality control? It never takes a break around here. Our QA team is involved at every single stage. They're checking calculations, verifying that material specs are correct, inspecting the actual installation work, nothing slips through.
+## Frequently asked questions
 
-Documentation might sound boring, but trust me, it matters tremendously. We keep incredibly detailed records of all our electrical engineering work. Your future maintenance teams will thank you for it. When upgrades or expansions come around, those accurate as-built drawings become absolute gold.
+### What is an electrical load list?
 
-We also bring in third-party inspectors because we want that extra layer of confidence. Having independent reviewers look over our work? That's how we make sure we're hitting the highest possible standards.
+It is the register of every consumer on the plant, with its absorbed and rated power, power factor, efficiency, voltage and duty. Loads are marked continuous, intermittent or standby, and the totals give the operating, peak and design loads that size the transformers and switchgear.
 
-## Why Choose Brillante Engineers
+### How much current does a motor draw when it starts?
 
-Experience really does make all the difference in this business. Our team has successfully delivered more projects than we can count. Whether it's a small upgrade
+Siemens gives <span data-nofact>5</span> to <span data-nofact>7</span> times rated current for a direct on line start, <span data-nofact>1</span> to <span data-nofact>3</span> times with a soft starter and about rated current with a frequency converter. The motor supplier’s own figure should replace these before the study is final.
 
-## Why Mechanical Engineering Is Essential for Efficient Industrial Systems
+### Which electrical studies does a new plant need?
+
+Load flow, motor starting and short circuit studies are the usual first set, because they test the ratings of the main equipment. Protection coordination follows, once real devices and cables are known, and gives the relay settings used at commissioning.
+
+***
+
+Load lists, single line diagrams and system studies are all on our [electrical engineering](/services/electrical-engineering/) page. For a new plant or an extension, [start with the load list](/contact/?discipline=electrical-engineering#enquiry), even a rough one.
+
+## Industrial engineering for an existing plant: how to debottleneck before buying equipment
+URL: https://www.brillante-engineers.com/news/expert-industrial-engineering-for-manufacturing-industrial-optimization/
+Date: 2026-01-19
+
+To debottleneck a plant, find the one item that limits output, prove it with a test run, get what you can from it as it stands, and only then buy equipment. Industrial engineering supplies the method: look at the plant as one system, because extra capacity anywhere except the limit does not add a single barrel.
+
+**Key points**
+
+- One limit controls output at any time. When it moves, the next one takes over.
+- A test run shows the real limit. Nameplate figures show only the design case.
+- The limit can be a specification or a procedure, not a piece of equipment.
+- Friction loss rises with the square of flow, so small rate increases cost more than they seem to.
+- Relief and flare capacity must be checked before the higher rate is run.
+
+## What does industrial engineering add when a plant needs more output?
+
+Industrial engineering adds the system view. The Institute of Industrial and Systems Engineers defines the field around integrated systems of people, materials, information, equipment and energy. For a plant that needs more output, that means asking what limits the whole, before asking what could be improved in any one part.
+
+The best known method for this is the theory of constraints. Its five steps are to identify the constraint, get the most out of it, run everything else to suit it, enlarge it if that is still not enough, and start again when a new constraint appears. The Sage encyclopedia notes that a constraint may be a machine, a skill or a policy. The order is the useful part, because buying equipment comes fourth, not first.
+
+## How do you debottleneck a plant, step by step?
+
+You debottleneck a plant by measuring it at its highest stable rate, matching a process model to those measurements, rating every item at higher rates, and trying the changes that cost least first. Safety systems are checked before the rate goes up, and the study is repeated as soon as the limit moves.
+
+<figure class="flow" id="find-the-limit">
+<div class="flow__scroll" tabindex="0" role="region" aria-label="How to find and remove the limit in an existing plant">
+<svg viewBox="0 0 760 300" width="100%" role="img" aria-labelledby="find-the-limit-t find-the-limit-d" font-family="inherit" font-size="13" fill="#0b1b33">
+<title id="find-the-limit-t">How to find and remove the limit in an existing plant</title>
+<desc id="find-the-limit-d">Top row, left to right: fix the target rate and product specification; run a test at the highest stable rate; match the process model to the test data; and raise the rate in steps in the model to see which item runs out first. The path drops to operating changes such as temperature, pressure and cleaning, then to the relief, flare and change review, then to modifying equipment only if it is still needed, and ends with running at the new rate. From the operating changes a line returns to the model, because the limit has moved. A bar along the bottom says the search starts again each time the limit moves.</desc>
+<defs>
+<marker id="find-the-limit-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0054a2"/></marker>
+</defs>
+<text x="10" y="24" font-weight="650">Find the limit first, buy equipment last</text>
+<g fill="none" stroke="#0054a2" stroke-width="2.5" stroke-linejoin="round">
+<path d="M170 85H198" marker-end="url(#find-the-limit-ar)"/>
+<path d="M360 85H388" marker-end="url(#find-the-limit-ar)"/>
+<path d="M550 85H578" marker-end="url(#find-the-limit-ar)"/>
+<path d="M700 120V168" marker-end="url(#find-the-limit-ar)"/>
+<path d="M580 205H552" marker-end="url(#find-the-limit-ar)"/>
+<path d="M390 205H362" marker-end="url(#find-the-limit-ar)"/>
+<path d="M200 205H172" marker-end="url(#find-the-limit-ar)"/>
+<path d="M620 170V145H470V122" marker-end="url(#find-the-limit-ar)"/>
+</g>
+<g fill="#eaf2fa" stroke="#0054a2" stroke-width="2">
+<rect x="10" y="50" width="160" height="70" rx="8"/>
+<rect x="200" y="50" width="160" height="70" rx="8"/>
+<rect x="390" y="50" width="160" height="70" rx="8"/>
+<rect x="580" y="50" width="160" height="70" rx="8"/>
+<rect x="580" y="170" width="160" height="70" rx="8"/>
+<rect x="390" y="170" width="160" height="70" rx="8"/>
+<rect x="200" y="170" width="160" height="70" rx="8"/>
+</g>
+<rect x="10" y="170" width="160" height="70" rx="8" fill="#ffffff" stroke="#0054a2" stroke-width="2"/>
+<rect x="10" y="258" width="730" height="32" rx="8" fill="#ffffff" stroke="#6f8f1c" stroke-width="2" stroke-dasharray="6 4"/>
+<g text-anchor="middle" font-weight="650">
+<text x="90" y="78">Fix the target</text>
+<text x="280" y="78">Test run</text>
+<text x="470" y="78">Match the model</text>
+<text x="660" y="78">Raise the rate</text>
+<text x="660" y="198">Operating changes</text>
+<text x="470" y="198">Safety review</text>
+<text x="280" y="198">Modify equipment</text>
+<text x="90" y="198">Run and confirm</text>
+<text x="375" y="279">Each time the limit moves, the search starts again</text>
+</g>
+<g text-anchor="middle" font-size="12" fill="#33415c">
+<text x="90" y="98">Rate and product</text>
+<text x="90" y="112">specification</text>
+<text x="280" y="98">Highest stable rate,</text>
+<text x="280" y="112">all readings logged</text>
+<text x="470" y="98">Fit the simulation</text>
+<text x="470" y="112">to the test data</text>
+<text x="660" y="98">See which item</text>
+<text x="660" y="112">runs out first</text>
+<text x="660" y="218">Temperature, pressure,</text>
+<text x="660" y="232">routing, cleaning</text>
+<text x="470" y="218">Relief, flare and</text>
+<text x="470" y="232">change procedure</text>
+<text x="280" y="218">Only if still</text>
+<text x="280" y="232">needed</text>
+<text x="90" y="218">Hold the new rate</text>
+<text x="90" y="232">and measure again</text>
+</g>
+</svg>
+</div>
+<figcaption>The order of a debottlenecking study. Operating changes are tried in the model before equipment is considered.</figcaption>
+</figure>
+
+1. **Fix the target.** Agree the feed, product specification and rate, and how often that rate is needed.
+2. **Run a test.** Hold the plant at its highest stable rate inside the approved operating limits and record flows, pressures, temperatures and valve positions.
+3. **Match the model.** BOE Report’s guidance is to fit the simulation to the plant at maximum capacity, then check each item against it.
+4. **Raise the rate in steps.** At each step, note which item runs out first and why.
+5. **Try operating changes.** Temperatures, pressures, routing and cleaning come before new equipment.
+6. **Check the safety systems** at the new rate, then decide what to modify. Repeat the relief and change review for the modified plant.
+
+## Why can the limit be somewhere unexpected?
+
+The limit can be a supporting item, because design margins are not spread evenly. Each designer, supplier and owner adds their own, so some items end up with far more spare capacity than others. A published study of a floating production unit designed for <span data-nofact>100,000</span> barrels of oil a day shows the pattern: the separators had room to spare, and a cooler did not.
+
+| Item checked | What the study found |
+|---|---|
+| High and low pressure separators | Up to <span data-nofact>120,000</span> barrels a day without modification |
+| Flare drums | Within their design limit at <span data-nofact>120,000</span> barrels a day, with gas rates held to the existing limit |
+| Crude oil cooler | At its limit near <span data-nofact>102,000</span> barrels a day |
+| What set that limit | A maximum outlet temperature of <span data-nofact>55°C</span> in the specification |
+
+At <span data-nofact>105,000</span> barrels a day the measured outlet temperature was <span data-nofact>57°C</span>, which matched the calculation. The authors then had three routes: ask whether a warmer product was acceptable, lower the separator temperatures to cut the heating and cooling duty, or add plates to the cooler for about <span data-nofact>20%</span> more duty. The first two are decisions, not purchases. The study also found the heating and cooling utilities already close to their limit, which is the next item in line once the cooler is solved. A team that had started with larger separators would have gained nothing.
+
+## What does a higher rate do to pumps and pipes?
+
+A higher rate costs pumps and pipes more than the percentage suggests. Friction loss in a given pipe rises with the square of velocity, and the power to overcome it rises with the cube. A line with a comfortable margin today can use all of it on a modest increase.
+
+| Flow increase | Friction loss (worked) | Power to overcome friction (worked) |
+|---|---|---|
+| <span data-nofact>5%</span> | <span data-nofact>10%</span> more | <span data-nofact>16%</span> more |
+| <span data-nofact>10%</span> | <span data-nofact>21%</span> more | <span data-nofact>33%</span> more |
+| <span data-nofact>20%</span> | <span data-nofact>44%</span> more | <span data-nofact>73%</span> more |
+
+These figures cover the friction part only. Static lift and the pressure difference between vessels do not change with flow. The square rule is from the US Department of Energy’s pumping sourcebook and assumes the same pipe and fluid. In practice, check control valves early: a valve already almost fully open at today’s rate has nothing left to give.
+
+## Which safety checks come with extra throughput?
+
+Extra throughput needs a check of relief valves, flare and vent systems, and a formal change review, before the new rate is run. Relief loads were calculated for the old rate. A plant can reach a higher rate without any alarm and no longer have the protection its documents describe.
+
+Hydrocarbon Processing describes how small changes, such as a new control valve trim, are treated as minor and skip the relief review, then add up over the years. In the United States, OSHA’s process safety rule requires written procedures covering the technical basis, the effect on safety and health, and authorisation before a change is made. It also lists the relief system design basis among the information a site must hold. Elsewhere, local rules and company procedures apply, but the questions are the same.
+
+## When is new equipment the right answer?
+
+New equipment is the right answer when the limit has been proved by test, operating changes have been tried, and the next limit is far enough away to repay the work. Replacing a cooler makes little sense if a pump runs out a few per cent later.
+
+BOE Report suggests starting with the items that are hardest to change, such as columns, reactors and compressors, because they set a practical ceiling. Smaller items can then be brought up to that ceiling in one project. Ask for a table of every item with its present load, its limit and the rate at which it runs out.
+
+Brillante Engineers lists <span data-src="S1">process simulation, hydraulic calculations and flare network analysis</span> among its [process engineering services](/services/process-engineering/). When a study does lead to new pipework, a [laser scan of the existing plant](/news/point-cloud-to-3d-model-brownfield-revamps/) helps to plan the tie-ins, and [FEED or detailed engineering](/news/feed-or-detailed-engineering/) explains what to expect at each stage.
+
+## Frequently asked questions
+
+### What does it mean to debottleneck a plant?
+
+It means finding the one item or rule that limits output, getting more from it or enlarging it, and then finding the next limit. The rest of the plant already has spare capacity, so work on anything other than the limit adds cost without adding output.
+
+### How much extra capacity can debottlenecking give?
+
+It depends on the margins in the original design, so it has to be measured. In one published study of an offshore facility designed for <span data-nofact>100,000</span> barrels a day, the separators could handle <span data-nofact>120,000</span> without changes, while the crude cooler reached its limit near <span data-nofact>102,000</span>.
+
+### Do relief valves need checking when throughput goes up?
+
+Yes. Higher rates can raise the relief load, the back pressure and the flare load. The relief and flare design basis should be checked for the new rate before it is run, and the change should go through the site’s management of change procedure.
+
+***
+
+Is one unit holding back the rest of your plant? Our [process engineering](/services/process-engineering/) page lists the simulation and hydraulic work behind such a study, and you can [send us the current and target rates](/contact/?discipline=process-engineering#enquiry).
+
+## Mechanical engineering and running cost: where pumps and heat exchangers waste energy
 URL: https://www.brillante-engineers.com/news/why-mechanical-engineering-is-essential-for-efficient-industrial-systems/
 Date: 2026-01-19
 
-Here's what really runs the industrial world, mechanical engineering. I'm talking about every factory, every refinery, every processing plant you can think of. At Brillante Engineers, we've learned something important over the years: understanding how mechanical engineering principles work is what separates excellent operations from mediocre ones in oil and gas facilities.
+Mechanical engineering decides much of a plant’s running cost before anything is built, because the data sheet fixes how far each pump and heat exchanger will sit from its real duty. A common cause of waste is not a poor machine but a good one, bought for a duty the plant hardly ever runs at.
 
-Look, industrial systems need way more than just electrical power and some control panels. What they really need are solid, dependable mechanical components. Your pumps, your compressors, those massive piping networks, pressure vessels, all of this stuff falls squarely under mechanical engineering.
+**Key points**
 
-## The Foundation of Industrial Operations
+- Margin should be added once, by a named party, and shown on the data sheet.
+- Two rounds of <span data-nofact>10%</span> on flow and head raise a pump’s hydraulic power by <span data-nofact>46%</span>.
+- A larger heat exchanger can foul faster, because its velocity is lower.
+- Normal, rated and minimum duties all belong on the data sheet, not just the rated one.
+- Space to pull a tube bundle is a design input, not a site problem.
 
-Strong foundations aren't just nice to have, they matter tremendously. Mechanical systems are basically the physical backbone holding up any industrial facility. Take them away, and nothing moves anymore. Nothing flows. Nothing gets processed.
+## Where does mechanical engineering decide a plant’s running cost?
 
-Our team has been designing these critical systems for years now. We've seen what works beautifully. We've also seen what fails spectacularly. Experience has taught us some really valuable lessons that you just can't learn from textbooks.
+Mechanical engineering decides a plant’s running cost at the data sheet, where a process duty becomes a machine. The duty, the margins, the selected operating point and the room left for maintenance are all fixed there. After the order is placed, most corrections mean throttling, trimming or replacing something new.
 
-## Piping Systems: The Arteries of Industry
+<figure class="flow" id="duty-to-machine">
+<div class="flow__scroll" tabindex="0" role="region" aria-label="How a process duty becomes an installed machine, and where margin is added">
+<svg viewBox="0 0 760 300" width="100%" role="img" aria-labelledby="duty-to-machine-t duty-to-machine-d" font-family="inherit" font-size="13" fill="#0b1b33">
+<title id="duty-to-machine-t">How a process duty becomes an installed machine, and where margin is added</title>
+<desc id="duty-to-machine-d">Top row, left to right: the process duty with normal, rated and minimum cases; the margin, added once by a named party; the data sheet with duty, fluid, materials and standard; and the supplier offer with a curve showing both operating points. The path drops to a check that the normal duty sits near best efficiency. If it does not, the work returns to the data sheet. If it does, the path goes on to layout with removal and lifting space, then the order and vendor drawings, and ends with the installed machine. A bar along the bottom says the list of margins stays with the data sheet at every revision.</desc>
+<defs>
+<marker id="duty-to-machine-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0054a2"/></marker>
+</defs>
+<text x="10" y="24" font-weight="650">From process duty to installed machine</text>
+<g fill="none" stroke="#0054a2" stroke-width="2.5" stroke-linejoin="round">
+<path d="M170 85H198" marker-end="url(#duty-to-machine-ar)"/>
+<path d="M360 85H388" marker-end="url(#duty-to-machine-ar)"/>
+<path d="M550 85H578" marker-end="url(#duty-to-machine-ar)"/>
+<path d="M700 120V168" marker-end="url(#duty-to-machine-ar)"/>
+<path d="M580 205H552" marker-end="url(#duty-to-machine-ar)"/>
+<path d="M390 205H362" marker-end="url(#duty-to-machine-ar)"/>
+<path d="M200 205H172" marker-end="url(#duty-to-machine-ar)"/>
+<path d="M620 170V145H470V122" marker-end="url(#duty-to-machine-ar)"/>
+</g>
+<g fill="#eaf2fa" stroke="#0054a2" stroke-width="2">
+<rect x="10" y="50" width="160" height="70" rx="8"/>
+<rect x="200" y="50" width="160" height="70" rx="8"/>
+<rect x="390" y="50" width="160" height="70" rx="8"/>
+<rect x="580" y="50" width="160" height="70" rx="8"/>
+<rect x="580" y="170" width="160" height="70" rx="8"/>
+<rect x="390" y="170" width="160" height="70" rx="8"/>
+<rect x="200" y="170" width="160" height="70" rx="8"/>
+</g>
+<rect x="10" y="170" width="160" height="70" rx="8" fill="#ffffff" stroke="#0054a2" stroke-width="2"/>
+<rect x="10" y="258" width="730" height="32" rx="8" fill="#ffffff" stroke="#6f8f1c" stroke-width="2" stroke-dasharray="6 4"/>
+<g text-anchor="middle" font-weight="650">
+<text x="90" y="78">Process duty</text>
+<text x="280" y="78">Margin</text>
+<text x="470" y="78">Data sheet</text>
+<text x="660" y="78">Supplier offer</text>
+<text x="660" y="198">Normal duty efficient?</text>
+<text x="470" y="198">Layout</text>
+<text x="280" y="198">Order</text>
+<text x="90" y="198">Installed machine</text>
+<text x="375" y="279">The list of margins stays with the data sheet at every revision</text>
+</g>
+<g text-anchor="middle" font-size="12" fill="#33415c">
+<text x="90" y="98">Normal, rated and</text>
+<text x="90" y="112">minimum cases</text>
+<text x="280" y="98">Added once, by</text>
+<text x="280" y="112">a named party</text>
+<text x="470" y="98">Duty, fluid, materials</text>
+<text x="470" y="112">and standard</text>
+<text x="660" y="98">Curve with both</text>
+<text x="660" y="112">operating points</text>
+<text x="660" y="218">If not, go back to</text>
+<text x="660" y="232">the data sheet</text>
+<text x="470" y="218">Bundle pulling and</text>
+<text x="470" y="232">lifting space</text>
+<text x="280" y="218">Vendor drawings</text>
+<text x="280" y="232">and nozzle loads</text>
+<text x="90" y="218">Runs near its</text>
+<text x="90" y="232">best point</text>
+</g>
+</svg>
+</div>
+<figcaption>Where a duty turns into a machine. Margin enters once, before the data sheet, and the offer is checked at the normal duty.</figcaption>
+</figure>
 
-Piping networks are incredible when you think about it, they carry absolutely everything. Oil, gas, various chemicals, water, steam, it all flows through pipes. But designing these networks? That takes genuine skill and deep knowledge.
+The order matters. A supplier can only select for the duty on the sheet. If that sheet shows a single padded figure, the supplier has no way to see where the plant will really run.
 
-Mechanical engineering is what makes sure pipes can handle pressure without exploding. Temperature swings affect materials in ways most people don't realize. Chemical properties play a huge role, too. Make the wrong choices here, and you're looking at leaks or complete ruptures down the line.
+## How do stacked margins oversize a pump?
 
-We spend serious time calculating stress points with precision. Our designs don't just ignore thermal expansion, we actually account for it properly. Supports get positioned exactly where they need to be, not just wherever seems convenient. Every joint gets specified down to the last detail.
+Margins oversize a pump when several people each add their own. Power depends on flow multiplied by head, so a margin on both is counted twice, and a second round of margin counts it again. The result looks cautious on paper and shows up later as a valve that is never fully open.
 
-Here's the thing about proper piping design, it saves you real money. It keeps downtime to a minimum. It keeps your workers safe and healthy. When you add up these benefits over a facility's lifetime, the numbers get pretty impressive pretty fast.
+Take water at <span data-nofact>100 m³/h</span> and <span data-nofact>60 m</span> of head. The process team adds <span data-nofact>10%</span> to flow and to head. The mechanical team, not knowing this, does the same. The figures below are worked from flow, head and water density, assuming a pump efficiency of <span data-nofact>70%</span>.
 
-## Static Equipment Engineering
+| Basis | Flow | Head | Shaft power |
+|---|---|---|---|
+| Real duty | <span data-nofact>100 m³/h</span> | <span data-nofact>60 m</span> | <span data-nofact>23.4 kW</span> |
+| One margin | <span data-nofact>110 m³/h</span> | <span data-nofact>66 m</span> | <span data-nofact>28.3 kW</span> |
+| Two margins | <span data-nofact>121 m³/h</span> | <span data-nofact>72.6 m</span> | <span data-nofact>34.2 kW</span> |
 
-Pressure vessels have one job, holding materials under conditions that would terrify most people. Heat exchangers move thermal energy around with impressive efficiency. Columns do the hard work of separating different components. All of these devices absolutely need expert mechanical engineering to function properly.
+If the plant takes the full padded flow, the gap is <span data-nofact>10.8 kW</span>, or about <span data-nofact>87,000 kWh</span> over <span data-nofact>8,000</span> running hours. If a valve throttles the flow back to the real duty, only part of that is recovered, because the pump still makes too much head and the valve burns it off.
 
-Material selection isn't just important, it becomes absolutely critical. When you're dealing with high temperatures, you need special alloys that can take the heat. Corrosive chemicals? You'd better have resistant materials ready.
+The US Department of Energy advises a detailed review once measured flow times head exceeds the requirement by more than <span data-nofact>20%</span>. The padded pump is <span data-nofact>46%</span> over at its rated point. Its sourcebook adds that oversized pumps tend to need more maintenance, since the excess energy wears valves and loads the piping. Trimming the impeller is a common correction: a cut of <span data-nofact>2%</span> in diameter lowers power by roughly <span data-nofact>8%</span>.
 
-Our engineers are sticklers when it comes to following ASME codes. We run detailed calculations for:
+## What should a pump data sheet show?
 
-- Wall thickness requirements
-- Nozzle reinforcement specifications
-- Support structure designs
+A pump data sheet should show the normal, rated and minimum flows, the head at each, and the suction conditions. With those, the supplier can place the normal duty near the pump’s best efficiency point. With only a rated flow, the pump may be efficient at a point the plant never uses.
 
-Testing always happens before anything gets installed. Every vessel goes through inspection. We don't assume quality, that's a recipe for disaster. Quality has to be verified, full stop.
+Make three checks before the order:
 
-## Process Mechanical Systems
+1. **Where is the rated point?** Amarinth, a pump maker, summarises API <span data-nofact>610</span> as a rated flow of <span data-nofact>80%</span> to <span data-nofact>110%</span> of best efficiency flow, inside a preferred operating region of <span data-nofact>70%</span> to <span data-nofact>120%</span>.
+2. **Where is the normal point?** Mark it on the offered curve as well. A rated point inside the band does not prove that the normal flow is.
+3. **Is there enough suction head?** The sourcebook quotes a common rule that available suction head should be <span data-nofact>25%</span> above what the pump requires, at every expected flow.
 
-Moving fluids around? You need pumps for that. Compressing gases? That's where compressors come in. Mixing materials? You're going to need agitators. All these machines are just mechanical engineering principles put into practice.
+## Can a bigger heat exchanger foul faster?
 
-The equipment you select affects efficiency in direct, measurable ways. Pumps that are too big waste energy like crazy. Compressors that are too small can't keep up with pressure demands. Getting the sizing perfect requires some seriously careful analysis.
+Yes. Extra surface at the same allowed pressure drop means more flow area and lower velocity, and most fouling grows as velocity falls. HTRI notes that fouling factors can add as much as <span data-nofact>30%</span> to <span data-nofact>50%</span> to exchanger size, while the values used may have little to do with the real fouling rate.
 
-Something interesting, maintenance planning actually starts during the design phase for us. Components that are easy to access tend to last longer. Equipment that's simple to service cuts your downtime significantly. Smart mechanical engineering means thinking several steps ahead.
+Nesta and Bennett compared designs for one refinery exchanger with fouling fluids on both sides. The first allows more pressure drop and keeps the fluid moving. The second uses normal fouling factors and pressure drops.
 
-## Structural Support Systems
+| Design | Surface area | Tube velocity | Tube side pressure drop | Estimated cost (US dollars, <span data-nofact>2005</span> paper) |
+|---|---|---|---|---|
+| High velocity | <span data-nofact>832 m²</span> | <span data-nofact>2.2 m/s</span> | <span data-nofact>185 kPa</span> | <span data-nofact>996,000</span> |
+| Conventional | <span data-nofact>1,564 m²</span> | <span data-nofact>1.1 m/s</span> | <span data-nofact>66.2 kPa</span> | <span data-nofact>1,527,000</span> |
 
-Heavy equipment doesn't just float in the air, it needs strong foundations underneath. Pipe racks have to carry some seriously significant loads. Platforms give operators safe access to do their jobs. Civil and structural design is what supports everything else.
+The conventional unit has nearly twice the surface and cost about half as much again. The high velocity unit is not free, because its pumps must supply nearly three times the pressure drop. It also depends on flow staying up. Chemical Processing points out that upsets, rate changes and changes in composition are the difficulty with such designs. The practical step is to ask the designer for velocity at normal and turndown flow, not only for the percentage of spare area.
 
-Load calculations tell us what beam sizes we actually need. Wind forces aren't something we ignore, they get factored in carefully. Seismic requirements get met without exception. Every structure we design has to handle all the conditions we expect it to face, plus safety factors on top of that.
+## Why does maintenance space belong in mechanical design?
 
-Our structural engineers don't work in isolation, they collaborate closely with the process teams. Equipment locations get optimized for efficiency. Access routes get planned out with real people in mind. Maintenance needs get tackled early in the process, not as an afterthought.
+Maintenance space belongs in mechanical design because equipment that cannot be cleaned or removed loses performance and stays that way. A fouled exchanger whose bundle cannot be pulled keeps wasting energy until the next long shutdown. The space has to be on the plot plan before the pipe rack is fixed.
 
-## Energy Efficiency Through Smart Design
+One published layout guide asks for clear space in front of a removable bundle equal to its length plus at least one metre, and says fire truck routes must not be used for pulling. The same thinking applies to lifting a pump motor or reaching a column manway: draw the removal path, the crane position and the set-down area on the layout.
 
-Fuel costs real money, there's no getting around that. Wasted energy? That hurts your bottom line in ways that add up fast. Good mechanical engineering tackles both of these problems head-on and makes a significant difference.
+## What should a mechanical equipment package include?
 
-Heat recovery systems are brilliant, they capture energy that would otherwise just disappear. Efficient motors consume noticeably less electricity. Optimized layouts cut down on friction losses throughout the system. Small improvements here and there? They create surprisingly large savings.
+A mechanical equipment package should include data sheets with every operating case, a list of margins and who added them, the applicable standards, vendor curves with the normal and rated points marked, nozzle loads, and a layout showing removal space. Each figure should trace back to a process document and its revision.
 
-## Integration With Other Disciplines
+| Equipment | Standard to name | Figure to question |
+|---|---|---|
+| Centrifugal pumps | API <span data-nofact>610</span> | Normal flow against best efficiency flow |
+| Centrifugal compressors | API <span data-nofact>617</span> | Turndown and the range of gas composition |
+| Shell and tube exchangers | API <span data-nofact>660</span> | Velocity at normal and turndown flow |
+| Air cooled exchangers | API <span data-nofact>661</span> | Design air temperature for the site |
 
-Mechanical systems never operate in isolation, that's just not how industrial facilities work. They connect with electrical power grids. They respond to signals from instruments. They follow commands from control systems.
+Brillante Engineers lists <span data-src="S2">pressure vessels, heat exchangers, fired heaters and skid-mounted units</span> among the equipment it has engineered, and provides [mechanical and static equipment engineering](/services/mechanical-engineering/); specifying rotary equipment sits with its [process engineering](/services/process-engineering/) service. Two related notes go further into single items: the [pressure vessel calculation package](/news/pressure-vessel-calculation-package-pv-elite/) and [fired heater basics](/news/fired-heater-engineering-basics/).
 
-Coordination between disciplines prevents all kinds of conflicts. Mechanical designs have to accommodate things like cable trays running through spaces. Equipment needs electrical connections positioned
+## Frequently asked questions
+
+### How much margin should a pump have?
+
+There is no single figure. What matters is that margin is added once, by one named party, and written on the data sheet. The normal, rated and minimum flows should all be shown, so the supplier can place the normal duty near the best efficiency point.
+
+### How can you tell that a pump is oversized?
+
+Look for a discharge valve that is always throttled, a bypass that is always open, or flow more than <span data-nofact>30%</span> away from the best efficiency point. The US Department of Energy advises a detailed review when measured flow times head exceeds the requirement by more than <span data-nofact>20%</span>.
+
+### Does a larger heat exchanger always perform better?
+
+No. At the same allowed pressure drop, more surface usually means lower velocity, and most fouling gets worse as velocity falls. Extra area should be weighed against velocity, turndown and how the unit will be cleaned.
+
+***
+
+Replacing an exchanger, a vessel or a skid? The equipment we design is on the [mechanical and static equipment](/services/mechanical-engineering/) page; [give us the current data sheet](/contact/?discipline=mechanical-engineering#enquiry) and what has changed since.

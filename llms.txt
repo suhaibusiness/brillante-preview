@@ -28,7 +28,6 @@ Contact: info@brillante-engineers.com, Lahore Office +92 42 35313338, Karachi Of
 ## Projects
 
 - [Major projects](https://www.brillante-engineers.com/projects/): Gas processing, well test, manifold, flowline and trunk line projects shown as 3D models.
-- [Amine Sweetening Unit](https://www.brillante-engineers.com/projects/amine-sweetening-unit/): Engineering for a 70 MMSCFD amine sweetening unit, a gas treating plant that removes acid gases from natural gas.
 
 ## News
 
@@ -45,9 +44,9 @@ Contact: info@brillante-engineers.com, Lahore Office +92 42 35313338, Karachi Of
 - [FEED or detailed engineering: what an operator should get at each stage](https://www.brillante-engineers.com/news/feed-or-detailed-engineering/): What a FEED package contains, what detailed engineering adds, the AACE estimate class at each stage, and what an incomplete FEED costs a plant project.
 - [Designing an amine sweetening unit: the choices that decide performance](https://www.brillante-engineers.com/news/amine-sweetening-unit-design/): How an amine sweetening unit works and the design choices that make it meet spec: solvent, lean amine temperature, loading, regeneration and foaming.
 - [TEG gas dehydration for large trains: design choices that matter](https://www.brillante-engineers.com/news/teg-gas-dehydration-design/): How to design TEG gas dehydration: lean glycol purity, circulation rate, contactor trays and sizing, reboiler limits and BTEX control, with a worked example.
-- [Expert Industrial Engineering for Manufacturing & Industrial Optimization](https://www.brillante-engineers.com/news/expert-industrial-engineering-for-manufacturing-industrial-optimization/): You know what really drives efficiency in modern energy facilities? Industrial engineering. Here at Brillante Engineers, we've spent years applying...
-- [From Design to Execution: Electrical Engineering Excellence by Brillante Engineers](https://www.brillante-engineers.com/news/from-design-to-execution-electrical-engineering-excellence-by-brillante-engineers/): You know what keeps industrial projects running? It's electrical engineering. Here at Brillante Engineers, we've spent more than thirty years perfecting our...
-- [Why Mechanical Engineering Is Essential for Efficient Industrial Systems](https://www.brillante-engineers.com/news/why-mechanical-engineering-is-essential-for-efficient-industrial-systems/): Here's what really runs the industrial world, mechanical engineering. I'm talking about every factory, every refinery, every processing plant you can think...
+- [Electrical engineering for a process plant: from load list to energisation](https://www.brillante-engineers.com/news/from-design-to-execution-electrical-engineering-excellence-by-brillante-engineers/): How a plant’s electrical load list becomes transformer sizes, which system studies test them, why motor starting can decide, and what to check before power on.
+- [Industrial engineering for an existing plant: how to debottleneck before buying equipment](https://www.brillante-engineers.com/news/expert-industrial-engineering-for-manufacturing-industrial-optimization/): A step by step way to debottleneck an existing plant: find the real limit with a test run, get more from it, check relief and flare, then decide what to buy.
+- [Mechanical engineering and running cost: where pumps and heat exchangers waste energy](https://www.brillante-engineers.com/news/why-mechanical-engineering-is-essential-for-efficient-industrial-systems/): How stacked margins oversize a pump, why extra heat exchanger area can foul faster, and what to check on mechanical data sheets before equipment is ordered.
 
 ## Careers
 
