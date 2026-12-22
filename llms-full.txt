@@ -323,6 +323,205 @@ URL: https://www.brillante-engineers.com/projects/
 - Wellheads and Flowlines: Engineering for wellheads and the flowlines that carry production to the processing facilities.
 - Oil Trunk Lines: Engineering for oil trunk lines connecting production areas.
 
+## Working with a Lahore design office from the Gulf: standards, time zones and deliverables
+URL: https://www.brillante-engineers.com/news/working-with-lahore-design-office-from-gulf/
+Date: 2026-12-22
+
+A Lahore design office can serve a Gulf project well, provided four things are settled at kickoff: which company standards govern, how the working day overlaps, what each deliverable must contain, and how reviews and queries flow. Many problems on remote engineering work come from leaving one of those to be sorted out later.
+
+**Key points**
+
+- Lahore is one hour ahead of the UAE and two ahead of Saudi Arabia, all year.
+- Against a UAE federal government day, a Lahore office shares about <span data-nofact>34</span> working hours a week.
+- Ramadan hours and moon sighting dates differ between countries; Eid can fall a day apart.
+- Company standards such as ADNOC's and Saudi Aramco's govern the detail; list them with revisions in the contract.
+- Use the client's templates and status codes from the first issue.
+- A numbered query register and written comment replies prevent most delays.
+
+## How much do the working days overlap with a Lahore design office?
+
+Most of the Gulf day overlaps. Lahore is one hour ahead of the UAE and two hours ahead of Saudi Arabia, with no daylight saving shift in any of the three. Against the UAE federal government day, a Lahore office shares seven and a half hours a day from Monday to Thursday, so most review traffic fits in shared hours.
+
+Pakistan Standard Time is <span data-nofact>UTC+5</span>, the UAE runs on Gulf Standard Time at <span data-nofact>UTC+4</span>, and Saudi Arabia is on <span data-nofact>UTC+3</span>. None of the three uses daylight saving time, so the gap never shifts during the year.
+
+Brillante Engineers' office hours are <span data-src="S1">Monday to Friday, 9:00 to 18:30</span>, Pakistan time. The figures a project manager looks up when setting the calendar:
+
+| Item | Value | Source |
+|---|---|---|
+| Pakistan time zone | <span data-nofact>UTC+5</span>, no daylight saving | timeanddate.com |
+| UAE time zone | <span data-nofact>UTC+4</span>, no daylight saving | timeanddate.com |
+| Saudi Arabia time zone | <span data-nofact>UTC+3</span>, no daylight saving | timeanddate.com |
+| Lahore office hours, Pakistan time | <span data-src="S1">Monday to Friday, 9:00 to 18:30</span> | Brillante Engineers |
+| Same hours in UAE time | <span data-nofact>8:00 to 17:30</span> | Worked from the time zones |
+| Same hours in Saudi time | <span data-nofact>7:00 to 16:30</span> | Worked from the time zones |
+| UAE federal government hours | Monday to Thursday <span data-nofact>7:30 to 15:30</span>, Friday <span data-nofact>7:30 to 12:00</span>; Saturday and Sunday off | UAE Government portal |
+| Shared hours with that UAE day | <span data-nofact>7.5</span> hours Monday to Thursday, <span data-nofact>4</span> hours Friday, <span data-nofact>34</span> hours a week | Worked below |
+| Saudi official working week | Sunday to Thursday, Friday and Saturday off, from <span data-nofact>29 June 2013</span> for ministries and financial institutions | Saudi Press Agency |
+| Saudi private sector weekly rest day | Friday, unless another day is agreed and notified | Saudi Ministry of Human Resources |
+| Ramadan hours, UAE private sector | Normal hours cut by <span data-nofact>2</span> hours a day | UAE Government portal |
+| Ramadan hours, Saudi Arabia | Muslim workers at most <span data-nofact>6</span> hours a day or <span data-nofact>36</span> a week | Saudi Ministry of Human Resources |
+| First day of Eid al-Fitr, <span data-nofact>2026</span> | UAE Friday <span data-nofact>20 March</span>; Pakistan Saturday <span data-nofact>21 March</span> | WAM; APP |
+
+The shared hours are worked in Pakistan time. The UAE federal day of <span data-nofact>7:30 to 15:30</span> is <span data-nofact>8:30 to 16:30</span> in Lahore, which overlaps the Lahore day from <span data-nofact>9:00 to 16:30</span>: <span data-nofact>7.5</span> of the <span data-nofact>8</span> hours. The Friday half day, <span data-nofact>7:30 to 12:00</span>, is <span data-nofact>8:30 to 13:00</span> in Lahore, so <span data-nofact>4</span> hours overlap. Four full days and one half day give <span data-nofact>4 × 7.5 + 4 = 34</span> hours a week. These are federal government hours; operators and private companies in the UAE set their own, so redo the sum with the client's actual day.
+
+UAE clients who start at <span data-nofact>7:00</span> or <span data-nofact>7:30</span> have up to an hour before Lahore opens, and a Saudi client's late afternoon falls after Lahore has closed. The working week matters more than the clock. The UAE federal government works a four and a half day week with Saturday and Sunday off, and some emirate governments set their own pattern. In Saudi Arabia, a <span data-nofact>2013</span> royal order set the official week as Sunday to Thursday. Against a Monday to Friday office in Lahore, that leaves Monday to Thursday as shared days, with Sunday and Friday as gaps on either side. Put review deadlines on days when both sides are working.
+
+## How do Ramadan and Eid change the schedule?
+
+Ramadan shortens the working day in the Gulf, by two hours a day in the UAE private sector and to at most six hours for Muslim workers in Saudi Arabia, and Eid can start a day apart in Pakistan and the Gulf. Plan lighter review loads for the month and keep deadlines clear of both Eid windows.
+
+Each country fixes the start of the Islamic month by its own moon sighting decision, so the dates do not always line up. In <span data-nofact>2026</span>, the UAE Presidential Court announced Friday <span data-nofact>20 March</span> as the first day of Eid al-Fitr, while Pakistan's Central Ruet-e-Hilal Committee did not sight the moon the next evening and set Eid for Saturday <span data-nofact>21 March</span>. Saudi Arabia gives private sector workers four days for each Eid. A comment deadline placed on the last working day before Eid on one side can land on a holiday on the other.
+
+Practical steps for the month:
+
+- **Agree the Ramadan day.** Ask the client for their Ramadan hours and redo the overlap sum, since a shorter Gulf day can shrink the shared window.
+- **Move big reviews.** Schedule model reviews and comment returns before Ramadan or after Eid where the programme allows.
+- **Hold Eid as a range.** Block both countries' likely Eid days in the shared calendar and confirm them when each announcement is made.
+
+## Which standards govern the design?
+
+The client's company standards govern, on top of the international codes they reference. Gulf operators such as ADNOC and Saudi Aramco publish their own engineering specifications, and a design that meets ASME or IEC but ignores them will be rejected at review. The contract should list every one, with its revision.
+
+ADNOC is standardising engineering standards and specifications across its group companies and publishes many of them on its supplier pages under AGES numbers; AGES-SP-<span data-nofact>10-003</span>, for example, sets ADNOC's minimum requirements for the design and construction of onshore pipelines. Saudi Aramco works to its own Saudi Aramco Engineering Standards (SAES); for instrumentation equipment, its approval handbook for local manufacturers asks them to comply with API, ASME, ISO and the applicable Saudi Aramco standards.
+
+Practical steps that avoid rework:
+
+- **Get the full standards list in the contract.** The project specification should name every company standard, its revision, and the order of precedence when documents conflict.
+- **Get the standards themselves.** Company standards are not always public. The client should provide current copies through a controlled channel.
+- **Use the client's templates.** Data sheets, drawing borders, document numbering and title blocks should follow the client's format from the first issue, not be converted later.
+- **Log deviations early.** Where a design cannot meet a company standard, raise a deviation request with the reason before the design is built around it.
+
+## What should each deliverable contain?
+
+Each deliverable should answer a reviewer's questions before they are asked: its content standard, the software and file formats, its status code and the holds still open. Agreeing these per document type at kickoff, ideally against the client's own examples, removes most comment rounds.
+
+For each document, agree:
+
+- **The content standard.** What a "complete" line list, data sheet or stress report contains, using the client's own examples where possible. It also depends on the stage; see [FEED or detailed engineering](/news/feed-or-detailed-engineering/) for what each stage delivers.
+- **The software and file formats.** Native files in the client's version of the design tools, plus PDFs. Brillante Engineers lists <span data-src="S2">Aspen HYSYS, PV Elite, CAESAR II, STAAD Pro, E3D, SP3D, CADWorx and AutoCAD Plant 3D</span> among its software, and the version must match the client's to avoid conversion problems; for [3D modelling](/services/3d-modelling/) that means the client's E3D, SP3D or Plant 3D release.
+- **Status codes.** Issued for review, issued for approval, issued for construction, with what each means for the client's response time.
+- **Hold lists.** Every document should list its open holds and what is needed to close them, so a reviewer can see what is not yet final.
+
+What a complete package looks like for one discipline is set out in [what a pressure vessel calculation package contains](/news/pressure-vessel-calculation-package-pv-elite/). For 3D models, agree the model review milestones and whether reviews run by screen sharing or by sending the model.
+
+## How should reviews and queries flow?
+
+Reviews and queries should flow through named leads, a numbered query register and written replies to every comment, with a short regular call in the shared hours. Common delays on remote projects come from queries waiting for answers and comments that are unclear, and these habits fix both.
+
+<figure class="flow">
+<div class="flow__scroll" tabindex="0" role="region" aria-label="Review and query flow diagram for a remote design office">
+<svg viewBox="0 0 680 575" width="100%" role="img" aria-labelledby="ldo-flow-t ldo-flow-d" font-family="inherit" font-size="13" fill="#0b1b33">
+<title id="ldo-flow-t">Review and query flow between a Lahore design office and a Gulf client</title>
+<desc id="ldo-flow-d">A top to bottom flow chart. The kickoff agrees standards, calendar, templates and the query route. The office then produces each deliverable to the client template. A decision asks whether an input is missing or unclear; if yes, a query is raised in the register and answered in the weekly call, and work resumes. If no, the document is issued for review by transmittal and the client reviews it in shared hours. A second decision asks whether comments came back; if yes, each comment gets a written reply and the document is revised and issued again. If no, it is issued for construction and logged in the register.</desc>
+<defs>
+<marker id="ldo-flow-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#33415c"/></marker>
+</defs>
+<g fill="#eaf2fa" stroke="#0054a2" stroke-width="2">
+<rect x="80" y="20" width="240" height="44" rx="6"/>
+<rect x="80" y="94" width="240" height="44" rx="6"/>
+<rect x="80" y="268" width="240" height="44" rx="6"/>
+<rect x="80" y="342" width="240" height="44" rx="6"/>
+<rect x="440" y="178" width="200" height="44" rx="6"/>
+<rect x="440" y="426" width="200" height="44" rx="6"/>
+</g>
+<rect x="80" y="514" width="240" height="44" rx="6" fill="#0054a2" stroke="#0054a2" stroke-width="2"/>
+<g fill="#ffffff" stroke="#6f8f1c" stroke-width="2">
+<path d="M200 162L310 200L200 238L90 200z"/>
+<path d="M200 410L310 448L200 486L90 448z"/>
+</g>
+<g fill="none" stroke="#33415c" stroke-width="1.5" marker-end="url(#ldo-flow-ar)">
+<path d="M200 64V92"/>
+<path d="M200 138V160"/>
+<path d="M200 238V266"/>
+<path d="M200 312V340"/>
+<path d="M200 386V408"/>
+<path d="M200 486V512"/>
+<path d="M310 200H438"/>
+<path d="M540 178V116H322"/>
+<path d="M310 448H438"/>
+<path d="M540 426V290H322"/>
+</g>
+<g text-anchor="middle">
+<text x="200" y="38">Kickoff: standards, calendar,</text>
+<text x="200" y="56">templates, query route</text>
+<text x="200" y="112">Produce the deliverable</text>
+<text x="200" y="130">to the client template</text>
+<text x="200" y="196">Input missing</text>
+<text x="200" y="212">or unclear?</text>
+<text x="200" y="286">Issue for review</text>
+<text x="200" y="304">by transmittal</text>
+<text x="200" y="360">Client review</text>
+<text x="200" y="378">in shared hours</text>
+<text x="200" y="444">Comments</text>
+<text x="200" y="460">returned?</text>
+<text x="200" y="532" fill="#ffffff">Issue for construction,</text>
+<text x="200" y="550" fill="#ffffff">log in the register</text>
+<text x="540" y="196">Query in the register,</text>
+<text x="540" y="214">answered in weekly call</text>
+<text x="540" y="444">Written reply to each</text>
+<text x="540" y="462">comment, then revise</text>
+</g>
+<g font-size="12" fill="#33415c">
+<text x="320" y="192">Yes</text>
+<text x="208" y="256">No</text>
+<text x="320" y="440">Yes</text>
+<text x="208" y="504">No</text>
+</g>
+</svg>
+</div>
+<figcaption>Review and query flow on a split project. Two loops do the work: missing inputs go into a numbered query register instead of an email thread, and every review comment gets a written reply before the next issue.</figcaption>
+</figure>
+
+- **Single points of contact on both sides.** Technical queries go through named leads, not scattered emails.
+- **A query register.** Every technical query gets a number, a date raised, an owner and a date closed. Overdue queries are discussed in the weekly call.
+- **Comment sheets with replies.** Each review comment gets a written response, accepted, rejected with reason, or to be discussed, before the next revision is issued.
+- **A short regular call.** Thirty minutes a week, or more often during busy phases, inside the shared hours.
+
+None of this is specific to Pakistan or the Gulf. Any project split between two offices needs it. The difference is that a split team cannot fix a missing agreement by walking to someone's desk.
+
+## How should the engagement be set up?
+
+Set the engagement up in writing before the first drawing: who holds design authority and signs off, how confidential files move, how the work is priced, and what the first package is. A small, well defined first package tests standards, templates and the review loop before the big scope is committed.
+
+- **Design authority.** Say who approves the design and who signs or stamps it. Often the Gulf contractor or the client's engineer of record keeps design authority, and the design office works under it to the agreed specifications.
+- **Confidentiality and file transfer.** Put a non-disclosure agreement in place before company standards or models are shared, and name the transfer route: the client's document control system, or a controlled file share with access limited to the project team.
+- **Pricing basis.** Agree whether work is paid by the hour, by deliverable or as a fixed lump sum for a defined scope, and how changes to scope are priced.
+- **A first package.** Start with one discipline package, such as a set of line lists, data sheets or a model area, with a fixed scope and date. Its review cycle shows whether the template, the standards and the query loop work before the full job starts.
+
+## How are deliverables handed over?
+
+Deliverables are handed over by formal transmittal, logged in a document register both sides can see. Many Gulf clients expect uploads straight into their own document control system, so agree the formats, the transfer route for large models and who confirms receipt.
+
+The register should show document number, revision, status and date for every issue. Agree whether native files, PDFs or both are transmitted, how large models are transferred, and who confirms receipt. A shared register removes most "which revision is current?" questions.
+
+## What is the case for using a Lahore design office?
+
+A Lahore office is one or two hours ahead of the Gulf, shares four or five working days a week with its clients there, and covers most of their working day. Brillante Engineers has offices in <span data-src="S1">Lahore and Karachi</span> and lists <span data-src="S2">clients in the Middle East, Europe and North America</span>.
+
+The work goes smoothly when the kickoff meeting settles the standards list, the shared calendar, the Ramadan and Eid plan, the deliverable templates and the query process. For tender work on a short clock, see [EPC proposal engineering](/news/epc-proposal-engineering-win-bids/).
+
+## Frequently asked questions
+
+### What is the time difference between Lahore and the Gulf?
+
+Pakistan Standard Time is <span data-nofact>UTC+5</span>, the UAE is <span data-nofact>UTC+4</span> and Saudi Arabia is <span data-nofact>UTC+3</span>, and none of the three uses daylight saving. Lahore is one hour ahead of the UAE and two hours ahead of Saudi Arabia all year.
+
+### How many working hours does a Lahore office share with a Gulf client?
+
+Against the UAE federal government day of <span data-nofact>7:30 to 15:30</span>, a Lahore office open <span data-nofact>9:00 to 18:30</span> Pakistan time shares <span data-nofact>7.5</span> hours a day from Monday to Thursday and <span data-nofact>4</span> hours on the Friday half day, about <span data-nofact>34</span> hours a week. A Saudi Sunday to Thursday week shares Monday to Thursday.
+
+### Do Ramadan and Eid fall on the same days in Pakistan and the Gulf?
+
+Not always. Each country fixes the Islamic month by its own moon sighting decision. In <span data-nofact>2026</span> Eid al-Fitr began on Friday <span data-nofact>20 March</span> in the UAE and on Saturday <span data-nofact>21 March</span> in Pakistan. Keep review deadlines clear of the expected Eid window on both sides and confirm the dates once they are announced.
+
+### Can a Pakistan design office work to ADNOC or Saudi Aramco standards?
+
+Yes, if the contract names every company standard with its revision and order of precedence, the client provides current copies, the client's templates are used from the first issue, and deviations are raised early.
+
+### How should queries be handled on remote engineering work?
+
+Through named leads on both sides, a numbered query register with owners and dates, written replies to every review comment, and a short weekly call in the shared working hours.
+
 ## From point cloud to 3D model: laser scanning for brownfield revamps
 URL: https://www.brillante-engineers.com/news/point-cloud-to-3d-model-brownfield-revamps/
 Date: 2026-12-21
@@ -1475,9 +1674,9 @@ Most classification errors come from shortcuts: zone extents copied from another
 - **Wrong gas data.** A temperature class taken from the main component instead of the actual stream, or an autoignition temperature with no named source.
 - **No update after changes.** IEC <span data-nofact>60079-10-1</span> warns that a change to equipment or operating procedures made without those responsible for the classification can invalidate it. A new flange, a relocated vent or a ventilation change alters the zones, and the drawings must be revised before construction.
 
-Many operators also add their own company standards on top of IEC or API practice. Saudi Aramco’s own electrical area classification standard, for example, is written as a set of modifications to the API recommended practice. The project specification should name which document governs before the study starts.
+Many operators also add their own [company standards](/news/working-with-lahore-design-office-from-gulf/) on top of IEC or API practice. Saudi Aramco’s own electrical area classification standard, for example, is written as a set of modifications to the API recommended practice. The project specification should name which document governs before the study starts.
 
-Brillante Engineers lists <span data-src="S2">Electrical</span> and <span data-src="S2">Instrumentation & Control</span> among its engineering disciplines; see [electrical engineering](/services/electrical-engineering/) and [instrumentation and control engineering](/services/instrumentation-control-engineering/). A classification started during [FEED](/news/feed-or-detailed-engineering/) gives procurement zone drawings before the first Ex order. Sour gas plants such as an [amine sweetening unit](/news/amine-sweetening-unit-design/) are where the hydrogen sulfide rows above decide real purchases. The method, the governing code, the gas data source and the ventilation assumptions belong in the kickoff minutes, because every Ex certificate bought later depends on them.
+Brillante Engineers lists <span data-src="S2">Electrical</span> and <span data-src="S2">Instrumentation & Control</span> among its engineering disciplines; see [electrical engineering](/services/electrical-engineering/) and instrumentation and control engineering. A classification started during [FEED](/news/feed-or-detailed-engineering/) gives procurement zone drawings before the first Ex order. Sour gas plants such as an [amine sweetening unit](/news/amine-sweetening-unit-design/) are where the hydrogen sulfide rows above decide real purchases. The method, the governing code, the gas data source and the ventilation assumptions belong in the kickoff minutes, because every Ex certificate bought later depends on them.
 
 ## Frequently asked questions
 
