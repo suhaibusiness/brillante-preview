@@ -382,7 +382,7 @@ Practical steps for the month:
 
 The client's company standards govern, on top of the international codes they reference. Gulf operators such as ADNOC and Saudi Aramco publish their own engineering specifications, and a design that meets ASME or IEC but ignores them will be rejected at review. The contract should list every one, with its revision.
 
-ADNOC is standardising engineering standards and specifications across its group companies and publishes many of them on its supplier pages under AGES numbers; AGES-SP-<span data-nofact>10-003</span>, for example, sets ADNOC's minimum requirements for the design and construction of onshore pipelines. Saudi Aramco works to its own Saudi Aramco Engineering Standards (SAES); for instrumentation equipment, its approval handbook for local manufacturers asks them to comply with API, ASME, ISO and the applicable Saudi Aramco standards.
+ADNOC is standardising engineering standards and specifications across its group companies and lists them for suppliers on its website, among them an Onshore Pipelines Design and Construction Specification. Saudi Aramco works to its own Saudi Aramco Engineering Standards (SAES); for instrumentation equipment, its approval handbook for local manufacturers asks them to comply with API, ASME, ISO and the applicable Saudi Aramco standards.
 
 Practical steps that avoid rework:
 
@@ -1182,7 +1182,7 @@ Practical points that save trouble later:
 - **Access.** Valve handwheels and actuators need to be reachable without climbing over other branches. A <span data-nofact>3D</span> model review with operators catches most problems.
 - **Thermal and slug loads.** Headers that switch between hot and cold wells, or take slugs, need [pipe stress analysis](/news/pipe-stress-analysis-caesar-ii-which-lines/) and supports designed for dynamic loads.
 - **Isolation and shutdown.** Place isolation valves so one well, one header or one flowline can be shut in and depressurised without stopping the whole pad, and agree with the safety team which valves the emergency shutdown system closes, at the well, the manifold or both.
-- **Pigging.** Decide early whether flowlines will be [pigged](/news/oil-trunk-line-engineering-asme-b31-4/). ADNOC's onshore pipeline specification, for example, requires gas pipelines, including gas production flowlines, to be designed piggable, with provision for portable pig traps at both ends.
+- **Pigging.** Decide early whether flowlines will be [pigged](/news/oil-trunk-line-engineering-asme-b31-4/). Operators often settle this in their own pipeline specifications; ADNOC, for example, lists an Onshore Pipelines Design and Construction Specification for its suppliers. Check the operator's rules on piggable flowlines and pig trap provision before the layout is fixed.
 
 ## What flow assurance problems hit flowlines?
 
