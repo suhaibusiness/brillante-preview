@@ -1,4 +1,4 @@
-import{a as e,n as t,o as n,s as r}from"./forms.BxQ0k48Q.js";import{i,n as a,r as o,t as s}from"./guide-chat.D1uippLp.js";var c={msg:1e3,keep:12,body:24e3},l=3e4;function u(e,t=``){let n=(t+e).replace(/\r\n/g,`
+import{a as e,n as t,o as n,s as r}from"./forms.i4l-lMzA.js";import{i,n as a,r as o,t as s}from"./guide-chat.D1uippLp.js";var c={msg:1e3,keep:12,body:24e3},l=3e4;function u(e,t=``){let n=(t+e).replace(/\r\n/g,`
 `).split(`
 
 `),r=n.pop()??``,i=[];for(let e of n){let t=``,n=``;for(let r of e.split(`
