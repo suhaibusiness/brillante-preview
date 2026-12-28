@@ -553,6 +553,598 @@ URL: https://www.brillante-engineers.com/projects/
 - Wellheads and Flowlines: Engineering for wellheads and the flowlines that carry production to the processing facilities.
 - Oil Trunk Lines: Engineering for oil trunk lines connecting production areas.
 
+## Cable sizing for a motor: current, voltage drop or short circuit?
+URL: https://www.brillante-engineers.com/news/cable-sizing-voltage-drop-short-circuit/
+Date: 2026-12-28
+
+Cable sizing for a motor comes down to three questions. Can the cable carry the current where it is installed? Will enough voltage reach the motor when it starts? Will the cable survive a short circuit until the breaker opens? The hardest question sets the size, and it is not the same one every time. This article takes one <span data-nofact>90 kW</span> motor and changes the distance and the breaker to show the answer move.
+
+**Key points**
+
+- The same motor needs <span data-nofact>95 mm²</span> on a short run, <span data-nofact>185 mm²</span> on a long one and <span data-nofact>120 mm²</span> behind a slow breaker.
+- Heat and grouping come first. At <span data-nofact>45 °C</span> with six cables on a tray, a cable keeps only <span data-nofact>64%</span> of its table rating.
+- On long runs with direct starting, the start decides, not running. A soft starter can extend the run far more than a bigger cable can.
+- Passing all three checks is not the end: on a long run the breaker may not trip for an earth fault at the motor.
+
+## How does cable sizing work for a motor feeder?
+
+Cable sizing for a motor feeder takes three separate checks: current at site conditions, voltage drop while starting and running, and short circuit withstand. Each check gives its own minimum size. The largest one is chosen, then tested once more to confirm that the breaker clears an earth fault at the far end.
+
+<figure class="flow">
+<div class="flow__scroll" tabindex="0" role="region" aria-label="Cable sizing workflow diagram">
+<svg viewBox="0 0 680 320" width="100%" role="img" aria-labelledby="cs-flow-t cs-flow-d" font-family="inherit" font-size="13" fill="#0b1b33">
+<title id="cs-flow-t">Cable sizing workflow for a motor feeder</title>
+<desc id="cs-flow-d">Motor and route data feed three checks that are done side by side: current at site conditions, voltage drop at start and run, and short circuit until the breaker clears. Each gives a minimum size. The three sizes meet in one box: the largest size governs. The path then goes to the last check, whether the breaker trips for an earth fault at the motor. If it does not, a dashed arrow returns to the motor and route data to change the protection, the starter or the cable.</desc>
+<defs>
+<marker id="cs-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#33415c"/></marker>
+</defs>
+<g fill="#eaf2fa" stroke="#0054a2" stroke-width="2">
+<rect x="10" y="108" width="140" height="76" rx="6"/>
+<rect x="190" y="14" width="190" height="72" rx="6"/>
+<rect x="190" y="110" width="190" height="72" rx="6"/>
+<rect x="190" y="206" width="190" height="72" rx="6"/>
+<rect x="540" y="108" width="130" height="76" rx="6"/>
+</g>
+<rect x="420" y="108" width="90" height="76" rx="6" fill="#0054a2"/>
+<g fill="none" stroke="#33415c" stroke-width="2">
+<path d="M150 146H188" marker-end="url(#cs-ar)"/>
+<path d="M170 146V50H188" marker-end="url(#cs-ar)"/>
+<path d="M170 146V242H188" marker-end="url(#cs-ar)"/>
+<path d="M380 146H418" marker-end="url(#cs-ar)"/>
+<path d="M380 50H465V106" marker-end="url(#cs-ar)"/>
+<path d="M380 242H465V186" marker-end="url(#cs-ar)"/>
+<path d="M510 146H538" marker-end="url(#cs-ar)"/>
+<path d="M605 184V300H80V186" stroke-dasharray="5 4" marker-end="url(#cs-ar)"/>
+</g>
+<g text-anchor="middle">
+<text x="80" y="134" font-weight="650">Motor and route</text>
+<text x="80" y="152">current, distance,</text>
+<text x="80" y="169">heat, fault level</text>
+<text x="285" y="45" font-weight="650">Current</text>
+<text x="285" y="64">after heat and grouping</text>
+<text x="285" y="141" font-weight="650">Voltage drop</text>
+<text x="285" y="160">at start, then running</text>
+<text x="285" y="237" font-weight="650">Short circuit</text>
+<text x="285" y="256">until the breaker clears</text>
+<text x="465" y="142" font-weight="650" fill="#ffffff">Largest</text>
+<text x="465" y="160" font-weight="650" fill="#ffffff">size wins</text>
+<text x="605" y="134" font-weight="650">Earth fault</text>
+<text x="605" y="152">does it trip at</text>
+<text x="605" y="169">the far end?</text>
+<text x="490" y="315" font-size="12">No: change protection, starter or cable</text>
+</g>
+</svg>
+</div>
+<figcaption>Three checks run side by side and the largest size wins. The earth fault check comes last because it needs a chosen cable and a chosen breaker.</figcaption>
+</figure>
+
+The examples below use one motor and one cable type, with figures an engineer can replace:
+
+- **Motor:** <span data-nofact>90 kW</span>, <span data-nofact>400 V</span>, three phase. ABB lists <span data-nofact>158 A</span> and a starting current of <span data-nofact>7.1</span> times that. The examples use <span data-nofact>160 A</span> running and <span data-nofact>7</span> times, <span data-nofact>1,120 A</span>, at start.
+- **Cable:** one multicore copper cable per motor, XLPE insulation, on a perforated tray, with five other loaded cables touching it.
+- **Site:** <span data-nofact>45 °C</span> air. That is an assumption for the example, not a figure for any site.
+
+These are teaching examples, not a project.
+
+## How much current can the cable carry on a hot, crowded tray?
+
+Much less than its catalogue figure. Tables assume a single cable in <span data-nofact>30 °C</span> air. At <span data-nofact>45 °C</span> the factor for XLPE is <span data-nofact>0.87</span>, and for six touching cables on a perforated tray it is <span data-nofact>0.73</span>. Multiplied together, they leave <span data-nofact>0.635</span>. A <span data-nofact>160 A</span> motor then needs a cable with a table rating of <span data-nofact>252 A</span>.
+
+- Table rating needed = motor current ÷ (temperature factor × grouping factor)
+- <span data-nofact>160 ÷ (0.87 × 0.73) = 252 A</span>
+
+The <span data-nofact>70 mm²</span> cable is rated <span data-nofact>246 A</span> in the IEC table and just fails. The next size, <span data-nofact>95 mm²</span>, is rated <span data-nofact>298 A</span> and carries <span data-nofact>189 A</span> on this tray. The same motor would need far less on an empty tray in a cool building:
+
+| Where the cable runs | Combined factor | Table rating needed | Smallest size |
+|---|---|---|---|
+| Alone, <span data-nofact>30 °C</span> | <span data-nofact>1.00</span> | <span data-nofact>160 A</span> | <span data-nofact>50 mm²</span> |
+| Alone, <span data-nofact>45 °C</span> | <span data-nofact>0.87</span> | <span data-nofact>184 A</span> | <span data-nofact>50 mm²</span> |
+| Six touching, <span data-nofact>30 °C</span> | <span data-nofact>0.73</span> | <span data-nofact>219 A</span> | <span data-nofact>70 mm²</span> |
+| Six touching, <span data-nofact>45 °C</span> | <span data-nofact>0.635</span> | <span data-nofact>252 A</span> | <span data-nofact>95 mm²</span> |
+| Six touching, <span data-nofact>50 °C</span> | <span data-nofact>0.599</span> | <span data-nofact>267 A</span> | <span data-nofact>95 mm²</span> |
+
+In this case grouping costs more than the heat. Spacing the cables or using a second tray can be cheaper than more copper. Buried cables use a different set of factors, based on ground temperature and soil.
+
+One rule is easy to get wrong. The breaker of a motor circuit often protects against short circuit only, and a separate overload relay protects the cable and motor from overload. Open Electrical notes that such a cable is sized on the motor’s full load current, not on the breaker rating. Where the breaker itself gives the overload protection, its setting must also be no higher than the cable’s corrected rating.
+
+## Worked example: when does each check set the size?
+
+Current sets the size on a short run behind a fast breaker, voltage drop sets it on a long run, and short circuit sets it when the breaker is slow. The motor and the tray never change. Only the distance and the fault clearing time do, yet the cable goes from <span data-nofact>95 mm²</span> to <span data-nofact>185 mm²</span> or <span data-nofact>120 mm²</span>.
+
+The limits are <span data-nofact>10%</span> voltage drop in the cable at start and <span data-nofact>5%</span> while running. The fault level at the switchboard is <span data-nofact>30 kA</span>.
+
+| Item | Short run | Long run | Slow breaker |
+|---|---|---|---|
+| Cable length | <span data-nofact>60 m</span> | <span data-nofact>170 m</span> | <span data-nofact>60 m</span> |
+| Fault cleared in | <span data-nofact>0.1 s</span> | <span data-nofact>0.1 s</span> | <span data-nofact>0.3 s</span> |
+| Size for current | **<span data-nofact>95 mm²</span>** | <span data-nofact>95 mm²</span> | <span data-nofact>95 mm²</span> |
+| Size for running voltage | <span data-nofact>25 mm²</span> | <span data-nofact>70 mm²</span> | <span data-nofact>25 mm²</span> |
+| Size for starting voltage | <span data-nofact>35 mm²</span> | **<span data-nofact>185 mm²</span>** | <span data-nofact>35 mm²</span> |
+| Size for short circuit | <span data-nofact>70 mm²</span> | <span data-nofact>70 mm²</span> | **<span data-nofact>120 mm²</span>** |
+| **Cable chosen** | **<span data-nofact>95 mm²</span>** | **<span data-nofact>185 mm²</span>** | **<span data-nofact>120 mm²</span>** |
+| Voltage drop at start | <span data-nofact>4.7%</span> | <span data-nofact>9.9%</span> | <span data-nofact>4.2%</span> |
+| Voltage drop running | <span data-nofact>1.0%</span> | <span data-nofact>1.8%</span> | <span data-nofact>0.9%</span> |
+
+<figure class="flow">
+<div class="flow__scroll" tabindex="0" role="region" aria-label="Cable size asked for by each check in three situations">
+<svg viewBox="0 0 680 370" width="100%" role="img" aria-labelledby="cs-bar-t cs-bar-d" font-family="inherit" font-size="13" fill="#0b1b33">
+<title id="cs-bar-t">Cable size asked for by each check, same motor in three situations</title>
+<desc id="cs-bar-d">Three groups of three bars, drawn to one scale. On the short run, current asks for the largest cable, short circuit for less and starting voltage for the least. On the long run, current and short circuit ask for the same as before, but starting voltage asks for nearly twice the size that current does. With the slow breaker, short circuit asks for the largest cable, about a quarter above current, and starting voltage for the least.</desc>
+<g font-weight="650">
+<text x="10" y="66">Short run</text>
+<text x="10" y="180">Long run</text>
+<text x="10" y="294">Slow breaker</text>
+</g>
+<g stroke="#33415c" stroke-width="1"><path d="M240 14V350"/><path d="M10 118H670M10 232H670" stroke-dasharray="3 4"/></g>
+<g text-anchor="end">
+<text x="230" y="34">Current</text><text x="230" y="64">Starting voltage</text><text x="230" y="94">Short circuit</text>
+<text x="230" y="148">Current</text><text x="230" y="178">Starting voltage</text><text x="230" y="208">Short circuit</text>
+<text x="230" y="262">Current</text><text x="230" y="292">Starting voltage</text><text x="230" y="322">Short circuit</text>
+</g>
+<g fill="#0054a2">
+<rect x="240" y="18" width="190" height="24"/>
+<rect x="240" y="162" width="370" height="24"/>
+<rect x="240" y="306" width="240" height="24"/>
+</g>
+<g fill="#eaf2fa" stroke="#0054a2" stroke-width="1.5">
+<rect x="240" y="48" width="70" height="24"/>
+<rect x="240" y="78" width="140" height="24"/>
+<rect x="240" y="132" width="190" height="24"/>
+<rect x="240" y="192" width="140" height="24"/>
+<rect x="240" y="246" width="190" height="24"/>
+<rect x="240" y="276" width="70" height="24"/>
+</g>
+<g fill="#ffffff" font-weight="650">
+<text x="252" y="35">Sets the size</text>
+<text x="252" y="179">Sets the size</text>
+<text x="252" y="323">Sets the size</text>
+</g>
+<text x="240" y="364" font-size="12">Bar length = conductor size, all to one scale</text>
+</svg>
+</div>
+<figcaption>One motor, one tray, three answers. The bar for current never moves; the other two depend on distance and on the breaker.</figcaption>
+</figure>
+
+### Short run: current sets the size
+
+At <span data-nofact>60 m</span> the <span data-nofact>95 mm²</span> cable chosen for current passes the other checks with room to spare. This is the common case near a motor control centre, and it is why many people treat the current table as the whole job.
+
+### Long run: starting voltage sets the size
+
+Voltage drop comes from both the resistance R and the reactance X of the cable:
+
+- Drop in volts = √<span data-nofact>3</span> × current × (R × cos φ + X × sin φ) × length in km
+- R is <span data-nofact>23.7</span> ÷ size in mm², and X is <span data-nofact>0.08</span>, both in ohms per km
+- The power factor cos φ is <span data-nofact>0.8</span> running and <span data-nofact>0.35</span> at start
+
+For the <span data-nofact>95 mm²</span> cable at start, over <span data-nofact>170 m</span>:
+
+- <span data-nofact>√3 × 1,120 × (0.2495 × 0.35 + 0.08 × 0.937) × 0.170 = 53.5 V</span>, which is <span data-nofact>13.4%</span> of <span data-nofact>400 V</span>
+
+The same formula with the running figures, <span data-nofact>√3 × 160 × (0.2495 × 0.8 + 0.08 × 0.6) × 0.170 = 11.7 V</span>, gives only <span data-nofact>2.9%</span>, so a check on running current alone would have passed it. At start, <span data-nofact>120 mm²</span> still loses <span data-nofact>11.9%</span> and <span data-nofact>150 mm²</span> loses <span data-nofact>10.7%</span>. It takes <span data-nofact>185 mm²</span> to reach <span data-nofact>9.9%</span>, which leaves almost no margin.
+
+### Slow breaker: short circuit sets the size
+
+A fault heats the copper so fast that almost no heat escapes. The smallest conductor that survives is:
+
+- Size in mm² = fault current in amperes × √(clearing time in seconds) ÷ k
+- <span data-nofact>30,000 × √0.3 ÷ 143 = 115 mm²</span>, so <span data-nofact>120 mm²</span>
+
+The value of k is <span data-nofact>143</span> for copper with XLPE. A motor breaker normally trips at once on a fault. The delay appears when the breaker is set to wait for one further down, or when a backup breaker has to clear the fault. If this breaker could trip without the delay, <span data-nofact>95 mm²</span> would do again.
+
+## How far can each cable size reach before starting voltage fails?
+
+Not as far as the extra copper suggests. With a <span data-nofact>10%</span> limit, <span data-nofact>95 mm²</span> reaches <span data-nofact>127 m</span> and <span data-nofact>240 mm²</span> reaches <span data-nofact>188 m</span>: two and a half times the copper for <span data-nofact>48%</span> more distance. The reason is reactance, which hardly changes with size and carries much of the drop at start. A soft starter changes far more.
+
+All figures are for the example motor and tray.
+
+| Size | Carries, on this tray | Start drop per <span data-nofact>100 m</span> | Longest run, direct start | Longest run, soft starter |
+|---|---|---|---|---|
+| <span data-nofact>70 mm²</span> | <span data-nofact>156 A</span>, too low | <span data-nofact>37.5 V</span> | Fails on current | Fails on current |
+| <span data-nofact>95 mm²</span> | <span data-nofact>189 A</span> | <span data-nofact>31.5 V</span> | <span data-nofact>127 m</span> | <span data-nofact>291 m</span>, running limit |
+| <span data-nofact>120 mm²</span> | <span data-nofact>220 A</span> | <span data-nofact>27.9 V</span> | <span data-nofact>143 m</span> | <span data-nofact>334 m</span> |
+| <span data-nofact>150 mm²</span> | <span data-nofact>253 A</span> | <span data-nofact>25.3 V</span> | <span data-nofact>158 m</span> | <span data-nofact>369 m</span> |
+| <span data-nofact>185 mm²</span> | <span data-nofact>290 A</span> | <span data-nofact>23.2 V</span> | <span data-nofact>172 m</span> | <span data-nofact>401 m</span> |
+| <span data-nofact>240 mm²</span> | <span data-nofact>342 A</span> | <span data-nofact>21.2 V</span> | <span data-nofact>188 m</span> | <span data-nofact>439 m</span> |
+
+The soft starter column uses <span data-nofact>3</span> times rated current, the upper end of the range Siemens gives. At <span data-nofact>95 mm²</span> the <span data-nofact>5%</span> running limit is reached first, at <span data-nofact>291 m</span>. On the long run, a soft starter brings the starting drop of the <span data-nofact>95 mm²</span> cable down from <span data-nofact>13.4%</span> to <span data-nofact>5.7%</span>. It also cuts the starting torque, so the supplier of the driven machine has to confirm that it will still speed up.
+
+Three warnings before using these lengths:
+
+- **They spend the whole <span data-nofact>10%</span> in the cable.** The transformer and the supply behind it drop voltage at the same moment. If they already take half the limit, every length in the table halves. The <span data-nofact>5%</span> running limit also has to cover the cables upstream of the motor feeder.
+- **The limit is a project decision.** The <span data-nofact>10%</span> used here is a cautious example value. Siemens uses <span data-nofact>10%</span> as a check on dips in the supply network, and in one process plant example allows about <span data-nofact>25%</span> at the motor terminals. The IEEE Houston course assumes at least <span data-nofact>80%</span> voltage at the motor terminals. Agree the figure with the motor supplier before the cables are ordered.
+- **The starting power factor matters.** At <span data-nofact>0.40</span> instead of <span data-nofact>0.35</span>, the <span data-nofact>185 mm²</span> cable on the long run goes from <span data-nofact>9.9%</span> to <span data-nofact>10.3%</span> and fails.
+
+A variable speed drive starts the motor at about rated current, so the starting drop largely disappears. The cable type and earth fault protection then follow the drive maker’s instructions, and the effect of harmonics on the supply has to be checked.
+
+How the transformer side of this sum works is covered in [electrical engineering for a process plant](/news/from-design-to-execution-electrical-engineering-excellence-by-brillante-engineers/).
+
+## How does breaker speed change the short circuit size?
+
+The size grows with the square root of the clearing time, so a slow breaker is expensive. At <span data-nofact>30 kA</span>, an XLPE copper cable needs <span data-nofact>70 mm²</span> if the fault clears in <span data-nofact>0.1 s</span> and <span data-nofact>240 mm²</span> if it takes a full second. The breaker setting should be fixed before the cable is ordered.
+
+| Fault cleared in | Calculated minimum at <span data-nofact>30 kA</span> | Standard size |
+|---|---|---|
+| <span data-nofact>0.1 s</span> | <span data-nofact>66 mm²</span> | <span data-nofact>70 mm²</span> |
+| <span data-nofact>0.3 s</span> | <span data-nofact>115 mm²</span> | <span data-nofact>120 mm²</span> |
+| <span data-nofact>0.5 s</span> | <span data-nofact>148 mm²</span> | <span data-nofact>150 mm²</span> |
+| <span data-nofact>1.0 s</span> | <span data-nofact>210 mm²</span> | <span data-nofact>240 mm²</span> |
+
+The formula holds up to <span data-nofact>5 s</span>. Below <span data-nofact>0.1 s</span>, and for any device that limits the current, IEC <span data-nofact>60364-4-43</span> asks for a different comparison: the let-through energy quoted by the maker of the breaker or fuse must be less than k² × S², where S is the conductor size in mm². Fuses and current-limiting breakers often pass far less energy than the full fault current would suggest, and a smaller cable may then be enough.
+
+Use the fault level at the switchboard end, where it is highest.
+
+## Will the breaker trip for an earth fault at the motor?
+
+Not always, and this is the check most often left out. A long cable limits its own fault current. If the current falls below the breaker’s magnetic trip, the fault stays on until something slower reacts. On the <span data-nofact>170 m</span> run in the example, even the <span data-nofact>185 mm²</span> cable falls well short.
+
+The Electrical Installation Guide gives a quick method for TN systems, where the motor frame is tied back to the supply earth by a protective conductor:
+
+- Longest protected run = <span data-nofact>0.8</span> × U × S ÷ (ρ × (<span data-nofact>1</span> + m) × trip current)
+- U is <span data-nofact>230 V</span> to earth, ρ is <span data-nofact>0.0237</span> and m is the phase conductor size divided by the protective conductor size
+
+For direct starting, ABB pairs this motor with a breaker set to trip at <span data-nofact>2,400 A</span>. The guide adds <span data-nofact>20%</span> for tolerance, which makes <span data-nofact>2,880 A</span>. It also adds <span data-nofact>20%</span> to the resistance of a <span data-nofact>185 mm²</span> cable. The protective conductor is taken as half the phase size, rounded up, which is the guide’s simplified rule. With a high fault level or a slow breaker, check the protective conductor with the short circuit formula too, using the earth fault current. In the slow breaker case, <span data-nofact>70 mm²</span> withstands about <span data-nofact>18 kA</span> for <span data-nofact>0.3 s</span>. If the earth fault current near the switchboard is higher, choose a larger protective conductor or clear the fault faster.
+
+| Cable, phase and protective | Longest protected run | At <span data-nofact>60 m</span> | At <span data-nofact>170 m</span> |
+|---|---|---|---|
+| <span data-nofact>95 mm²</span> with <span data-nofact>50 mm²</span> | <span data-nofact>88 m</span> | Trips | Not assured |
+| <span data-nofact>120 mm²</span> with <span data-nofact>70 mm²</span> | <span data-nofact>119 m</span> | Trips | Not assured |
+| <span data-nofact>185 mm²</span> with <span data-nofact>95 mm²</span> | <span data-nofact>141 m</span> | Trips | Not assured |
+
+Lowering the trip setting is not an easy way out. ABB allows for about <span data-nofact>12</span> times rated current in the first instants of a start, <span data-nofact>1,920 A</span> here. A <span data-nofact>2,400 A</span> setting that trips <span data-nofact>20%</span> low is already at that figure, so a lower one could trip on a start. The usual answer is earth fault protection: a residual current device or relay that sees the leakage directly, at a far lower current. The relay should trip the breaker, unless the contactor is rated to break the earth fault current. Earth fault protection is also what makes the soft starter option work on the long run, because the <span data-nofact>95 mm²</span> cable fails this check by a wide margin.
+
+For a circuit of this size the guide allows up to <span data-nofact>5 s</span> to disconnect. The motor’s overload relay is built to ride through a start, so it should not be counted on for that.
+
+## What numbers does an engineer need for cable sizing?
+
+Most first-pass cable sizing for low voltage motors needs only the values below: correction factors, cable resistance and reactance, voltage limits, the k factor and the disconnection time. Each has a public source. The final calculation should use the cable maker’s data and the edition of the standard named in the project.
+
+| Quantity | Value | Source |
+|---|---|---|
+| Air temperature factor, XLPE | <span data-nofact>0.91</span> at <span data-nofact>40 °C</span>, <span data-nofact>0.87</span> at <span data-nofact>45 °C</span>, <span data-nofact>0.82</span> at <span data-nofact>50 °C</span> | Electrical Installation Guide |
+| Air temperature factor, PVC | <span data-nofact>0.87</span> at <span data-nofact>40 °C</span>, <span data-nofact>0.79</span> at <span data-nofact>45 °C</span>, <span data-nofact>0.71</span> at <span data-nofact>50 °C</span> | Electrical Installation Guide |
+| Grouping, touching on one perforated tray | <span data-nofact>0.88</span> for two, <span data-nofact>0.82</span> for three, <span data-nofact>0.77</span> for four, <span data-nofact>0.73</span> for six, <span data-nofact>0.72</span> for nine | Electrical Installation Guide |
+| Table rating, XLPE copper, multicore on tray | <span data-nofact>50 mm²: 192 A</span>, <span data-nofact>70 mm²: 246 A</span>, <span data-nofact>95 mm²: 298 A</span>, <span data-nofact>120 mm²: 346 A</span>, <span data-nofact>150 mm²: 399 A</span>, <span data-nofact>185 mm²: 456 A</span>, <span data-nofact>240 mm²: 538 A</span> | TiSoft, IEC <span data-nofact>60364-5-52</span> Table B.<span data-nofact>52.12</span> |
+| Resistance, copper at working temperature | <span data-nofact>23.7</span> ÷ size, ohms per km | Electrical Installation Guide |
+| Resistance, aluminium at working temperature | <span data-nofact>37.6</span> ÷ size, ohms per km | Electrical Installation Guide |
+| Reactance | <span data-nofact>0.08</span> ohms per km | Electrical Installation Guide |
+| Voltage drop, power circuits, steady running | <span data-nofact>5%</span> on a public supply, <span data-nofact>8%</span> on a private one | Electrical Installation Guide |
+| Starting current | <span data-nofact>5</span> to <span data-nofact>7</span> times rated direct, <span data-nofact>1</span> to <span data-nofact>3</span> times with a soft starter | Siemens |
+| k, copper | <span data-nofact>143</span> for XLPE, <span data-nofact>115</span> for PVC up to <span data-nofact>300 mm²</span> | Electrical Installation Guide |
+| k, aluminium | <span data-nofact>94</span> for XLPE, <span data-nofact>76</span> for PVC up to <span data-nofact>300 mm²</span> | Electrical Installation Guide |
+| Protective conductor, copper | Half the phase size, above <span data-nofact>35 mm²</span> | Electrical Installation Guide |
+| Disconnection time, larger TN circuits | <span data-nofact>5 s</span> | Electrical Installation Guide |
+
+## What should be fixed before the cables are ordered?
+
+Fix the five inputs that move the answer: the motor’s real current, the route length, the tray loading, the fault level and the breaker settings. Each belongs to a different person and each tends to change late. A cable schedule that records them can be rechecked in minutes when one does.
+
+1. **Motor data.** Replace catalogue current and starting ratio with the supplier’s figures.
+2. **Route length.** Measure the tray route in the model, with the rises and the tails at both ends. A run close to its limit in the table should not rely on a plan view.
+3. **Tray loading.** Count the cables that will share the tray at the end of the project, not today.
+4. **Fault level and clearing time.** Take both from the short circuit and coordination studies, and ask for the backup clearing time as well.
+5. **Terminals and glands.** Confirm that the motor terminal box accepts the chosen size. A cable upsized for voltage drop may not fit a box made for the motor’s current. The table ratings assume a conductor at <span data-nofact>90 °C</span>, so confirm that the breaker and motor terminals accept the temperature the cable will reach. In areas where gas may be present, the gland must also suit the [hazardous area classification](/news/hazardous-area-classification-zones-explained/).
+
+Very large sizes are hard to bend and terminate. Two smaller cables in parallel are a common alternative, but they share a tray, so the grouping factor has to be worked again.
+
+## Frequently asked questions
+
+### What are the three checks in cable sizing?
+
+Current, voltage drop and short circuit. The cable must carry the load at the real site temperature and grouping, keep enough voltage at the motor while it starts and runs, and survive a fault until the breaker clears it. The largest of the three answers is the size. A fourth check then confirms that the breaker trips for an earth fault at the far end.
+
+### What voltage drop is allowed for a motor cable?
+
+The Electrical Installation Guide gives <span data-nofact>5%</span> for power circuits on a public low voltage supply and <span data-nofact>8%</span> on a private one, measured from the origin of the installation to the load. Those limits apply to steady running, not to starting. The starting limit comes from the project and the motor supplier; the example here uses <span data-nofact>10%</span> in the cable.
+
+### Is it safe to just choose one cable size up?
+
+Not by itself. In the worked example the long run needs three sizes above the current rating, so one size up would still fail. A larger cable also needs larger glands, terminals and bending space, so the extra size should answer a named check.
+
+### What is the k value for a copper cable?
+
+For the short circuit check, k is <span data-nofact>143</span> for copper with XLPE insulation and <span data-nofact>115</span> for copper with PVC up to <span data-nofact>300 mm²</span>. It turns the fault current and clearing time into a minimum conductor size: current multiplied by the square root of the time, divided by k.
+
+***
+
+Cable sizing starts with a motor list. <span data-src="S1">Cable system design and equipment sizing</span> are part of our [electrical engineering](/services/electrical-engineering/) service. To have a feeder checked, [send us the motor data](/contact/?discipline=electrical-engineering#enquiry) with the route length and the fault level.
+
+## Relief valve sizing: which relief case sets the size?
+URL: https://www.brillante-engineers.com/news/relief-valve-sizing-governing-case/
+Date: 2026-12-25
+
+Relief valve sizing starts with a list of what can go wrong, not with an equation. Each credible cause of overpressure gives its own flow, its own fluid and its own orifice area. The case that needs the largest area is the governing case, and it sets the valve. This article works one separator through three cases to show how that choice is made.
+
+**Key points**
+
+- Compare areas, not flows: the case that needs the biggest opening sets the valve.
+- In the worked example, liquid flows at three times the rate of the gas and needs about a quarter of the area, as long as it does not flash.
+- The allowed pressure rise depends on the case: <span data-nofact>110%</span> of vessel rating for a single valve, <span data-nofact>121%</span> in a fire.
+- Fire load depends on the site as well as the vessel. Poor drainage raises the heat input by about <span data-nofact>64%</span>.
+- Inlet and outlet pipes are checked at the rated capacity of the chosen valve, not at the calculated load.
+
+## How does relief valve sizing work, step by step?
+
+Relief valve sizing takes six steps. List the credible causes of overpressure, calculate the relief load for each, turn each load into an orifice area, take the largest area, choose the next standard orifice and a valve type, then check the inlet and outlet pipes. If the pipe check fails, the valve or the pipework changes.
+
+<figure class="flow">
+<div class="flow__scroll" tabindex="0" role="region" aria-label="Relief valve sizing workflow diagram">
+<svg viewBox="0 0 680 290" width="100%" role="img" aria-labelledby="rv-flow-t rv-flow-d" font-family="inherit" font-size="13" fill="#0b1b33">
+<title id="rv-flow-t">Relief valve sizing workflow</title>
+<desc id="rv-flow-d">Six boxes. Top row, left to right: list the credible causes; find the relief load for each; find the area for each. The path then drops to the bottom row and runs right to left: the largest area governs; choose the orifice and valve type; check the inlet and outlet pipes at rated capacity. An arrow marked fails returns from the pipe check to the choice of orifice and valve type.</desc>
+<defs>
+<marker id="rv-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#33415c"/></marker>
+</defs>
+<g fill="#eaf2fa" stroke="#0054a2" stroke-width="2">
+<rect x="10" y="20" width="190" height="72" rx="6"/>
+<rect x="245" y="20" width="190" height="72" rx="6"/>
+<rect x="480" y="20" width="190" height="72" rx="6"/>
+<rect x="245" y="150" width="190" height="72" rx="6"/>
+<rect x="10" y="150" width="190" height="72" rx="6"/>
+</g>
+<rect x="480" y="150" width="190" height="72" rx="6" fill="#0054a2"/>
+<g fill="none" stroke="#33415c" stroke-width="2">
+<path d="M200 56H243" marker-end="url(#rv-ar)"/>
+<path d="M435 56H478" marker-end="url(#rv-ar)"/>
+<path d="M575 92V148" marker-end="url(#rv-ar)"/>
+<path d="M480 186H437" marker-end="url(#rv-ar)"/>
+<path d="M245 186H202" marker-end="url(#rv-ar)"/>
+<path d="M105 222V256H340V224" stroke-dasharray="5 4" marker-end="url(#rv-ar)"/>
+</g>
+<g text-anchor="middle">
+<text x="105" y="52" font-weight="650">List the causes</text>
+<text x="105" y="70">fire, failed valve, blocked line</text>
+<text x="340" y="52" font-weight="650">Load for each case</text>
+<text x="340" y="70">flow at relieving conditions</text>
+<text x="575" y="52" font-weight="650">Area for each case</text>
+<text x="575" y="70">gas, steam or liquid equation</text>
+<text x="575" y="182" font-weight="650" fill="#ffffff">Largest area governs</text>
+<text x="575" y="200" fill="#ffffff">not the largest flow</text>
+<text x="340" y="182" font-weight="650">Choose the valve</text>
+<text x="340" y="200">next orifice up, valve type</text>
+<text x="105" y="182" font-weight="650">Check the pipes</text>
+<text x="105" y="200">at the valve’s rated capacity</text>
+<text x="222" y="276">Fails: change the valve or the pipework</text>
+</g>
+</svg>
+</div>
+<figcaption>The order of work in relief valve sizing. The area comparison sits in the middle: until every case has an area, nobody knows which one governs.</figcaption>
+</figure>
+
+Two terms need fixing first. Set pressure is where the valve starts to open. Relieving pressure is the higher pressure at which it passes its full flow, and it is the one that goes into the sizing equation, as an absolute pressure.
+
+## Which relief cases should be checked?
+
+Check every cause that could credibly push the equipment past its design pressure. PetroWiki, hosted by the Society of Petroleum Engineers, names blocked discharge, gas blowby and fire as the most common ones upstream. A control valve that fails open belongs on the list too, along with cooling loss and trapped liquid where they apply.
+
+| Relief case | What happens | What the relief load is |
+|---|---|---|
+| Blocked outlet | A valve downstream is closed while feed keeps coming | Everything that still flows in, plus any vapour made inside |
+| Inlet control valve fails open | The valve goes wide open whatever its fail position | Flow through the fully open valve, less only the minimum normal outflow at turndown |
+| Gas blowby | Liquid level is lost upstream and gas rushes into a lower pressure vessel | The gas the failed level valve can pass at that pressure drop |
+| External fire | A pool fire heats the wetted wall and boils the liquid | Heat absorbed divided by the latent heat of the liquid |
+
+Unrelated failures are not added together: a fire and an unconnected valve failure, for example, are two separate cases. Two other details are often missed. The PetroWiki guidance is to use the full-size trim of a control valve, even when a reduced trim is fitted. That is sensible, since a trim can be changed later. The bypass around the valve also counts if it can be open while the plant runs.
+
+## How much pressure rise is allowed in each case?
+
+The allowed rise depends on the case. For a pressure vessel, the pressure in the vessel may reach <span data-nofact>110%</span> of the maximum allowable working pressure (MAWP) with one valve, <span data-nofact>116%</span> with several, and <span data-nofact>121%</span> in a fire. A higher relieving pressure pushes more flow through the same orifice, so the fire case gets some help.
+
+For a vessel with an MAWP and set pressure of <span data-nofact>1,000 kPa</span> gauge, that gives two relieving pressures:
+
+- **Operating cases:** <span data-nofact>1,000 × 1.10 + 101.3 = 1,201.3 kPa</span> absolute.
+- **Fire case:** <span data-nofact>1,000 × 1.21 + 101.3 = 1,311.3 kPa</span> absolute.
+
+Outside the fire case, low pressure vessels have a minimum allowance instead: <span data-nofact>20 kPa</span> with one valve or <span data-nofact>30 kPa</span> with several, where that is more than the percentage.
+
+With several valves, the first is set no higher than the MAWP and the others may be set up to <span data-nofact>105%</span> of it. An extra valve fitted only for fire may be set up to <span data-nofact>110%</span>.
+
+## Worked example: which case governs on this separator?
+
+The gas case governs. On this separator the failed inlet valve needs <span data-nofact>2,378 mm²</span>, the blocked liquid outlet <span data-nofact>631 mm²</span> and the fire <span data-nofact>520 mm²</span>. The liquid case has three times the mass flow of the gas case, yet needs about a quarter of its area. Sizing on the largest flow would have picked the wrong case.
+
+This is an illustration with round numbers, not a project. The separator is horizontal, <span data-nofact>2.0 m</span> in diameter and <span data-nofact>6.0 m</span> long between tangent lines, half full, bare, with the liquid less than <span data-nofact>7.6 m</span> above grade. It has one conventional valve and no rupture disc.
+
+Three cases are worked in full below. A fourth, a blocked gas outlet, uses the same gas equation: at a normal feed of <span data-nofact>15,000 kg/h</span> it needs about <span data-nofact>1,784 mm²</span>, just inside an L orifice, so the failed inlet valve still governs. That would change if the normal feed were above <span data-nofact>20,000 kg/h</span>. A full study would add any other credible case.
+
+| Item | Inlet valve fails open | Blocked liquid outlet | External fire |
+|---|---|---|---|
+| Fluid relieved | Gas, molecular weight <span data-nofact>22</span> | Liquid, <span data-nofact>750 kg/m³</span> | Boiling liquid, taken as n-butane |
+| Relief load | <span data-nofact>20,000 kg/h</span> | <span data-nofact>60,000 kg/h</span> | <span data-nofact>7,519 kg/h</span> |
+| Relieving pressure, absolute | <span data-nofact>1,201.3 kPa</span> | <span data-nofact>1,201.3 kPa</span> | <span data-nofact>1,311.3 kPa</span> |
+| Required area | <span data-nofact>2,378 mm²</span> | <span data-nofact>631 mm²</span> | <span data-nofact>520 mm²</span> |
+| Smallest standard orifice | N, <span data-nofact>2,800 mm²</span> | J, <span data-nofact>830.3 mm²</span> | J, <span data-nofact>830.3 mm²</span> |
+| Share of that orifice used | <span data-nofact>85%</span> | <span data-nofact>76%</span> | <span data-nofact>63%</span> |
+
+<figure class="flow">
+<div class="flow__scroll" tabindex="0" role="region" aria-label="Relief flow and required area compared for three cases">
+<svg viewBox="0 0 680 300" width="100%" role="img" aria-labelledby="rv-bar-t rv-bar-d" font-family="inherit" font-size="13" fill="#0b1b33">
+<title id="rv-bar-t">Relief flow and required area for the three cases</title>
+<desc id="rv-bar-d">Two sets of bars drawn to scale. By mass flow, the blocked liquid outlet is by far the largest, the failed inlet valve is a third of it and the fire is the smallest. By required orifice area, the failed inlet valve is by far the largest, the blocked liquid outlet is about a quarter of it and the fire is slightly smaller again.</desc>
+<g font-weight="650">
+<text x="150" y="26">Relief flow, by mass</text>
+<text x="420" y="26">Required orifice area</text>
+</g>
+<g stroke="#33415c" stroke-width="1"><path d="M150 40V262M420 40V262"/></g>
+<g text-anchor="end">
+<text x="140" y="76">Inlet valve</text><text x="140" y="92">fails open</text>
+<text x="140" y="152">Blocked</text><text x="140" y="168">liquid outlet</text>
+<text x="140" y="232">External fire</text>
+</g>
+<g fill="#6f8f1c">
+<rect x="150" y="62" width="80" height="36"/>
+<rect x="150" y="138" width="240" height="36"/>
+<rect x="150" y="210" width="30" height="36"/>
+</g>
+<g fill="#0054a2">
+<rect x="420" y="62" width="240" height="36"/>
+<rect x="420" y="138" width="64" height="36"/>
+<rect x="420" y="210" width="52" height="36"/>
+</g>
+<text x="540" y="85" text-anchor="middle" fill="#ffffff" font-weight="650">Governs</text>
+<text x="270" y="161" text-anchor="middle" fill="#0b1b33" font-weight="650">Largest flow</text>
+<text x="150" y="286" font-size="12">Bars in each set are to scale with each other.</text>
+</svg>
+</div>
+<figcaption>The same three cases ranked two ways, from the worked example above. Ranked by flow, the liquid case looks worst. Ranked by area, the gas case sets the valve.</figcaption>
+</figure>
+
+### Case one: the inlet control valve fails open
+
+Fully open, the valve passes <span data-nofact>28,000 kg/h</span> of gas. The gas outlet is credited only with its minimum normal flow at turndown, corrected to relieving conditions: <span data-nofact>8,000 kg/h</span>. The relief valve must pass the other <span data-nofact>20,000 kg/h</span>. Some companies allow no credit at all. The area would then be <span data-nofact>3,329 mm²</span> and the orifice a P, so the basis for the credit belongs in the file. The gas is at <span data-nofact>320 K</span>, with a compressibility of <span data-nofact>0.90</span> and a specific heat ratio of <span data-nofact>1.25</span>.
+
+Critical flow means the gas has reached its top speed through the orifice, so a lower outlet pressure no longer adds flow. It holds while the outlet pressure stays below P<sub><span data-nofact>1</span></sub> × (<span data-nofact>2</span> ÷ (k + <span data-nofact>1</span>))<sup>k ÷ (k − <span data-nofact>1</span>)</sup>. For this gas that is <span data-nofact>0.555 × 1,201.3 = 667 kPa</span> absolute, far above atmospheric pressure. The API <span data-nofact>520</span> equation for critical flow is:
+
+- A = W ÷ (C × K<sub>d</sub> × P<sub><span data-nofact>1</span></sub> × K<sub>b</sub> × K<sub>c</sub>) × √(T × Z ÷ M)
+
+A is the area in mm², W the flow in kg/h, P<sub><span data-nofact>1</span></sub> the relieving pressure in kPa absolute, T the temperature in kelvin, Z the compressibility and M the molecular weight. C comes from the specific heat ratio k:
+
+- C = <span data-nofact>0.03948</span> × √(k × (<span data-nofact>2</span> ÷ (k + <span data-nofact>1</span>))<sup>(k + <span data-nofact>1</span>) ÷ (k − <span data-nofact>1</span>)</sup>), which is <span data-nofact>0.02598</span> for k = <span data-nofact>1.25</span>
+
+The discharge coefficient K<sub>d</sub> is <span data-nofact>0.975</span> for gas, and the back pressure and rupture disc factors are both <span data-nofact>1.0</span>.
+
+- A = <span data-nofact>20,000 ÷ (0.02598 × 0.975 × 1,201.3) × √(320 × 0.90 ÷ 22) = 2,378 mm²</span>
+
+### Case two: the liquid outlet is blocked
+
+Liquid keeps arriving at <span data-nofact>60,000 kg/h</span>. At <span data-nofact>750 kg/m³</span> that is <span data-nofact>80 m³/h</span>, or <span data-nofact>1,333 L/min</span>. For a valve with certified liquid capacity, the equation uses the flow Q in L/min, the specific gravity G and the pressure drop across the valve in kPa:
+
+- A = <span data-nofact>11.78</span> × Q ÷ K<sub>d</sub> × √(G ÷ pressure drop), with the other correction factors at <span data-nofact>1.0</span>
+- A = <span data-nofact>11.78 × 1,333 ÷ 0.65 × √(0.75 ÷ 1,100) = 631 mm²</span>
+
+The pressure drop is the gauge relieving pressure, because back pressure is taken as zero. Viscosity is ignored for a first pass.
+
+Two assumptions carry this result: the vessel has already filled, so only liquid reaches the valve while the gas still finds its own way out, and the liquid does not flash. In a real separator the liquid is often close to boiling, and gas can reach the valve with it. The single-phase equation does not apply then. AIChE puts the area for two-phase flow at typically <span data-nofact>two to ten times</span> the single-phase area, which could make this the governing case.
+
+### Case three: a fire under the vessel
+
+Only the wall wetted by liquid counts. Half the shell is <span data-nofact>18.85 m²</span> and half of two elliptical heads is <span data-nofact>4.34 m²</span>, so the wetted area is <span data-nofact>23.19 m²</span>. With good drainage and prompt firefighting, API <span data-nofact>521</span> gives the heat absorbed in watts as <span data-nofact>43,200</span> × F × wetted area to the power <span data-nofact>0.82</span>. F is <span data-nofact>1.0</span> for a bare vessel.
+
+- Heat absorbed: <span data-nofact>43,200 × 1.0 × 23.19<sup>0.82</sup> = 568.9 kW</span>
+- Vapour made: <span data-nofact>568.9 × 3,600 ÷ 272.4 = 7,519 kg/h</span>
+- Area, from the gas equation with C = <span data-nofact>0.02464</span>: <span data-nofact>7,519 ÷ (0.02464 × 0.975 × 1,311.3) × √(365.5 × 0.755 ÷ 58.12) = 520 mm²</span>
+
+The liquid is treated as n-butane, whose boiling point at this pressure is <span data-nofact>365.5 K</span> and latent heat <span data-nofact>272.4 kJ/kg</span> in the NIST tables. The area uses a compressibility of <span data-nofact>0.755</span>, worked from the NIST vapour density, and an ideal gas specific heat ratio of <span data-nofact>1.08</span>. Butane is not a safe default: a heavier liquid often has a lower latent heat, which makes more vapour. A real separator holds a mixture, so a real study takes these values from a process simulation.
+
+Sizing the valve does not make the vessel safe in a fire. The wall above the liquid has nothing boiling against it, so it heats quickly and loses strength, and it can fail before the relief valve opens. Depressuring is the main protection, because it takes the stress off the hot wall. Fireproofing and water spray buy time for it to work. The relief file should say what covers this risk.
+
+### What if the fluid is steam, or the flow is not critical?
+
+Steam has its own equation, which holds for critical flow. K<sub>N</sub> corrects for very high pressure and K<sub>SH</sub> for superheat. Both are <span data-nofact>1.0</span> for saturated steam below <span data-nofact>10,339 kPa</span> absolute.
+
+- A = <span data-nofact>190.5</span> × W ÷ (P<sub><span data-nofact>1</span></sub> × K<sub>d</sub> × K<sub>b</sub> × K<sub>c</sub> × K<sub>N</sub> × K<sub>SH</sub>)
+
+In Kezar Engineering’s published example, <span data-nofact>8,000 kg/h</span> of saturated steam at <span data-nofact>1,861.3 kPa</span> absolute needs <span data-nofact>840 mm²</span>, just over a J orifice, so a K is chosen. If back pressure rises above the critical limit, the gas equation changes to a subcritical form that depends on the pressure drop. A thick liquid needs a viscosity factor, worked again once the orifice is known.
+
+## How much do site conditions change the fire case?
+
+They can change it a great deal. Without adequate drainage and firefighting, the constant rises from <span data-nofact>43,200</span> to <span data-nofact>70,900</span>. On the example separator the fire area grows from <span data-nofact>520</span> to about <span data-nofact>850 mm²</span>, which moves that case from a J orifice to a K. Fire-rated insulation works the other way and can cut the load sharply.
+
+| Condition of the example separator | F | Heat absorbed | Required area | Orifice |
+|---|---|---|---|---|
+| Bare, good drainage and firefighting | <span data-nofact>1.0</span> | <span data-nofact>568.9 kW</span> | <span data-nofact>520 mm²</span> | J |
+| Bare, drainage or firefighting not adequate | <span data-nofact>1.0</span> | <span data-nofact>933.7 kW</span> | About <span data-nofact>850 mm²</span> | K |
+| Fire-rated insulation, conductance <span data-nofact>22.7 W/m²K</span>, good drainage | <span data-nofact>0.3</span> | <span data-nofact>170.7 kW</span> | <span data-nofact>156 mm²</span> | F |
+
+The credit for insulation only holds if the insulation stays on during the fire. Ordinary cladding over heat insulation does not count. Water spray earns no credit in the sizing either: a bare vessel with water facilities still has a factor of <span data-nofact>1.0</span>. The drainage claim deserves a check on site, since one blocked channel can undo it.
+
+## What numbers does an engineer need for relief valve sizing?
+
+Most first-pass sizing needs only a short list of values: the allowed pressure rise, the discharge coefficients, the fire constants and the pipework limits. The table gathers them with the public source for each. The final calculation uses the current edition of the standard and the certified capacity of the valve that is bought.
+
+| Quantity | Value | Source |
+|---|---|---|
+| Maximum pressure, one valve | <span data-nofact>110%</span> of MAWP | AIChE CEP |
+| Maximum pressure, several valves | <span data-nofact>116%</span> of MAWP | AIChE CEP |
+| Maximum pressure, fire case | <span data-nofact>121%</span> of MAWP | AIChE CEP |
+| Discharge coefficient, gas and steam | <span data-nofact>0.975</span> | AIChE CEP; Kezar |
+| Discharge coefficient, liquid | <span data-nofact>0.65</span> | AIChE CEP; Kezar |
+| Fire heat input constant, good drainage and firefighting | <span data-nofact>43,200</span> (SI units) | Jeferson Costa |
+| Fire heat input constant, not adequate | <span data-nofact>70,900</span> (SI units) | Jeferson Costa; IChemE gives <span data-nofact>71.0</span> in kW |
+| Factor F, bare vessel, with or without water spray | <span data-nofact>1.0</span> | FEEC |
+| Factor F, fire-rated insulation, by conductance | <span data-nofact>0.3</span> at <span data-nofact>22.7 W/m²K</span>, <span data-nofact>0.15</span> at <span data-nofact>11.4</span>, <span data-nofact>0.075</span> at <span data-nofact>5.7</span> | FEEC |
+| Height limit for wetted area | <span data-nofact>7.6 m</span> above the source of flame | Jeferson Costa |
+| Inlet pressure loss | <span data-nofact>3%</span> of set pressure | ioMosaic; PetroWiki |
+| Back pressure, conventional valve | Under <span data-nofact>10%</span> of set pressure | PetroWiki; Kezar |
+| Back pressure, balanced valve | <span data-nofact>40%</span> (PetroWiki) to about <span data-nofact>50%</span> (Kezar) of set pressure | PetroWiki; Kezar |
+
+### Standard orifice letters and areas
+
+A calculated area is rounded up to the next letter. The letters and effective areas come from API <span data-nofact>526</span>, as listed by Kezar Engineering.
+
+| Orifice | Area, mm² | Area, in² | Orifice | Area, mm² | Area, in² |
+|---|---|---|---|---|---|
+| D | <span data-nofact>71.0</span> | <span data-nofact>0.110</span> | L | <span data-nofact>1,840.6</span> | <span data-nofact>2.853</span> |
+| E | <span data-nofact>126.5</span> | <span data-nofact>0.196</span> | M | <span data-nofact>2,322.6</span> | <span data-nofact>3.60</span> |
+| F | <span data-nofact>198.1</span> | <span data-nofact>0.307</span> | N | <span data-nofact>2,800.0</span> | <span data-nofact>4.34</span> |
+| G | <span data-nofact>324.5</span> | <span data-nofact>0.503</span> | P | <span data-nofact>4,116.1</span> | <span data-nofact>6.38</span> |
+| H | <span data-nofact>506.5</span> | <span data-nofact>0.785</span> | Q | <span data-nofact>7,129.0</span> | <span data-nofact>11.05</span> |
+| J | <span data-nofact>830.3</span> | <span data-nofact>1.287</span> | R | <span data-nofact>10,322.6</span> | <span data-nofact>16.0</span> |
+| K | <span data-nofact>1,185.8</span> | <span data-nofact>1.838</span> | T | <span data-nofact>16,774.2</span> | <span data-nofact>26.0</span> |
+
+These are effective areas for sizing, used with the effective discharge coefficients in the table above. The certified check uses the real flow area and the certified coefficient of the valve. Keep each area with its own coefficient, or the calculated capacity will be wrong.
+
+### Which standard covers which step?
+
+- **API <span data-nofact>521</span>:** the relief cases and the load from each.
+- **API <span data-nofact>520</span> Part I:** the equations that turn a load into an area.
+- **API <span data-nofact>526</span>:** the orifice letters, valve body sizes and flange ratings.
+- **API <span data-nofact>520</span> Part II:** the installation, including inlet loss, outlet piping and reaction force.
+- **ASME Section VIII, Division <span data-nofact>1</span>:** how far the vessel pressure may rise while the valve is open.
+
+Kezar Engineering works to the <span data-nofact>tenth edition (2020)</span> of API <span data-nofact>520</span> Part I and the <span data-nofact>eighth edition (2023)</span> of API <span data-nofact>526</span>. Use the editions named in the project specification.
+
+## What has to be checked after the orifice is chosen?
+
+Check the inlet loss, the back pressure and the valve type at the rated capacity of the chosen valve. A real valve passes what its orifice allows, not what the case asked for. In the example, the N orifice passes about <span data-nofact>23,550 kg/h</span> of gas, so its own pipes must suit that flow and not the <span data-nofact>20,000 kg/h</span> load.
+
+That capacity is a first estimate from the standard area. The final check uses the certified capacity of the valve that is bought.
+
+- **Inlet pipe.** At a set pressure of <span data-nofact>1,000 kPa</span>, the <span data-nofact>3%</span> limit is <span data-nofact>30 kPa</span>. A larger loss can make a valve chatter, which damages the valve and the pipe. Going above the limit needs an engineering analysis on file.
+- **Outlet pipe and header.** For a conventional valve, back pressure built up by its own flow should stay within <span data-nofact>10%</span> of set, here <span data-nofact>100 kPa</span>. Pressure already in the header counts too. If it varies, it shifts the pressure at which a conventional valve opens. If the header cannot meet these limits, a balanced or pilot-operated valve may suit it.
+- **Reaction force.** A valve that discharges to open air pushes back on its own nozzle and on the vessel wall. The support has to carry that force.
+- **Flare header.** Several valves can open together in one event. The header is then checked on the combined relief loads of that event, and the back pressure is found at each valve in the group.
+- **Small loads on a big valve.** The fire case needs only <span data-nofact>19%</span> of the N orifice. At that load the valve may not stay open steadily. Splitting the duty helps: a smaller valve set to open first handles the fire, and a second opens only for the gas case.
+- **Just over a standard size.** If the governing area is slightly larger than a standard orifice, take the next size up. Recheck the inputs too, but never trim a load to make the smaller valve fit.
+
+The nozzle that carries the valve belongs to the vessel design, so its size and loads should go into the [pressure vessel calculation package](/news/pressure-vessel-calculation-package-pv-elite/) early.
+
+## When should relief valve sizing be done again?
+
+Repeat it whenever something changes the load, the fluid or the pipework. Higher throughput, a new control valve trim, a changed set pressure or a new tie-in to the flare header can each move the governing case. The old calculation may still be correct arithmetic for a plant that no longer exists.
+
+A good relief file makes the repeat easy. It should hold:
+
+- the list of cases, including those ruled out and the reason for each;
+- the load, fluid properties and required area for every case kept;
+- the governing case, the chosen orifice and the rated capacity;
+- the inlet loss and back pressure at that rated capacity;
+- the control valve sizes and trims the loads were based on.
+
+Brillante Engineers lists <span data-src="S1">flare network analysis</span> in its [process engineering](/services/process-engineering/) scope. For a plant about to run harder, the wider checks are in [finding the real limit of an existing plant](/news/expert-industrial-engineering-for-manufacturing-industrial-optimization/).
+
+## Frequently asked questions
+
+### What is the governing case in relief valve sizing?
+
+It is the relief case that needs the largest orifice area. Each credible case is worked out separately with its own flow, fluid and relieving pressure. The largest flow does not always win, because a liquid needs far less area per kilogram than a gas.
+
+### What overpressure is allowed when a relief valve is open?
+
+For a pressure vessel, the pressure may rise to <span data-nofact>110%</span> of the maximum allowable working pressure with a single valve, <span data-nofact>116%</span> with more than one valve, and <span data-nofact>121%</span> in a fire case. The relieving pressure used in the area equation follows from that limit. Strictly, the rise above the vessel rating is called accumulation, and overpressure is the rise above set pressure. They are equal when the valve is set at the vessel rating.
+
+### What is the <span data-nofact>3%</span> rule for relief valves?
+
+For a spring-loaded valve, the non-recoverable pressure loss between the protected equipment and the valve should not exceed <span data-nofact>3%</span> of set pressure, calculated at the valve’s rated capacity. A higher loss needs a documented engineering analysis, because the valve may chatter.
+
+### Can a relief valve be too big?
+
+Yes. A valve much larger than its load can open and close rapidly, called chatter, which damages it. It also flows more than the case requires, so the inlet and outlet pipes must be checked for that larger flow. A jump to a much bigger orifice can fail those checks.
+
+***
+
+<span data-src="S1">Flare network analysis</span> is part of our [process engineering](/services/process-engineering/) service. To have a relief case checked, [write to us](/contact/?discipline=process-engineering#enquiry) with the vessel data sheet and the P&ID.
+
 ## Working with a Lahore design office from the Gulf: standards, time zones and deliverables
 URL: https://www.brillante-engineers.com/news/working-with-lahore-design-office-from-gulf/
 Date: 2026-12-22
@@ -3440,7 +4032,7 @@ Siemens gives a quick check: divide the motor’s starting power by the transfor
 
 Siemens asks whether starting can cause a drop of more than <span data-nofact>10%</span>. The direct start fails that test on a transformer with spare capacity. At six times rated current, passing would take nearly <span data-nofact>3,500 kVA</span> at the same impedance. The choice is then a larger transformer, a different starter or a separate supply for the motor. A soft starter also cuts the starting torque, because torque follows the square of the voltage, so the compressor supplier has to confirm that the machine will still accelerate.
 
-The quick check ignores the grid, the cables and the load already running. The full study includes them, and often sets a tighter limit at the busbar: Siemens quotes <span data-nofact>5%</span> as a typical maximum. For preliminary work, the IEEE Houston course assumes at least <span data-nofact>80%</span> voltage at the motor terminals during starting, and advises confirming that the motors are specified that way.
+The quick check ignores the grid, the cables and the load already running. The full study includes them, and often sets a tighter limit at the busbar: Siemens quotes <span data-nofact>5%</span> as a typical maximum. For preliminary work, the IEEE Houston course assumes at least <span data-nofact>80%</span> voltage at the motor terminals during starting, and advises confirming that the motors are specified that way. How the same start decides the cable to the motor is worked through in [cable sizing for a motor](/news/cable-sizing-voltage-drop-short-circuit/).
 
 ## What do the system studies check?
 
@@ -3610,7 +4202,7 @@ These figures cover the friction part only. Static lift and the pressure differe
 
 ## Which safety checks come with extra throughput?
 
-Extra throughput needs a check of relief valves, flare and vent systems, and a formal change review, before the new rate is run. Relief loads were calculated for the old rate. A plant can reach a higher rate without any alarm and no longer have the protection its documents describe.
+Extra throughput needs a check of relief valves, flare and vent systems, and a formal change review, before the new rate is run. Relief loads were calculated for the old rate. A plant can reach a higher rate without any alarm and no longer have the protection its documents describe. How the worst case sets the valve is worked through in [relief valve sizing](/news/relief-valve-sizing-governing-case/).
 
 Hydrocarbon Processing describes how small changes, such as a new control valve trim, are treated as minor and skip the relief review, then add up over the years. In the United States, OSHA’s process safety rule requires written procedures covering the technical basis, the effect on safety and health, and authorisation before a change is made. It also lists the relief system design basis among the information a site must hold. Elsewhere, local rules and company procedures apply, but the questions are the same.
 
